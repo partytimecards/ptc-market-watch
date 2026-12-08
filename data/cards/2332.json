@@ -3,6 +3,17 @@
   "set_name": "Professor Program Promos",
   "cards": [
     {
+      "id": 176625,
+      "name": "Fighting Energy (2004-2005)",
+      "number": "105/109",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/176625_200w.jpg",
+      "regular_price": 14.65,
+      "variants": {
+        "Normal": 14.65
+      }
+    },
+    {
       "id": 176626,
       "name": "Fire Energy (2004-2005)",
       "number": "108/109",
@@ -283,6 +294,17 @@
       "variants": {}
     },
     {
+      "id": 599453,
+      "name": "Fighting Energy (2023)",
+      "number": "006",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/599453_200w.jpg",
+      "regular_price": 20.15,
+      "variants": {
+        "Holofoil": 20.15
+      }
+    },
+    {
       "id": 599454,
       "name": "Fire Energy (2023)",
       "number": "002",
@@ -434,6 +456,17 @@
       "regular_price": 31.95,
       "variants": {
         "Holofoil": 31.95
+      }
+    },
+    {
+      "id": 604501,
+      "name": "Fighting Energy (2024)",
+      "number": "014",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/604501_200w.jpg",
+      "regular_price": 7.44,
+      "variants": {
+        "Holofoil": 7.44
       }
     },
     {

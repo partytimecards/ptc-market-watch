@@ -2689,6 +2689,17 @@
       "variants": {
         "Holofoil": 10.91
       }
+    },
+    {
+      "id": 241880,
+      "name": "Fighting Energy (Secret)",
+      "number": "233/198",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/241880_200w.jpg",
+      "regular_price": 9.0,
+      "variants": {
+        "Holofoil": 9.0
+      }
     }
   ]
 }

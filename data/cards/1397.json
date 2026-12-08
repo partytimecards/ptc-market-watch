@@ -509,6 +509,18 @@
       }
     },
     {
+      "id": 85432,
+      "name": "Fighting Cube 01",
+      "number": "121/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85432_200w.jpg",
+      "regular_price": 1.99,
+      "variants": {
+        "Normal": 1.99,
+        "Reverse Holofoil": 4.86
+      }
+    },
+    {
       "id": 85451,
       "name": "Fire Cube 01",
       "number": "122/147",

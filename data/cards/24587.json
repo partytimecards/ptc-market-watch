@@ -347,6 +347,18 @@
       }
     },
     {
+      "id": 684350,
+      "name": "Rocky Fighting Energy",
+      "number": "087/088",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/684350_200w.jpg",
+      "regular_price": 0.22,
+      "variants": {
+        "Reverse Holofoil": 0.29,
+        "Holofoil": 0.22
+      }
+    },
+    {
       "id": 684351,
       "name": "Mega Skarmory ex - 055/088",
       "number": "055/088",

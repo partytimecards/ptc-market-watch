@@ -373,6 +373,18 @@
       }
     },
     {
+      "id": 654371,
+      "name": "Mantine",
+      "number": "032/132",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654371_200w.jpg",
+      "regular_price": 0.14,
+      "variants": {
+        "Reverse Holofoil": 0.2,
+        "Normal": 0.14
+      }
+    },
+    {
       "id": 654372,
       "name": "Corphish",
       "number": "033/132",
@@ -1123,6 +1135,42 @@
       }
     },
     {
+      "id": 654435,
+      "name": "Tinkatink",
+      "number": "096/132",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654435_200w.jpg",
+      "regular_price": 0.12,
+      "variants": {
+        "Reverse Holofoil": 0.23,
+        "Normal": 0.12
+      }
+    },
+    {
+      "id": 654436,
+      "name": "Tinkatuff",
+      "number": "097/132",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654436_200w.jpg",
+      "regular_price": 0.14,
+      "variants": {
+        "Reverse Holofoil": 0.21,
+        "Normal": 0.14
+      }
+    },
+    {
+      "id": 654437,
+      "name": "Tinkaton",
+      "number": "098/132",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654437_200w.jpg",
+      "regular_price": 0.13,
+      "variants": {
+        "Reverse Holofoil": 0.19,
+        "Normal": 0.13
+      }
+    },
+    {
       "id": 654438,
       "name": "Gholdengo",
       "number": "099/132",
@@ -1322,6 +1370,18 @@
       "variants": {
         "Normal": 0.26,
         "Reverse Holofoil": 0.29
+      }
+    },
+    {
+      "id": 654455,
+      "name": "Fighting Gong - 116/132",
+      "number": "116/132",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654455_200w.jpg",
+      "regular_price": 0.2,
+      "variants": {
+        "Normal": 0.2,
+        "Reverse Holofoil": 0.27
       }
     },
     {
@@ -1899,6 +1959,17 @@
       "regular_price": 6.39,
       "variants": {
         "Holofoil": 6.39
+      }
+    },
+    {
+      "id": 654507,
+      "name": "Fighting Gong - 168/132",
+      "number": "168/132",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654507_200w.jpg",
+      "regular_price": 2.11,
+      "variants": {
+        "Holofoil": 2.11
       }
     },
     {

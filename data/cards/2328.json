@@ -662,6 +662,18 @@
       }
     },
     {
+      "id": 178854,
+      "name": "Victini",
+      "number": "49/214",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/178854_200w.jpg",
+      "regular_price": 0.96,
+      "variants": {
+        "Reverse Holofoil": 5.76,
+        "Normal": 0.96
+      }
+    },
+    {
       "id": 178855,
       "name": "Litleo",
       "number": "50/214",
@@ -776,6 +788,18 @@
       "variants": {
         "Normal": 0.36,
         "Reverse Holofoil": 0.84
+      }
+    },
+    {
+      "id": 178865,
+      "name": "Mantine",
+      "number": "58/214",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/178865_200w.jpg",
+      "regular_price": 0.29,
+      "variants": {
+        "Normal": 0.29,
+        "Reverse Holofoil": 0.49
       }
     },
     {
@@ -1274,6 +1298,18 @@
       "variants": {
         "Reverse Holofoil": 0.69,
         "Normal": 0.32
+      }
+    },
+    {
+      "id": 178908,
+      "name": "Giratina",
+      "number": "97/214",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/178908_200w.jpg",
+      "regular_price": 16.61,
+      "variants": {
+        "Reverse Holofoil": 15.21,
+        "Holofoil": 16.61
       }
     },
     {

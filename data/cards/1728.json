@@ -937,6 +937,18 @@
       }
     },
     {
+      "id": 113738,
+      "name": "Fighting Energy",
+      "number": "80/83",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/113738_200w.jpg",
+      "regular_price": 0.37,
+      "variants": {
+        "Normal": 0.37,
+        "Reverse Holofoil": 7.41
+      }
+    },
+    {
       "id": 113739,
       "name": "Darkness Energy",
       "number": "81/83",

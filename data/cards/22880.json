@@ -155,6 +155,17 @@
       "variants": {}
     },
     {
+      "id": 475989,
+      "name": "Victini VMAX - 022/163",
+      "number": "022/163",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/475989_200w.jpg",
+      "regular_price": 90.0,
+      "variants": {
+        "Holofoil": 90.0
+      }
+    },
+    {
       "id": 475990,
       "name": "Cinderace - 034/202",
       "number": "034/202",
@@ -2395,6 +2406,17 @@
       "variants": {}
     },
     {
+      "id": 492458,
+      "name": "Victini V - 025/202",
+      "number": "025/202",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/492458_200w.jpg",
+      "regular_price": 49.99,
+      "variants": {
+        "Holofoil": 49.99
+      }
+    },
+    {
       "id": 492592,
       "name": "Inteleon VMAX - 079/264",
       "number": "079/264",
@@ -2577,6 +2599,28 @@
       "regular_price": 2.71,
       "variants": {
         "Holofoil": 2.71
+      }
+    },
+    {
+      "id": 513779,
+      "name": "Giratina V - 130/196",
+      "number": "130/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/513779_200w.jpg",
+      "regular_price": 13.69,
+      "variants": {
+        "Holofoil": 13.69
+      }
+    },
+    {
+      "id": 513780,
+      "name": "Giratina VSTAR - 131/196",
+      "number": "131/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/513780_200w.jpg",
+      "regular_price": 16.15,
+      "variants": {
+        "Holofoil": 16.15
       }
     },
     {
@@ -3902,6 +3946,18 @@
       }
     },
     {
+      "id": 515638,
+      "name": "Basic Fighting Energy - 006",
+      "number": "006",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/515638_200w.jpg",
+      "regular_price": 0.2,
+      "variants": {
+        "Holofoil": 1.88,
+        "Normal": 0.2
+      }
+    },
+    {
       "id": 515639,
       "name": "Basic Fire Energy - 002",
       "number": "002",
@@ -4283,6 +4339,17 @@
       }
     },
     {
+      "id": 538742,
+      "name": "Ting-Lu ex - 127/193",
+      "number": "127/193",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/538742_200w.jpg",
+      "regular_price": 1.1,
+      "variants": {
+        "Holofoil": 1.1
+      }
+    },
+    {
       "id": 538743,
       "name": "Toedscruel ex - 022/197",
       "number": "022/197",
@@ -4368,6 +4435,17 @@
       "regular_price": 0.17,
       "variants": {
         "Normal": 0.17
+      }
+    },
+    {
+      "id": 538759,
+      "name": "Fighting Au Lait - 181/193",
+      "number": "181/193",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/538759_200w.jpg",
+      "regular_price": 0.16,
+      "variants": {
+        "Normal": 0.16
       }
     },
     {
@@ -5856,6 +5934,17 @@
       }
     },
     {
+      "id": 622940,
+      "name": "Basic Fighting Energy - 006 (Cosmos Holo)",
+      "number": "006",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/622940_200w.jpg",
+      "regular_price": 0.87,
+      "variants": {
+        "Holofoil": 0.87
+      }
+    },
+    {
       "id": 622941,
       "name": "Basic Darkness Energy - 007 (Cosmos Holo)",
       "number": "007",
@@ -5941,6 +6030,17 @@
       "regular_price": 0.16,
       "variants": {
         "Normal": 0.16
+      }
+    },
+    {
+      "id": 623654,
+      "name": "Basic Fighting Energy - 014",
+      "number": "014",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/623654_200w.jpg",
+      "regular_price": 0.22,
+      "variants": {
+        "Normal": 0.22
       }
     },
     {
@@ -6549,6 +6649,17 @@
       }
     },
     {
+      "id": 649183,
+      "name": "Iris's Fighting Spirit - 149/159",
+      "number": "149/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/649183_200w.jpg",
+      "regular_price": 0.14,
+      "variants": {
+        "Normal": 0.14
+      }
+    },
+    {
       "id": 649184,
       "name": "Hop's Choice Band - 148/159 (Cosmos Holo)",
       "number": "148/159",
@@ -6593,6 +6704,17 @@
       }
     },
     {
+      "id": 649188,
+      "name": "Brock's Scouting - 146/159",
+      "number": "146/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/649188_200w.jpg",
+      "regular_price": 0.17,
+      "variants": {
+        "Normal": 0.17
+      }
+    },
+    {
       "id": 649190,
       "name": "Counter Gain - 169/191",
       "number": "169/191",
@@ -6623,6 +6745,17 @@
       "regular_price": 0.66,
       "variants": {
         "Holofoil": 0.66
+      }
+    },
+    {
+      "id": 651096,
+      "name": "Basic Fighting Energy - 014 (Cosmos Holo)",
+      "number": "014",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/651096_200w.jpg",
+      "regular_price": 0.74,
+      "variants": {
+        "Holofoil": 0.74
       }
     },
     {
@@ -7088,6 +7221,17 @@
       }
     },
     {
+      "id": 671561,
+      "name": "Fighting Gong - 116/132",
+      "number": "116/132",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/671561_200w.jpg",
+      "regular_price": 0.18,
+      "variants": {
+        "Normal": 0.18
+      }
+    },
+    {
       "id": 671564,
       "name": "Ethan's Adventure - 165/182",
       "number": "165/182",
@@ -7448,6 +7592,17 @@
       "regular_price": 0.14,
       "variants": {
         "Normal": 0.14
+      }
+    },
+    {
+      "id": 677427,
+      "name": "Basic Fighting Energy - MEE 006",
+      "number": "006",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/677427_200w.jpg",
+      "regular_price": 0.13,
+      "variants": {
+        "Normal": 0.13
       }
     },
     {
@@ -8100,6 +8255,17 @@
       }
     },
     {
+      "id": 703859,
+      "name": "Fighting Gong - 116/132 (Cosmos Holo)",
+      "number": "116/132",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/703859_200w.jpg",
+      "regular_price": 0.57,
+      "variants": {
+        "Holofoil": 0.57
+      }
+    },
+    {
       "id": 703860,
       "name": "Ethan's Adventure - 165/182 (Cosmos Holo)",
       "number": "165/182",
@@ -8196,6 +8362,17 @@
       "regular_price": 0.82,
       "variants": {
         "Holofoil": 0.82
+      }
+    },
+    {
+      "id": 703869,
+      "name": "Basic Fighting Energy - MEE 006 (Cosmos Holo)",
+      "number": "006",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/703869_200w.jpg",
+      "regular_price": 0.73,
+      "variants": {
+        "Holofoil": 0.73
       }
     },
     {
@@ -8537,6 +8714,17 @@
       "regular_price": 0.2,
       "variants": {
         "Normal": 0.2
+      }
+    },
+    {
+      "id": 704413,
+      "name": "Dratini - 150/217",
+      "number": "150/217",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/704413_200w.jpg",
+      "regular_price": 0.14,
+      "variants": {
+        "Normal": 0.14
       }
     },
     {
@@ -9010,6 +9198,28 @@
       "regular_price": 1.0,
       "variants": {
         "Holofoil": 1.0
+      }
+    },
+    {
+      "id": 704457,
+      "name": "Rocky Fighting Energy - 087/088",
+      "number": "087/088",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/704457_200w.jpg",
+      "regular_price": 0.26,
+      "variants": {
+        "Normal": 0.26
+      }
+    },
+    {
+      "id": 704458,
+      "name": "Rocky Fighting Energy - 087/088 (Cosmos Holo)",
+      "number": "087/088",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/704458_200w.jpg",
+      "regular_price": 1.61,
+      "variants": {
+        "Holofoil": 1.61
       }
     },
     {

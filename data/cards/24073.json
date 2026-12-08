@@ -1727,6 +1727,18 @@
       }
     },
     {
+      "id": 623573,
+      "name": "Brock's Scouting - 146/159",
+      "number": "146/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/623573_200w.jpg",
+      "regular_price": 0.19,
+      "variants": {
+        "Normal": 0.19,
+        "Reverse Holofoil": 0.39
+      }
+    },
+    {
       "id": 623574,
       "name": "Hop's Bag",
       "number": "147/159",
@@ -1747,6 +1759,18 @@
       "regular_price": 0.15,
       "variants": {
         "Normal": 0.15,
+        "Reverse Holofoil": 0.21
+      }
+    },
+    {
+      "id": 623576,
+      "name": "Iris's Fighting Spirit - 149/159",
+      "number": "149/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/623576_200w.jpg",
+      "regular_price": 0.12,
+      "variants": {
+        "Normal": 0.12,
         "Reverse Holofoil": 0.21
       }
     },
@@ -2066,6 +2090,28 @@
       "regular_price": 1.5,
       "variants": {
         "Holofoil": 1.5
+      }
+    },
+    {
+      "id": 623606,
+      "name": "Brock's Scouting - 179/159",
+      "number": "179/159",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/623606_200w.jpg",
+      "regular_price": 1.53,
+      "variants": {
+        "Holofoil": 1.53
+      }
+    },
+    {
+      "id": 623607,
+      "name": "Iris's Fighting Spirit - 180/159",
+      "number": "180/159",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/623607_200w.jpg",
+      "regular_price": 0.9,
+      "variants": {
+        "Holofoil": 0.9
       }
     },
     {

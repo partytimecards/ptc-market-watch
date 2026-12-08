@@ -429,6 +429,30 @@
       }
     },
     {
+      "id": 84933,
+      "name": "Dratini - 052/109",
+      "number": "52/109",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84933_200w.jpg",
+      "regular_price": 3.79,
+      "variants": {
+        "Normal": 3.79,
+        "Reverse Holofoil": 198.99
+      }
+    },
+    {
+      "id": 84934,
+      "name": "Dratini - 053/109",
+      "number": "53/109",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84934_200w.jpg",
+      "regular_price": 8.37,
+      "variants": {
+        "Normal": 8.37,
+        "Reverse Holofoil": 150.99
+      }
+    },
+    {
       "id": 84974,
       "name": "Drowzee",
       "number": "54/109",
@@ -679,6 +703,18 @@
       "variants": {
         "Normal": 1.43,
         "Reverse Holofoil": 53.41
+      }
+    },
+    {
+      "id": 87182,
+      "name": "Mantine",
+      "number": "45/109",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87182_200w.jpg",
+      "regular_price": 4.49,
+      "variants": {
+        "Normal": 4.49,
+        "Reverse Holofoil": 59.26
       }
     },
     {

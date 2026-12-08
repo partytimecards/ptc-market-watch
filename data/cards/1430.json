@@ -446,6 +446,18 @@
       }
     },
     {
+      "id": 85442,
+      "name": "Fighting Energy",
+      "number": "128/130",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85442_200w.jpg",
+      "regular_price": 1.1,
+      "variants": {
+        "Normal": 1.1,
+        "Reverse Holofoil": 25.92
+      }
+    },
+    {
       "id": 85463,
       "name": "Fire Energy",
       "number": "124/130",

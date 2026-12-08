@@ -772,6 +772,18 @@
       }
     },
     {
+      "id": 111570,
+      "name": "Fighting Fury Belt",
+      "number": "99/122",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/111570_200w.jpg",
+      "regular_price": 0.74,
+      "variants": {
+        "Normal": 0.74,
+        "Reverse Holofoil": 2.7
+      }
+    },
+    {
       "id": 111571,
       "name": "Misty's Determination",
       "number": "104/122",
@@ -1261,6 +1273,18 @@
       "variants": {
         "Normal": 0.11,
         "Reverse Holofoil": 0.41
+      }
+    },
+    {
+      "id": 111629,
+      "name": "Bursting Balloon",
+      "number": "97/122",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/111629_200w.jpg",
+      "regular_price": 0.16,
+      "variants": {
+        "Normal": 0.16,
+        "Reverse Holofoil": 0.34
       }
     },
     {

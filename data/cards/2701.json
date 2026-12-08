@@ -1623,6 +1623,30 @@
       }
     },
     {
+      "id": 226542,
+      "name": "Coating Metal Energy",
+      "number": "163/185",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/226542_200w.jpg",
+      "regular_price": 0.15,
+      "variants": {
+        "Reverse Holofoil": 0.24,
+        "Normal": 0.15
+      }
+    },
+    {
+      "id": 226543,
+      "name": "Stone Fighting Energy",
+      "number": "164/185",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/226543_200w.jpg",
+      "regular_price": 0.23,
+      "variants": {
+        "Normal": 0.23,
+        "Reverse Holofoil": 0.33
+      }
+    },
+    {
       "id": 226544,
       "name": "Wash Water Energy",
       "number": "165/185",

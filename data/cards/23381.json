@@ -617,6 +617,18 @@
       }
     },
     {
+      "id": 542774,
+      "name": "Victini",
+      "number": "030/162",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/542774_200w.jpg",
+      "regular_price": 0.19,
+      "variants": {
+        "Normal": 0.19,
+        "Reverse Holofoil": 0.23
+      }
+    },
+    {
       "id": 542775,
       "name": "Heatmor",
       "number": "031/162",

@@ -69,6 +69,28 @@
       }
     },
     {
+      "id": 84937,
+      "name": "Dratini (1)",
+      "number": "1/20",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84937_200w.jpg",
+      "regular_price": 6.28,
+      "variants": {
+        "Holofoil": 6.28
+      }
+    },
+    {
+      "id": 84938,
+      "name": "Dratini (2)",
+      "number": "2/20",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84938_200w.jpg",
+      "regular_price": 17.49,
+      "variants": {
+        "Holofoil": 17.49
+      }
+    },
+    {
       "id": 84979,
       "name": "Druddigon",
       "number": "17/20",

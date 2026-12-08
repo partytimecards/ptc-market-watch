@@ -61,6 +61,17 @@
       }
     },
     {
+      "id": 234039,
+      "name": "Victini V (Full Art)",
+      "number": "144/163",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234039_200w.jpg",
+      "regular_price": 16.85,
+      "variants": {
+        "Holofoil": 16.85
+      }
+    },
+    {
       "id": 234040,
       "name": "Cacnea",
       "number": "004/163",
@@ -424,6 +435,17 @@
       }
     },
     {
+      "id": 234080,
+      "name": "Victini VMAX (Secret)",
+      "number": "165/163",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234080_200w.jpg",
+      "regular_price": 19.05,
+      "variants": {
+        "Holofoil": 19.05
+      }
+    },
+    {
       "id": 234082,
       "name": "Tapu Bulu",
       "number": "016/163",
@@ -614,6 +636,17 @@
       }
     },
     {
+      "id": 234102,
+      "name": "Victini V",
+      "number": "021/163",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234102_200w.jpg",
+      "regular_price": 1.02,
+      "variants": {
+        "Holofoil": 1.02
+      }
+    },
+    {
       "id": 234103,
       "name": "Octillery (Secret)",
       "number": "178/163",
@@ -677,6 +710,17 @@
       "regular_price": 1.89,
       "variants": {
         "Holofoil": 1.89
+      }
+    },
+    {
+      "id": 234110,
+      "name": "Victini VMAX",
+      "number": "022/163",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234110_200w.jpg",
+      "regular_price": 3.17,
+      "variants": {
+        "Holofoil": 3.17
       }
     },
     {

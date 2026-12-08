@@ -83,6 +83,18 @@
       }
     },
     {
+      "id": 120157,
+      "name": "Captivating Poke Puff",
+      "number": "99/114",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/120157_200w.jpg",
+      "regular_price": 0.22,
+      "variants": {
+        "Normal": 0.22,
+        "Reverse Holofoil": 0.44
+      }
+    },
+    {
       "id": 120990,
       "name": "Tangela",
       "number": "1/114",
@@ -366,6 +378,18 @@
       "variants": {
         "Normal": 0.42,
         "Reverse Holofoil": 0.57
+      }
+    },
+    {
+      "id": 121014,
+      "name": "Mantine",
+      "number": "27/114",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/121014_200w.jpg",
+      "regular_price": 0.28,
+      "variants": {
+        "Normal": 0.28,
+        "Reverse Holofoil": 0.4
       }
     },
     {

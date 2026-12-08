@@ -75,6 +75,17 @@
       }
     },
     {
+      "id": 175275,
+      "name": "Victini Prism Star",
+      "number": "7/70",
+      "rarity": "Prism Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/175275_200w.jpg",
+      "regular_price": 32.41,
+      "variants": {
+        "Holofoil": 32.41
+      }
+    },
+    {
       "id": 175276,
       "name": "Darumaka",
       "number": "8/70",
@@ -382,6 +393,30 @@
       "variants": {
         "Holofoil": 0.51,
         "Reverse Holofoil": 3.15
+      }
+    },
+    {
+      "id": 175438,
+      "name": "Dratini (34)",
+      "number": "34/70",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/175438_200w.jpg",
+      "regular_price": 0.38,
+      "variants": {
+        "Normal": 0.38,
+        "Reverse Holofoil": 4.3
+      }
+    },
+    {
+      "id": 175439,
+      "name": "Dratini (35)",
+      "number": "35/70",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/175439_200w.jpg",
+      "regular_price": 0.52,
+      "variants": {
+        "Reverse Holofoil": 3.18,
+        "Normal": 0.52
       }
     },
     {

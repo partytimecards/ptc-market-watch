@@ -1852,6 +1852,17 @@
       }
     },
     {
+      "id": 177903,
+      "name": "Giratina - SM151 (Prerelease)",
+      "number": "SM151",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/177903_200w.jpg",
+      "regular_price": 32.87,
+      "variants": {
+        "Holofoil": 32.87
+      }
+    },
+    {
       "id": 178692,
       "name": "Dragonite GX - SM156",
       "number": "SM156",
@@ -1904,6 +1915,17 @@
       "regular_price": 198.94,
       "variants": {
         "Holofoil": 198.94
+      }
+    },
+    {
+      "id": 178795,
+      "name": "Giratina - SM151 (Prerelease) [Staff]",
+      "number": "SM151",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/178795_200w.jpg",
+      "regular_price": 400.0,
+      "variants": {
+        "Holofoil": 400.0
       }
     },
     {
@@ -2784,6 +2806,17 @@
       }
     },
     {
+      "id": 197873,
+      "name": "Garchomp & Giratina GX - SM193",
+      "number": "SM193",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/197873_200w.jpg",
+      "regular_price": 107.12,
+      "variants": {
+        "Holofoil": 107.12
+      }
+    },
+    {
       "id": 197874,
       "name": "Charizard GX - SM211",
       "number": "SM211",
@@ -3206,6 +3239,17 @@
       "regular_price": 12.06,
       "variants": {
         "Holofoil": 12.06
+      }
+    },
+    {
+      "id": 204966,
+      "name": "Victini - SM225",
+      "number": "SM225",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/204966_200w.jpg",
+      "regular_price": 2.18,
+      "variants": {
+        "Holofoil": 2.18
       }
     },
     {

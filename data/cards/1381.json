@@ -286,6 +286,18 @@
       }
     },
     {
+      "id": 84936,
+      "name": "Dratini",
+      "number": "62/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84936_200w.jpg",
+      "regular_price": 1.56,
+      "variants": {
+        "Normal": 1.56,
+        "Reverse Holofoil": 19.27
+      }
+    },
+    {
       "id": 85004,
       "name": "Dugtrio",
       "number": "19/102",

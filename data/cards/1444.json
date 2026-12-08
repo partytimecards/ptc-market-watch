@@ -362,6 +362,18 @@
       }
     },
     {
+      "id": 84929,
+      "name": "Dratini",
+      "number": "063/105",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84929_200w.jpg",
+      "regular_price": 14.16,
+      "variants": {
+        "1st Edition": 33.49,
+        "Unlimited": 14.16
+      }
+    },
+    {
       "id": 85208,
       "name": "Energy Amplifier",
       "number": "098/105",
@@ -851,6 +863,18 @@
       "variants": {
         "1st Edition": 1.66,
         "Unlimited": 0.48
+      }
+    },
+    {
+      "id": 87180,
+      "name": "Mantine",
+      "number": "074/105",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87180_200w.jpg",
+      "regular_price": 1.43,
+      "variants": {
+        "1st Edition": 3.67,
+        "Unlimited": 1.43
       }
     },
     {

@@ -25,6 +25,17 @@
       }
     },
     {
+      "id": 206048,
+      "name": "Victini V",
+      "number": "025/202",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/206048_200w.jpg",
+      "regular_price": 1.05,
+      "variants": {
+        "Holofoil": 1.05
+      }
+    },
+    {
       "id": 206049,
       "name": "Lapras VMAX",
       "number": "050/202",
@@ -695,6 +706,18 @@
       "variants": {
         "Normal": 0.1,
         "Reverse Holofoil": 0.44
+      }
+    },
+    {
+      "id": 208350,
+      "name": "Mantine",
+      "number": "052/202",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/208350_200w.jpg",
+      "regular_price": 0.25,
+      "variants": {
+        "Reverse Holofoil": 0.56,
+        "Normal": 0.25
       }
     },
     {

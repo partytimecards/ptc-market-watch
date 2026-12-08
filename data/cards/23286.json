@@ -966,6 +966,54 @@
       }
     },
     {
+      "id": 523748,
+      "name": "Tinkatink - 082/182",
+      "number": "082/182",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/523748_200w.jpg",
+      "regular_price": 0.17,
+      "variants": {
+        "Normal": 0.17,
+        "Reverse Holofoil": 0.3
+      }
+    },
+    {
+      "id": 523749,
+      "name": "Tinkatink - 083/182",
+      "number": "083/182",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/523749_200w.jpg",
+      "regular_price": 0.15,
+      "variants": {
+        "Normal": 0.15,
+        "Reverse Holofoil": 0.23
+      }
+    },
+    {
+      "id": 523750,
+      "name": "Tinkatuff",
+      "number": "084/182",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/523750_200w.jpg",
+      "regular_price": 0.16,
+      "variants": {
+        "Normal": 0.16,
+        "Reverse Holofoil": 0.24
+      }
+    },
+    {
+      "id": 523751,
+      "name": "Tinkaton",
+      "number": "085/182",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/523751_200w.jpg",
+      "regular_price": 0.18,
+      "variants": {
+        "Reverse Holofoil": 0.33,
+        "Normal": 0.18
+      }
+    },
+    {
       "id": 523752,
       "name": "Scream Tail",
       "number": "086/182",
@@ -1235,6 +1283,18 @@
       "regular_price": 0.58,
       "variants": {
         "Holofoil": 0.58
+      }
+    },
+    {
+      "id": 523781,
+      "name": "Ting-Lu",
+      "number": "109/182",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/523781_200w.jpg",
+      "regular_price": 0.19,
+      "variants": {
+        "Holofoil": 0.19,
+        "Reverse Holofoil": 0.31
       }
     },
     {

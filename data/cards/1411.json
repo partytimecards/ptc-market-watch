@@ -204,6 +204,18 @@
       }
     },
     {
+      "id": 84942,
+      "name": "Dratini (Delta Species)",
+      "number": "46/101",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84942_200w.jpg",
+      "regular_price": 4.74,
+      "variants": {
+        "Normal": 4.74,
+        "Reverse Holofoil": 76.69
+      }
+    },
+    {
       "id": 85105,
       "name": "Ekans (Delta Species)",
       "number": "47/101",
@@ -544,6 +556,18 @@
       "variants": {
         "Normal": 2.51,
         "Reverse Holofoil": 36.66
+      }
+    },
+    {
+      "id": 87185,
+      "name": "Mantine (Delta Species)",
+      "number": "20/101",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87185_200w.jpg",
+      "regular_price": 3.24,
+      "variants": {
+        "Normal": 3.24,
+        "Reverse Holofoil": 42.99
       }
     },
     {

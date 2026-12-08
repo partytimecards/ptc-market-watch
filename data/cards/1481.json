@@ -1086,6 +1086,18 @@
       }
     },
     {
+      "id": 92271,
+      "name": "Fighting Stadium",
+      "number": "90/111",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/92271_200w.jpg",
+      "regular_price": 0.26,
+      "variants": {
+        "Normal": 0.26,
+        "Reverse Holofoil": 0.59
+      }
+    },
+    {
       "id": 92272,
       "name": "Focus Sash",
       "number": "91/111",

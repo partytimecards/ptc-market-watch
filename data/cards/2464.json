@@ -345,6 +345,18 @@
       }
     },
     {
+      "id": 194944,
+      "name": "Victini",
+      "number": "26/236",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/194944_200w.jpg",
+      "regular_price": 1.79,
+      "variants": {
+        "Holofoil": 1.79,
+        "Reverse Holofoil": 1.47
+      }
+    },
+    {
       "id": 194945,
       "name": "Litwick (27)",
       "number": "27/236",
@@ -1178,6 +1190,18 @@
       }
     },
     {
+      "id": 195016,
+      "name": "Giratina",
+      "number": "86/236",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/195016_200w.jpg",
+      "regular_price": 11.43,
+      "variants": {
+        "Holofoil": 11.43,
+        "Reverse Holofoil": 13.22
+      }
+    },
+    {
       "id": 195019,
       "name": "Cresselia",
       "number": "87/236",
@@ -1944,6 +1968,63 @@
       "variants": {
         "Normal": 1.73,
         "Reverse Holofoil": 10.28
+      }
+    },
+    {
+      "id": 195138,
+      "name": "Garchomp & Giratina GX",
+      "number": "146/236",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/195138_200w.jpg",
+      "regular_price": 52.46,
+      "variants": {
+        "Holofoil": 52.46
+      }
+    },
+    {
+      "id": 195139,
+      "name": "Garchomp & Giratina GX (Full Art)",
+      "number": "228/236",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/195139_200w.jpg",
+      "regular_price": 62.53,
+      "variants": {
+        "Holofoil": 62.53
+      }
+    },
+    {
+      "id": 195140,
+      "name": "Garchomp & Giratina GX (Secret)",
+      "number": "247/236",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/195140_200w.jpg",
+      "regular_price": 131.73,
+      "variants": {
+        "Holofoil": 131.73
+      }
+    },
+    {
+      "id": 195142,
+      "name": "Dratini (147)",
+      "number": "147/236",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/195142_200w.jpg",
+      "regular_price": 0.36,
+      "variants": {
+        "Normal": 0.36,
+        "Reverse Holofoil": 0.92
+      }
+    },
+    {
+      "id": 195143,
+      "name": "Dratini (148)",
+      "number": "148/236",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/195143_200w.jpg",
+      "regular_price": 0.53,
+      "variants": {
+        "Normal": 0.53,
+        "Reverse Holofoil": 1.2
       }
     },
     {

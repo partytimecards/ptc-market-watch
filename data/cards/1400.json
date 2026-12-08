@@ -278,6 +278,17 @@
       }
     },
     {
+      "id": 85446,
+      "name": "Fighting Energy",
+      "number": "110/114",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85446_200w.jpg",
+      "regular_price": 4.54,
+      "variants": {
+        "Normal": 4.54
+      }
+    },
+    {
       "id": 85466,
       "name": "Fire Energy",
       "number": "106/114",

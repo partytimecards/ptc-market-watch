@@ -388,6 +388,17 @@
       }
     },
     {
+      "id": 214237,
+      "name": "Mantine - SWSH026",
+      "number": "SWSH026",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/214237_200w.jpg",
+      "regular_price": 3.03,
+      "variants": {
+        "Holofoil": 3.03
+      }
+    },
+    {
       "id": 214238,
       "name": "Noctowl - SWSH027",
       "number": "SWSH027",
@@ -1318,6 +1329,17 @@
       "regular_price": 2.06,
       "variants": {
         "Holofoil": 2.06
+      }
+    },
+    {
+      "id": 238546,
+      "name": "Victini V - SWSH104",
+      "number": "SWSH104",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/238546_200w.jpg",
+      "regular_price": 1.28,
+      "variants": {
+        "Holofoil": 1.28
       }
     },
     {
@@ -3166,6 +3188,17 @@
       "regular_price": 0.93,
       "variants": {
         "Holofoil": 0.93
+      }
+    },
+    {
+      "id": 450657,
+      "name": "Giratina V - SWSH259",
+      "number": "SWSH259",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450657_200w.jpg",
+      "regular_price": 3.02,
+      "variants": {
+        "Holofoil": 3.02
       }
     },
     {

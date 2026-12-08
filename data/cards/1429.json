@@ -290,6 +290,30 @@
       }
     },
     {
+      "id": 84940,
+      "name": "Dratini - 065/113 (Delta Species)",
+      "number": "65/113",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84940_200w.jpg",
+      "regular_price": 3.82,
+      "variants": {
+        "Normal": 3.82,
+        "Reverse Holofoil": 55.87
+      }
+    },
+    {
+      "id": 84941,
+      "name": "Dratini - 066/113 (Delta Species)",
+      "number": "66/113",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84941_200w.jpg",
+      "regular_price": 4.5,
+      "variants": {
+        "Normal": 4.5,
+        "Reverse Holofoil": 88.82
+      }
+    },
+    {
       "id": 84975,
       "name": "Drowzee",
       "number": "67/113",

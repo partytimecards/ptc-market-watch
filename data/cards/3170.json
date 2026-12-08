@@ -353,6 +353,18 @@
       }
     },
     {
+      "id": 451654,
+      "name": "Victini",
+      "number": "023/195",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/451654_200w.jpg",
+      "regular_price": 0.15,
+      "variants": {
+        "Reverse Holofoil": 0.38,
+        "Normal": 0.15
+      }
+    },
+    {
       "id": 451655,
       "name": "Reshiram V",
       "number": "024/195",
@@ -1561,6 +1573,18 @@
       "regular_price": 0.78,
       "variants": {
         "Holofoil": 0.78
+      }
+    },
+    {
+      "id": 451782,
+      "name": "Dratini",
+      "number": "129/195",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/451782_200w.jpg",
+      "regular_price": 0.18,
+      "variants": {
+        "Normal": 0.18,
+        "Reverse Holofoil": 0.27
       }
     },
     {

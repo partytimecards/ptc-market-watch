@@ -1569,6 +1569,30 @@
       }
     },
     {
+      "id": 183903,
+      "name": "Dratini (116)",
+      "number": "116/181",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183903_200w.jpg",
+      "regular_price": 0.32,
+      "variants": {
+        "Reverse Holofoil": 1.14,
+        "Normal": 0.32
+      }
+    },
+    {
+      "id": 183904,
+      "name": "Dratini (117)",
+      "number": "117/181",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183904_200w.jpg",
+      "regular_price": 0.36,
+      "variants": {
+        "Reverse Holofoil": 1.05,
+        "Normal": 0.36
+      }
+    },
+    {
       "id": 183905,
       "name": "Dragonair",
       "number": "118/181",

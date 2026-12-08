@@ -534,6 +534,18 @@
       }
     },
     {
+      "id": 85738,
+      "name": "Giratina (Team Plasma)",
+      "number": "62/135",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85738_200w.jpg",
+      "regular_price": 12.24,
+      "variants": {
+        "Normal": 12.24,
+        "Reverse Holofoil": 49.4
+      }
+    },
+    {
       "id": 85798,
       "name": "Golbat",
       "number": "54/135",
@@ -1486,6 +1498,28 @@
       "variants": {
         "Normal": 0.78,
         "Reverse Holofoil": 1.74
+      }
+    },
+    {
+      "id": 90350,
+      "name": "Victini EX",
+      "number": "18/135",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90350_200w.jpg",
+      "regular_price": 13.78,
+      "variants": {
+        "Holofoil": 13.78
+      }
+    },
+    {
+      "id": 90352,
+      "name": "Victini EX (131 Full Art)",
+      "number": "131/135",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90352_200w.jpg",
+      "regular_price": 194.77,
+      "variants": {
+        "Holofoil": 194.77
       }
     },
     {

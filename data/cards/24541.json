@@ -1642,6 +1642,17 @@
       }
     },
     {
+      "id": 675962,
+      "name": "Dratini",
+      "number": "150/217",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/675962_200w.jpg",
+      "regular_price": 0.21,
+      "variants": {
+        "Normal": 0.21
+      }
+    },
+    {
       "id": 675963,
       "name": "Dragonair",
       "number": "151/217",
@@ -2045,6 +2056,18 @@
       }
     },
     {
+      "id": 675999,
+      "name": "Fighting Gong",
+      "number": "187/217",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/675999_200w.jpg",
+      "regular_price": 0.27,
+      "variants": {
+        "Reverse Holofoil": 0.34,
+        "Normal": 0.27
+      }
+    },
+    {
       "id": 676000,
       "name": "Forest of Vitality",
       "number": "188/217",
@@ -2066,6 +2089,18 @@
       "variants": {
         "Normal": 0.14,
         "Reverse Holofoil": 0.28
+      }
+    },
+    {
+      "id": 676002,
+      "name": "Iris's Fighting Spirit - 190/217",
+      "number": "190/217",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/676002_200w.jpg",
+      "regular_price": 0.14,
+      "variants": {
+        "Normal": 0.14,
+        "Reverse Holofoil": 0.23
       }
     },
     {
@@ -3204,6 +3239,17 @@
       "regular_price": 17.9,
       "variants": {
         "Holofoil": 17.9
+      }
+    },
+    {
+      "id": 676104,
+      "name": "Iris's Fighting Spirit - 292/217",
+      "number": "292/217",
+      "rarity": "Special Illustration Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/676104_200w.jpg",
+      "regular_price": 17.64,
+      "variants": {
+        "Holofoil": 17.64
       }
     },
     {
@@ -4524,6 +4570,17 @@
       "regular_price": 0.19,
       "variants": {
         "Reverse Holofoil": 0.19
+      }
+    },
+    {
+      "id": 676969,
+      "name": "Dratini (Love Ball)",
+      "number": "150/217",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/676969_200w.jpg",
+      "regular_price": 0.28,
+      "variants": {
+        "Reverse Holofoil": 0.28
       }
     },
     {
@@ -6053,6 +6110,17 @@
       "regular_price": 0.28,
       "variants": {
         "Reverse Holofoil": 0.28
+      }
+    },
+    {
+      "id": 677109,
+      "name": "Dratini (Energy Symbol Pattern)",
+      "number": "150/217",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/677109_200w.jpg",
+      "regular_price": 0.21,
+      "variants": {
+        "Reverse Holofoil": 0.21
       }
     },
     {

@@ -168,6 +168,17 @@
       }
     },
     {
+      "id": 91388,
+      "name": "Giratina - 62/135 (BW Plasma Storm)",
+      "number": "062/135",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/91388_200w.jpg",
+      "regular_price": 15.17,
+      "variants": {
+        "Holofoil": 15.17
+      }
+    },
+    {
       "id": 91391,
       "name": "Garchomp - 91/124 (Cracked Ice Holo)",
       "number": "091/124",
@@ -198,6 +209,39 @@
       "regular_price": 2.51,
       "variants": {
         "Normal": 2.51
+      }
+    },
+    {
+      "id": 91398,
+      "name": "Reshiram - 21/99 (Tinsel Holo)",
+      "number": "021/099",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/91398_200w.jpg",
+      "regular_price": 8.0,
+      "variants": {
+        "Holofoil": 8.0
+      }
+    },
+    {
+      "id": 91401,
+      "name": "Zekrom - 50/99 (Tinsel Holo)",
+      "number": "050/099",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/91401_200w.jpg",
+      "regular_price": 21.8,
+      "variants": {
+        "Holofoil": 21.8
+      }
+    },
+    {
+      "id": 91410,
+      "name": "Scrafty - 74/99(Next Destinies)",
+      "number": "074/099",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/91410_200w.jpg",
+      "regular_price": 2.14,
+      "variants": {
+        "Normal": 2.14
       }
     },
     {
@@ -762,6 +806,17 @@
       }
     },
     {
+      "id": 123623,
+      "name": "Victini - 15/101 (BW Noble Victories)",
+      "number": "015/101",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/123623_200w.jpg",
+      "regular_price": 0.64,
+      "variants": {
+        "Normal": 0.64
+      }
+    },
+    {
       "id": 123624,
       "name": "Zapdos - 46/113 (BW Legendary Treasures)",
       "number": "046/113",
@@ -792,6 +847,17 @@
       "regular_price": 0.74,
       "variants": {
         "Normal": 0.74
+      }
+    },
+    {
+      "id": 123627,
+      "name": "Victini - 23/113 (BW Legendary Treasures)",
+      "number": "023/113",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/123627_200w.jpg",
+      "regular_price": 3.15,
+      "variants": {
+        "Normal": 3.15
       }
     },
     {
@@ -1254,6 +1320,39 @@
       "regular_price": 9.71,
       "variants": {
         "Normal": 9.71
+      }
+    },
+    {
+      "id": 125076,
+      "name": "Gardevoir - 8/127 (DPPt Platinum)",
+      "number": "008/127",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/125076_200w.jpg",
+      "regular_price": 11.36,
+      "variants": {
+        "Normal": 11.36
+      }
+    },
+    {
+      "id": 125077,
+      "name": "Shaymin - 38/127 (DPPt Platinum)",
+      "number": "038/127",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/125077_200w.jpg",
+      "regular_price": 7.46,
+      "variants": {
+        "Holofoil": 7.46
+      }
+    },
+    {
+      "id": 125078,
+      "name": "Giratina Lv. 70 - 28/127 (DPPt Platinum)",
+      "number": "028/127",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/125078_200w.jpg",
+      "regular_price": 32.16,
+      "variants": {
+        "Holofoil": 32.16
       }
     },
     {
@@ -2038,17 +2137,6 @@
       }
     },
     {
-      "id": 158739,
-      "name": "Absol - 67/116 (Moltres Legendary Battle Deck)",
-      "number": "067/116",
-      "rarity": "Rare",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/158739_200w.jpg",
-      "regular_price": 11.85,
-      "variants": {
-        "Normal": 11.85
-      }
-    },
-    {
       "id": 161363,
       "name": "Bewear - 56/111 (Prerelease Kit Exclusive)",
       "number": "056/111",
@@ -2772,6 +2860,17 @@
       "regular_price": 0.66,
       "variants": {
         "Normal": 0.66
+      }
+    },
+    {
+      "id": 200553,
+      "name": "Giratina - 97/214",
+      "number": "097/214",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/200553_200w.jpg",
+      "regular_price": 9.54,
+      "variants": {
+        "Normal": 9.54
       }
     },
     {
@@ -4205,6 +4304,17 @@
       }
     },
     {
+      "id": 505071,
+      "name": "Tinkaton - 105/193",
+      "number": "105/193",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/505071_200w.jpg",
+      "regular_price": 0.31,
+      "variants": {
+        "Normal": 0.31
+      }
+    },
+    {
       "id": 515288,
       "name": "Togekiss",
       "number": "085/197",
@@ -4532,6 +4642,17 @@
       "regular_price": 4.58,
       "variants": {
         "Normal": 4.58
+      }
+    },
+    {
+      "id": 560536,
+      "name": "Lady Outing - 83/109 (No E-Reader)",
+      "number": "83/109",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/560536_200w.jpg",
+      "regular_price": 0.98,
+      "variants": {
+        "Normal": 0.98
       }
     },
     {
@@ -4953,6 +5074,17 @@
       }
     },
     {
+      "id": 688898,
+      "name": "Rocky Fighting Energy - 087/088 (Non-Holo)",
+      "number": "087/088",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/688898_200w.jpg",
+      "regular_price": 0.22,
+      "variants": {
+        "Normal": 0.22
+      }
+    },
+    {
       "id": 688902,
       "name": "Tyrantrum - 045/088 (Non-Holo)",
       "number": "045/088",
@@ -5341,6 +5473,17 @@
       }
     },
     {
+      "id": 729906,
+      "name": "Brock's Scouting - 146/159 (30th Celebration) (Reverse Holo)",
+      "number": "146/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729906_200w.jpg",
+      "regular_price": 0.26,
+      "variants": {
+        "Reverse Holofoil": 0.26
+      }
+    },
+    {
       "id": 729907,
       "name": "Zeraora - 057/128 (30th Celebration) (Reverse Holo)",
       "number": "057/128",
@@ -5492,6 +5635,17 @@
       "regular_price": 0.32,
       "variants": {
         "Reverse Holofoil": 0.32
+      }
+    },
+    {
+      "id": 729922,
+      "name": "Iris's Fighting Spirit - 149/159 (30th Celebration) (Reverse Holo)",
+      "number": "149/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729922_200w.jpg",
+      "regular_price": 0.1,
+      "variants": {
+        "Reverse Holofoil": 0.1
       }
     },
     {

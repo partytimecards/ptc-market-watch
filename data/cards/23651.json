@@ -1643,6 +1643,18 @@
       }
     },
     {
+      "id": 589996,
+      "name": "Mantine",
+      "number": "040/191",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/589996_200w.jpg",
+      "regular_price": 0.17,
+      "variants": {
+        "Reverse Holofoil": 0.29,
+        "Normal": 0.17
+      }
+    },
+    {
       "id": 589997,
       "name": "Marill",
       "number": "073/191",
@@ -2680,6 +2692,18 @@
       "regular_price": 2.48,
       "variants": {
         "Holofoil": 2.48
+      }
+    },
+    {
+      "id": 590087,
+      "name": "Victini",
+      "number": "021/191",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/590087_200w.jpg",
+      "regular_price": 0.19,
+      "variants": {
+        "Normal": 0.19,
+        "Reverse Holofoil": 0.3
       }
     },
     {

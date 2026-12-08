@@ -291,6 +291,18 @@
       }
     },
     {
+      "id": 84930,
+      "name": "Dratini",
+      "number": "072/110",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84930_200w.jpg",
+      "regular_price": 1.21,
+      "variants": {
+        "Normal": 1.21,
+        "Reverse Holofoil": 399.99
+      }
+    },
+    {
       "id": 84970,
       "name": "Drowzee",
       "number": "073/110",

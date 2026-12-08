@@ -392,6 +392,18 @@
       }
     },
     {
+      "id": 272234,
+      "name": "Mantine",
+      "number": "034/189",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/272234_200w.jpg",
+      "regular_price": 0.16,
+      "variants": {
+        "Reverse Holofoil": 0.28,
+        "Normal": 0.16
+      }
+    },
+    {
       "id": 272235,
       "name": "Barboach",
       "number": "035/189",

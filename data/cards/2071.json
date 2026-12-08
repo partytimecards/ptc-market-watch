@@ -1099,6 +1099,18 @@
       }
     },
     {
+      "id": 149119,
+      "name": "Fighting Memory",
+      "number": "94/111",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/149119_200w.jpg",
+      "regular_price": 0.11,
+      "variants": {
+        "Normal": 0.11,
+        "Reverse Holofoil": 0.46
+      }
+    },
+    {
       "id": 149120,
       "name": "Gladion",
       "number": "95/111",

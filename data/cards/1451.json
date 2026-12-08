@@ -1760,6 +1760,17 @@
       }
     },
     {
+      "id": 123437,
+      "name": "Victini - XY117",
+      "number": "XY117",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/123437_200w.jpg",
+      "regular_price": 53.55,
+      "variants": {
+        "Holofoil": 53.55
+      }
+    },
+    {
       "id": 123438,
       "name": "Karen",
       "number": "XY177",
@@ -2066,6 +2077,17 @@
       }
     },
     {
+      "id": 126558,
+      "name": "Giratina - XY184",
+      "number": "XY184",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/126558_200w.jpg",
+      "regular_price": 36.62,
+      "variants": {
+        "Holofoil": 36.62
+      }
+    },
+    {
       "id": 126559,
       "name": "Arcanine BREAK - XY180",
       "number": "XY180",
@@ -2261,6 +2283,17 @@
       "regular_price": 14.01,
       "variants": {
         "Holofoil": 14.01
+      }
+    },
+    {
+      "id": 127137,
+      "name": "Victini - XY189",
+      "number": "XY189",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/127137_200w.jpg",
+      "regular_price": 10.91,
+      "variants": {
+        "Holofoil": 10.91
       }
     },
     {

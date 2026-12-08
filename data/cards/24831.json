@@ -202,6 +202,18 @@
       }
     },
     {
+      "id": 726527,
+      "name": "Giratina",
+      "number": "045/103",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/726527_200w.jpg",
+      "regular_price": 0.18,
+      "variants": {
+        "Holofoil": 0.18,
+        "Reverse Holofoil": 0.28
+      }
+    },
+    {
       "id": 726528,
       "name": "Mega Golurk ex - 047/103",
       "number": "047/103",
@@ -974,6 +986,18 @@
       "variants": {
         "Normal": 0.11,
         "Reverse Holofoil": 0.24
+      }
+    },
+    {
+      "id": 727578,
+      "name": "Mantine",
+      "number": "025/103",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/727578_200w.jpg",
+      "regular_price": 0.14,
+      "variants": {
+        "Reverse Holofoil": 0.22,
+        "Normal": 0.14
       }
     },
     {

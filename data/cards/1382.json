@@ -217,6 +217,18 @@
       }
     },
     {
+      "id": 84939,
+      "name": "Dratini",
+      "number": "81/116",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84939_200w.jpg",
+      "regular_price": 0.57,
+      "variants": {
+        "Normal": 0.57,
+        "Reverse Holofoil": 7.78
+      }
+    },
+    {
       "id": 85092,
       "name": "Eevee (89)",
       "number": "89/116",

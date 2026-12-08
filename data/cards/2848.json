@@ -1723,6 +1723,18 @@
       }
     },
     {
+      "id": 246836,
+      "name": "Victini",
+      "number": "020/203",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/246836_200w.jpg",
+      "regular_price": 0.34,
+      "variants": {
+        "Holofoil": 0.34,
+        "Reverse Holofoil": 0.33
+      }
+    },
+    {
       "id": 246837,
       "name": "Galarian Articuno",
       "number": "063/203",

@@ -1650,6 +1650,18 @@
       }
     },
     {
+      "id": 90347,
+      "name": "Victini",
+      "number": "23/149",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90347_200w.jpg",
+      "regular_price": 1.13,
+      "variants": {
+        "Normal": 1.13,
+        "Reverse Holofoil": 6.01
+      }
+    },
+    {
       "id": 90382,
       "name": "Vileplume",
       "number": "3/149",

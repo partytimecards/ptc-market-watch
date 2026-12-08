@@ -250,6 +250,18 @@
       }
     },
     {
+      "id": 84932,
+      "name": "Dratini",
+      "number": "26/97",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84932_200w.jpg",
+      "regular_price": 13.98,
+      "variants": {
+        "Normal": 13.98,
+        "Reverse Holofoil": 85.0
+      }
+    },
+    {
       "id": 85216,
       "name": "Energy Recycle System",
       "number": "84/97",

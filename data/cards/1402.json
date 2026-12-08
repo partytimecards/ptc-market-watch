@@ -405,6 +405,17 @@
       }
     },
     {
+      "id": 85444,
+      "name": "Fighting Energy",
+      "number": "120/123",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85444_200w.jpg",
+      "regular_price": 17.42,
+      "variants": {
+        "Normal": 17.42
+      }
+    },
+    {
       "id": 85464,
       "name": "Fire Energy",
       "number": "116/123",
@@ -756,6 +767,18 @@
       "variants": {
         "Normal": 2.28,
         "Reverse Holofoil": 44.93
+      }
+    },
+    {
+      "id": 87184,
+      "name": "Mantine",
+      "number": "45/123",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87184_200w.jpg",
+      "regular_price": 1.03,
+      "variants": {
+        "Normal": 1.03,
+        "Reverse Holofoil": 7.16
       }
     },
     {

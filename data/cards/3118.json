@@ -1559,6 +1559,28 @@
       }
     },
     {
+      "id": 284050,
+      "name": "Giratina V",
+      "number": "130/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284050_200w.jpg",
+      "regular_price": 1.95,
+      "variants": {
+        "Holofoil": 1.95
+      }
+    },
+    {
+      "id": 284051,
+      "name": "Giratina VSTAR",
+      "number": "131/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284051_200w.jpg",
+      "regular_price": 2.38,
+      "variants": {
+        "Holofoil": 2.38
+      }
+    },
+    {
       "id": 284053,
       "name": "Goomy",
       "number": "132/196",
@@ -1840,6 +1862,18 @@
       "variants": {
         "Normal": 0.19,
         "Reverse Holofoil": 0.25
+      }
+    },
+    {
+      "id": 284088,
+      "name": "Fantina",
+      "number": "157/196",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284088_200w.jpg",
+      "regular_price": 0.11,
+      "variants": {
+        "Reverse Holofoil": 0.22,
+        "Normal": 0.11
       }
     },
     {
@@ -2142,6 +2176,28 @@
       }
     },
     {
+      "id": 284136,
+      "name": "Giratina V (Full Art)",
+      "number": "185/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284136_200w.jpg",
+      "regular_price": 19.55,
+      "variants": {
+        "Holofoil": 19.55
+      }
+    },
+    {
+      "id": 284137,
+      "name": "Giratina V (Alternate Full Art)",
+      "number": "186/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284137_200w.jpg",
+      "regular_price": 758.96,
+      "variants": {
+        "Holofoil": 758.96
+      }
+    },
+    {
       "id": 284138,
       "name": "Hisuian Goodra V (Full Art)",
       "number": "187/196",
@@ -2183,6 +2239,17 @@
       "regular_price": 1.28,
       "variants": {
         "Holofoil": 1.28
+      }
+    },
+    {
+      "id": 284144,
+      "name": "Fantina (Full Art)",
+      "number": "191/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284144_200w.jpg",
+      "regular_price": 2.39,
+      "variants": {
+        "Holofoil": 2.39
       }
     },
     {
@@ -2285,6 +2352,17 @@
       }
     },
     {
+      "id": 284156,
+      "name": "Giratina VSTAR (201) (Secret)",
+      "number": "201/196",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284156_200w.jpg",
+      "regular_price": 28.66,
+      "variants": {
+        "Holofoil": 28.66
+      }
+    },
+    {
       "id": 284157,
       "name": "Hisuian Goodra VSTAR (Secret)",
       "number": "202/196",
@@ -2326,6 +2404,17 @@
       "regular_price": 3.4,
       "variants": {
         "Holofoil": 3.4
+      }
+    },
+    {
+      "id": 284161,
+      "name": "Fantina (Secret)",
+      "number": "206/196",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284161_200w.jpg",
+      "regular_price": 4.13,
+      "variants": {
+        "Holofoil": 4.13
       }
     },
     {
@@ -2381,6 +2470,17 @@
       "regular_price": 5.14,
       "variants": {
         "Holofoil": 5.14
+      }
+    },
+    {
+      "id": 284167,
+      "name": "Giratina VSTAR (212) (Secret)",
+      "number": "212/196",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284167_200w.jpg",
+      "regular_price": 17.61,
+      "variants": {
+        "Holofoil": 17.61
       }
     },
     {

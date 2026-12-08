@@ -425,6 +425,18 @@
       }
     },
     {
+      "id": 86572,
+      "name": "Lady Outing",
+      "number": "87/107",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86572_200w.jpg",
+      "regular_price": 0.48,
+      "variants": {
+        "Normal": 0.48,
+        "Reverse Holofoil": 8.74
+      }
+    },
+    {
       "id": 86658,
       "name": "Latias Star",
       "number": "105/107",

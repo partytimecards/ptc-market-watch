@@ -309,6 +309,17 @@
       }
     },
     {
+      "id": 85739,
+      "name": "Giratina (Team Plasma)",
+      "number": "BW74",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85739_200w.jpg",
+      "regular_price": 480.36,
+      "variants": {
+        "Holofoil": 480.36
+      }
+    },
+    {
       "id": 85748,
       "name": "Glaceon - BW90",
       "number": "BW90",
@@ -350,6 +361,17 @@
       "regular_price": 77.87,
       "variants": {
         "Holofoil": 77.87
+      }
+    },
+    {
+      "id": 86435,
+      "name": "Keldeo - BW60 (Tinsel Holo)",
+      "number": "BW60",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86435_200w.jpg",
+      "regular_price": 8.02,
+      "variants": {
+        "Holofoil": 8.02
       }
     },
     {
@@ -861,6 +883,17 @@
       "regular_price": 91.0,
       "variants": {
         "Holofoil": 91.0
+      }
+    },
+    {
+      "id": 90346,
+      "name": "Victini - BW32",
+      "number": "BW32",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90346_200w.jpg",
+      "regular_price": 18.18,
+      "variants": {
+        "Holofoil": 18.18
       }
     },
     {
@@ -1494,6 +1527,28 @@
       "regular_price": 125.0,
       "variants": {
         "Holofoil": 125.0
+      }
+    },
+    {
+      "id": 228499,
+      "name": "Victini - 43/101 (Prerelease)",
+      "number": "43/101",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/228499_200w.jpg",
+      "regular_price": 62.42,
+      "variants": {
+        "Holofoil": 62.42
+      }
+    },
+    {
+      "id": 228500,
+      "name": "Victini - 43/101 (Prerelease) [Staff]",
+      "number": "43/101",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/228500_200w.jpg",
+      "regular_price": 1500.0,
+      "variants": {
+        "Holofoil": 1500.0
       }
     },
     {

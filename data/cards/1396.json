@@ -351,6 +351,18 @@
       }
     },
     {
+      "id": 85434,
+      "name": "Fighting Energy",
+      "number": "106/111",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85434_200w.jpg",
+      "regular_price": 0.35,
+      "variants": {
+        "1st Edition": 1.38,
+        "Unlimited": 0.35
+      }
+    },
+    {
       "id": 85453,
       "name": "Fire Energy",
       "number": "107/111",
@@ -624,6 +636,18 @@
       "variants": {
         "1st Edition": 5.28,
         "Unlimited": 1.32
+      }
+    },
+    {
+      "id": 87179,
+      "name": "Mantine",
+      "number": "064/111",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87179_200w.jpg",
+      "regular_price": 0.55,
+      "variants": {
+        "1st Edition": 2.66,
+        "Unlimited": 0.55
       }
     },
     {

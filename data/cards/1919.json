@@ -111,6 +111,18 @@
       }
     },
     {
+      "id": 130756,
+      "name": "Victini",
+      "number": "10/145",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/130756_200w.jpg",
+      "regular_price": 1.15,
+      "variants": {
+        "Holofoil": 1.15,
+        "Reverse Holofoil": 1.5
+      }
+    },
+    {
       "id": 130757,
       "name": "Litwick",
       "number": "11/145",
@@ -1954,6 +1966,17 @@
       "regular_price": 22.69,
       "variants": {
         "Holofoil": 22.69
+      }
+    },
+    {
+      "id": 131065,
+      "name": "Fighting Energy (Secret)",
+      "number": "169/145",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/131065_200w.jpg",
+      "regular_price": 25.83,
+      "variants": {
+        "Holofoil": 25.83
       }
     }
   ]

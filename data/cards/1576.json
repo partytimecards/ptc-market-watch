@@ -666,6 +666,17 @@
       }
     },
     {
+      "id": 101479,
+      "name": "Giratina EX",
+      "number": "57/98",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/101479_200w.jpg",
+      "regular_price": 26.75,
+      "variants": {
+        "Holofoil": 26.75
+      }
+    },
+    {
       "id": 101480,
       "name": "Goomy",
       "number": "58/98",
@@ -1073,6 +1084,17 @@
       "regular_price": 117.74,
       "variants": {
         "Holofoil": 117.74
+      }
+    },
+    {
+      "id": 101515,
+      "name": "Giratina EX (93 Full Art)",
+      "number": "93/98",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/101515_200w.jpg",
+      "regular_price": 166.68,
+      "variants": {
+        "Holofoil": 166.68
       }
     },
     {

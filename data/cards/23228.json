@@ -3,6 +3,18 @@
   "set_name": "SV03: Obsidian Flames",
   "cards": [
     {
+      "id": 509636,
+      "name": "Dratini",
+      "number": "157/197",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/509636_200w.jpg",
+      "regular_price": 0.22,
+      "variants": {
+        "Reverse Holofoil": 0.31,
+        "Normal": 0.22
+      }
+    },
+    {
       "id": 509637,
       "name": "Oddish",
       "number": "001/197",
@@ -501,6 +513,17 @@
       "variants": {
         "Normal": 0.16,
         "Reverse Holofoil": 0.25
+      }
+    },
+    {
+      "id": 509731,
+      "name": "Victini ex",
+      "number": "033/197",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/509731_200w.jpg",
+      "regular_price": 1.07,
+      "variants": {
+        "Holofoil": 1.07
       }
     },
     {

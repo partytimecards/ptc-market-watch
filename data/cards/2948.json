@@ -1704,6 +1704,18 @@
       }
     },
     {
+      "id": 263864,
+      "name": "Hunting Gloves",
+      "number": "142/172",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/263864_200w.jpg",
+      "regular_price": 0.08,
+      "variants": {
+        "Reverse Holofoil": 0.13,
+        "Normal": 0.08
+      }
+    },
+    {
       "id": 263865,
       "name": "Marnie's Pride",
       "number": "145/172",

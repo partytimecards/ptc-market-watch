@@ -117,6 +117,18 @@
       }
     },
     {
+      "id": 223003,
+      "name": "Victini",
+      "number": "07/73",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/223003_200w.jpg",
+      "regular_price": 0.18,
+      "variants": {
+        "Normal": 0.18,
+        "Reverse Holofoil": 0.31
+      }
+    },
+    {
       "id": 223004,
       "name": "Sizzlipede",
       "number": "09/73",

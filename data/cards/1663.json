@@ -289,6 +289,18 @@
       }
     },
     {
+      "id": 107023,
+      "name": "Dratini",
+      "number": "026/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/107023_200w.jpg",
+      "regular_price": 17.72,
+      "variants": {
+        "1st Edition": 89.3,
+        "Unlimited": 17.72
+      }
+    },
+    {
       "id": 107024,
       "name": "Farfetch'd",
       "number": "027/102",
@@ -1114,6 +1126,18 @@
       "variants": {
         "1st Edition": 27.21,
         "Unlimited": 1.08
+      }
+    },
+    {
+      "id": 107093,
+      "name": "Fighting Energy",
+      "number": "097/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/107093_200w.jpg",
+      "regular_price": 0.69,
+      "variants": {
+        "1st Edition": 6.04,
+        "Unlimited": 0.69
       }
     },
     {

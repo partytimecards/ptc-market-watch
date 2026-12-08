@@ -1785,6 +1785,18 @@
       }
     },
     {
+      "id": 138627,
+      "name": "Tormenting Spray",
+      "number": "125/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/138627_200w.jpg",
+      "regular_price": 0.13,
+      "variants": {
+        "Normal": 0.13,
+        "Reverse Holofoil": 0.2
+      }
+    },
+    {
       "id": 138628,
       "name": "Weakness Policy",
       "number": "126/147",

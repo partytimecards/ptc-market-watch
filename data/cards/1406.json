@@ -480,6 +480,65 @@
       }
     },
     {
+      "id": 85734,
+      "name": "Giratina (28)",
+      "number": "28/127",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85734_200w.jpg",
+      "regular_price": 20.43,
+      "variants": {
+        "Normal": 20.43,
+        "Reverse Holofoil": 29.99
+      }
+    },
+    {
+      "id": 85735,
+      "name": "Giratina (27)",
+      "number": "27/127",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85735_200w.jpg",
+      "regular_price": 11.78,
+      "variants": {
+        "Normal": 11.78,
+        "Reverse Holofoil": 33.08
+      }
+    },
+    {
+      "id": 85736,
+      "name": "Giratina (10)",
+      "number": "10/127",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85736_200w.jpg",
+      "regular_price": 162.48,
+      "variants": {
+        "Holofoil": 162.48,
+        "Reverse Holofoil": 165.72
+      }
+    },
+    {
+      "id": 85737,
+      "name": "Giratina (9)",
+      "number": "9/127",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85737_200w.jpg",
+      "regular_price": 67.94,
+      "variants": {
+        "Holofoil": 67.94,
+        "Reverse Holofoil": 50.47
+      }
+    },
+    {
+      "id": 85742,
+      "name": "Giratina LV.X",
+      "number": "124/127",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85742_200w.jpg",
+      "regular_price": 153.49,
+      "variants": {
+        "Holofoil": 153.49
+      }
+    },
+    {
       "id": 85816,
       "name": "Golduck",
       "number": "29/127",

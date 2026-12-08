@@ -1079,6 +1079,53 @@
       }
     },
     {
+      "id": 90343,
+      "name": "Victini (14)",
+      "number": "14/101",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90343_200w.jpg",
+      "regular_price": 14.75,
+      "variants": {
+        "Holofoil": 14.75,
+        "Reverse Holofoil": 12.42
+      }
+    },
+    {
+      "id": 90344,
+      "name": "Victini (15)",
+      "number": "15/101",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90344_200w.jpg",
+      "regular_price": 5.92,
+      "variants": {
+        "Holofoil": 5.92,
+        "Reverse Holofoil": 9.48
+      }
+    },
+    {
+      "id": 90345,
+      "name": "Victini (43)",
+      "number": "43/101",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90345_200w.jpg",
+      "regular_price": 11.78,
+      "variants": {
+        "Normal": 11.78,
+        "Reverse Holofoil": 20.88
+      }
+    },
+    {
+      "id": 90349,
+      "name": "Victini (98 Full Art)",
+      "number": "98/101",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90349_200w.jpg",
+      "regular_price": 213.67,
+      "variants": {
+        "Holofoil": 213.67
+      }
+    },
+    {
       "id": 90388,
       "name": "Virizion",
       "number": "13/101",

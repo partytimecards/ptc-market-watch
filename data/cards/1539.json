@@ -1125,6 +1125,17 @@
       }
     },
     {
+      "id": 149471,
+      "name": "Fighting Energy - 93/95 (Play! Pokemon)",
+      "number": "093/095",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/149471_200w.jpg",
+      "regular_price": 76.58,
+      "variants": {
+        "Holofoil": 76.58
+      }
+    },
+    {
       "id": 149472,
       "name": "Fire Energy - 89/95 (Play! Pokemon)",
       "number": "089/095",
@@ -1210,6 +1221,17 @@
       "regular_price": 3.53,
       "variants": {
         "Holofoil": 3.53
+      }
+    },
+    {
+      "id": 153055,
+      "name": "Fighting Energy - 110/114 (Play! Pokemon)",
+      "number": "110/114",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/153055_200w.jpg",
+      "regular_price": 3.55,
+      "variants": {
+        "Holofoil": 3.55
       }
     },
     {
@@ -3488,6 +3510,17 @@
       }
     },
     {
+      "id": 209529,
+      "name": "Dratini - 91/146 (City Championships)",
+      "number": "091/146",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/209529_200w.jpg",
+      "regular_price": 36.15,
+      "variants": {
+        "Normal": 36.15
+      }
+    },
+    {
       "id": 209530,
       "name": "Eevee - 84/108 (City Championships)",
       "number": "084/108",
@@ -3961,6 +3994,17 @@
       "regular_price": 245.0,
       "variants": {
         "Reverse Holofoil": 245.0
+      }
+    },
+    {
+      "id": 221172,
+      "name": "Dratini - 91/146 (City Championships) [Staff]",
+      "number": "091/146",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/221172_200w.jpg",
+      "regular_price": 199.99,
+      "variants": {
+        "Normal": 199.99
       }
     },
     {
@@ -5016,6 +5060,26 @@
       }
     },
     {
+      "id": 539119,
+      "name": "Double Colorless Energy - 90/108 (Latin America Championships)",
+      "number": "090/108",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/539119_200w.jpg",
+      "regular_price": 59.85,
+      "variants": {
+        "Reverse Holofoil": 59.85
+      }
+    },
+    {
+      "id": 539120,
+      "name": "Double Colorless Energy - 90/108 (Latin America Championships) [Staff]",
+      "number": "090/108",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/539120_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
       "id": 543904,
       "name": "Hypnotoxic Laser (Team Plasma)",
       "number": "123/135",
@@ -5408,6 +5472,28 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/658744_200w.jpg",
       "regular_price": null,
       "variants": {}
+    },
+    {
+      "id": 663284,
+      "name": "Iris's Fighting Spirit (Regional Championships) [Staff]",
+      "number": "149/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/663284_200w.jpg",
+      "regular_price": 217.0,
+      "variants": {
+        "Reverse Holofoil": 217.0
+      }
+    },
+    {
+      "id": 663287,
+      "name": "Iris's Fighting Spirit (Regional Championships)",
+      "number": "149/159",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/663287_200w.jpg",
+      "regular_price": 56.93,
+      "variants": {
+        "Reverse Holofoil": 56.93
+      }
     },
     {
       "id": 673433,

@@ -603,6 +603,18 @@
       }
     },
     {
+      "id": 84928,
+      "name": "Dratini",
+      "number": "53/82",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84928_200w.jpg",
+      "regular_price": 1.75,
+      "variants": {
+        "1st Edition": 4.58,
+        "Unlimited": 1.75
+      }
+    },
+    {
       "id": 84969,
       "name": "Drowzee",
       "number": "54/82",

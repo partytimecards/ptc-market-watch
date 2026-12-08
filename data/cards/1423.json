@@ -3,6 +3,17 @@
   "set_name": "Nintendo Promos",
   "cards": [
     {
+      "id": 83655,
+      "name": "Articuno ex - 032 (EX Collector's Window Tins)",
+      "number": "032",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83655_200w.jpg",
+      "regular_price": 214.9,
+      "variants": {
+        "Holofoil": 214.9
+      }
+    },
+    {
       "id": 83784,
       "name": "Beldum - 022 (e-League)",
       "number": "022",
@@ -68,6 +79,17 @@
       }
     },
     {
+      "id": 85931,
+      "name": "Groudon ex - 038 (EX Collector's Tins)",
+      "number": "038",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85931_200w.jpg",
+      "regular_price": 422.92,
+      "variants": {
+        "Holofoil": 422.92
+      }
+    },
+    {
       "id": 85934,
       "name": "Grovyle - 004 (e-League) [Winner]",
       "number": "004",
@@ -98,6 +120,17 @@
       "regular_price": 73.35,
       "variants": {
         "Normal": 73.35
+      }
+    },
+    {
+      "id": 86558,
+      "name": "Kyogre ex - 037 (EX Collector's Tins)",
+      "number": "037",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86558_200w.jpg",
+      "regular_price": 317.82,
+      "variants": {
+        "Holofoil": 317.82
       }
     },
     {
@@ -162,6 +195,17 @@
       "regular_price": 321.93,
       "variants": {
         "Holofoil": 321.93
+      }
+    },
+    {
+      "id": 87567,
+      "name": "Moltres ex - 031 (EX Collector's Window Tins)",
+      "number": "031",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87567_200w.jpg",
+      "regular_price": 300.0,
+      "variants": {
+        "Holofoil": 300.0
       }
     },
     {
@@ -275,6 +319,17 @@
       "regular_price": 50.88,
       "variants": {
         "Holofoil": 50.88
+      }
+    },
+    {
+      "id": 90724,
+      "name": "Zapdos ex - 033 (EX Collector's Window Tins)",
+      "number": "033",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90724_200w.jpg",
+      "regular_price": 150.74,
+      "variants": {
+        "Holofoil": 150.74
       }
     },
     {

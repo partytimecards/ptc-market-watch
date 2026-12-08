@@ -543,6 +543,18 @@
       }
     },
     {
+      "id": 85291,
+      "name": "Erika's Dratini",
+      "number": "042/132",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85291_200w.jpg",
+      "regular_price": 5.5,
+      "variants": {
+        "1st Edition": 17.03,
+        "Unlimited": 5.5
+      }
+    },
+    {
       "id": 85292,
       "name": "Erika's Exeggcute (43)",
       "number": "043/132",
@@ -708,6 +720,18 @@
       "variants": {
         "1st Edition": 4.46,
         "Unlimited": 1.79
+      }
+    },
+    {
+      "id": 85435,
+      "name": "Fighting Energy",
+      "number": "127/132",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85435_200w.jpg",
+      "regular_price": 0.67,
+      "variants": {
+        "1st Edition": 2.16,
+        "Unlimited": 0.67
       }
     },
     {

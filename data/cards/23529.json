@@ -1191,6 +1191,17 @@
       }
     },
     {
+      "id": 562158,
+      "name": "Basic Fighting Energy",
+      "number": "6",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/562158_200w.jpg",
+      "regular_price": 0.31,
+      "variants": {
+        "Reverse Holofoil": 0.31
+      }
+    },
+    {
       "id": 562159,
       "name": "Basic Metal Energy (Reverse Holofoil)",
       "number": "8",

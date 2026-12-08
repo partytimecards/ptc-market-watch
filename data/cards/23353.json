@@ -1876,6 +1876,39 @@
       }
     },
     {
+      "id": 534697,
+      "name": "Tinkatink",
+      "number": "165/091",
+      "rarity": "Shiny Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/534697_200w.jpg",
+      "regular_price": 8.25,
+      "variants": {
+        "Holofoil": 8.25
+      }
+    },
+    {
+      "id": 534699,
+      "name": "Tinkatuff",
+      "number": "166/091",
+      "rarity": "Shiny Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/534699_200w.jpg",
+      "regular_price": 8.66,
+      "variants": {
+        "Holofoil": 8.66
+      }
+    },
+    {
+      "id": 534704,
+      "name": "Tinkaton",
+      "number": "167/091",
+      "rarity": "Shiny Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/534704_200w.jpg",
+      "regular_price": 11.67,
+      "variants": {
+        "Holofoil": 11.67
+      }
+    },
+    {
       "id": 534724,
       "name": "Houndstone - 168/091",
       "number": "168/091",
@@ -2280,6 +2313,17 @@
       "regular_price": 3.45,
       "variants": {
         "Holofoil": 3.45
+      }
+    },
+    {
+      "id": 535127,
+      "name": "Ting-Lu ex",
+      "number": "244/091",
+      "rarity": "Hyper Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/535127_200w.jpg",
+      "regular_price": 5.35,
+      "variants": {
+        "Holofoil": 5.35
       }
     },
     {

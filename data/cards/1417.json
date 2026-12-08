@@ -386,6 +386,18 @@
       }
     },
     {
+      "id": 84935,
+      "name": "Dratini",
+      "number": "91/146",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84935_200w.jpg",
+      "regular_price": 11.06,
+      "variants": {
+        "Normal": 11.06,
+        "Reverse Holofoil": 28.49
+      }
+    },
+    {
       "id": 84944,
       "name": "Drifblim",
       "number": "53/146",
@@ -467,6 +479,18 @@
       "variants": {
         "Holofoil": 15.09,
         "Reverse Holofoil": 49.99
+      }
+    },
+    {
+      "id": 85733,
+      "name": "Giratina",
+      "number": "4/146",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85733_200w.jpg",
+      "regular_price": 95.92,
+      "variants": {
+        "Holofoil": 95.92,
+        "Reverse Holofoil": 55.98
       }
     },
     {

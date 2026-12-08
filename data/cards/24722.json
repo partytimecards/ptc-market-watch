@@ -146,6 +146,17 @@
       }
     },
     {
+      "id": 696830,
+      "name": "Victini",
+      "number": "013/128",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/696830_200w.jpg",
+      "regular_price": 0.15,
+      "variants": {
+        "Holofoil": 0.15
+      }
+    },
+    {
       "id": 696831,
       "name": "Zeraora",
       "number": "057/128",

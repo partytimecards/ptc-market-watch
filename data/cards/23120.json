@@ -1168,6 +1168,78 @@
       }
     },
     {
+      "id": 497515,
+      "name": "Tinkatink - 100/193",
+      "number": "100/193",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497515_200w.jpg",
+      "regular_price": 0.19,
+      "variants": {
+        "Reverse Holofoil": 0.3,
+        "Normal": 0.19
+      }
+    },
+    {
+      "id": 497516,
+      "name": "Tinkatink - 101/193",
+      "number": "101/193",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497516_200w.jpg",
+      "regular_price": 0.18,
+      "variants": {
+        "Reverse Holofoil": 0.23,
+        "Normal": 0.18
+      }
+    },
+    {
+      "id": 497517,
+      "name": "Tinkatink - 102/193",
+      "number": "102/193",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497517_200w.jpg",
+      "regular_price": 0.16,
+      "variants": {
+        "Reverse Holofoil": 0.35,
+        "Normal": 0.16
+      }
+    },
+    {
+      "id": 497518,
+      "name": "Tinkatuff - 103/193",
+      "number": "103/193",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497518_200w.jpg",
+      "regular_price": 0.17,
+      "variants": {
+        "Reverse Holofoil": 0.31,
+        "Normal": 0.17
+      }
+    },
+    {
+      "id": 497519,
+      "name": "Tinkatuff - 104/193",
+      "number": "104/193",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497519_200w.jpg",
+      "regular_price": 0.19,
+      "variants": {
+        "Normal": 0.19,
+        "Reverse Holofoil": 0.45
+      }
+    },
+    {
+      "id": 497520,
+      "name": "Tinkaton",
+      "number": "105/193",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497520_200w.jpg",
+      "regular_price": 0.22,
+      "variants": {
+        "Holofoil": 0.22,
+        "Reverse Holofoil": 0.33
+      }
+    },
+    {
       "id": 497521,
       "name": "Mankey",
       "number": "106/193",
@@ -1431,6 +1503,17 @@
       }
     },
     {
+      "id": 497543,
+      "name": "Ting-Lu ex",
+      "number": "127/193",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497543_200w.jpg",
+      "regular_price": 0.6,
+      "variants": {
+        "Holofoil": 0.6
+      }
+    },
+    {
       "id": 497544,
       "name": "Boss's Orders - 172/193",
       "number": "172/193",
@@ -1536,6 +1619,18 @@
       "variants": {
         "Normal": 0.1,
         "Reverse Holofoil": 0.16
+      }
+    },
+    {
+      "id": 497553,
+      "name": "Fighting Au Lait",
+      "number": "181/193",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497553_200w.jpg",
+      "regular_price": 0.13,
+      "variants": {
+        "Reverse Holofoil": 0.17,
+        "Normal": 0.13
       }
     },
     {
@@ -2293,6 +2388,28 @@
       }
     },
     {
+      "id": 497619,
+      "name": "Tinkatink - 216/193",
+      "number": "216/193",
+      "rarity": "Illustration Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497619_200w.jpg",
+      "regular_price": 26.15,
+      "variants": {
+        "Holofoil": 26.15
+      }
+    },
+    {
+      "id": 497620,
+      "name": "Tinkatuff - 217/193",
+      "number": "217/193",
+      "rarity": "Illustration Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497620_200w.jpg",
+      "regular_price": 32.05,
+      "variants": {
+        "Holofoil": 32.05
+      }
+    },
+    {
       "id": 497621,
       "name": "Paldean Tauros - 218/193",
       "number": "218/193",
@@ -2607,6 +2724,17 @@
       }
     },
     {
+      "id": 497649,
+      "name": "Tinkaton ex - 240/193",
+      "number": "240/193",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497649_200w.jpg",
+      "regular_price": 10.35,
+      "variants": {
+        "Holofoil": 10.35
+      }
+    },
+    {
       "id": 497650,
       "name": "Maschiff - 142/193",
       "number": "142/193",
@@ -2638,6 +2766,17 @@
       "regular_price": 4.94,
       "variants": {
         "Holofoil": 4.94
+      }
+    },
+    {
+      "id": 497653,
+      "name": "Ting-Lu ex - 243/193",
+      "number": "243/193",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497653_200w.jpg",
+      "regular_price": 1.39,
+      "variants": {
+        "Holofoil": 1.39
       }
     },
     {
@@ -2899,6 +3038,28 @@
       }
     },
     {
+      "id": 497681,
+      "name": "Tinkaton ex - 262/193",
+      "number": "262/193",
+      "rarity": "Special Illustration Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497681_200w.jpg",
+      "regular_price": 42.94,
+      "variants": {
+        "Holofoil": 42.94
+      }
+    },
+    {
+      "id": 497682,
+      "name": "Ting-Lu ex - 263/193",
+      "number": "263/193",
+      "rarity": "Special Illustration Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497682_200w.jpg",
+      "regular_price": 10.67,
+      "variants": {
+        "Holofoil": 10.67
+      }
+    },
+    {
       "id": 497684,
       "name": "Squawkabilly ex - 264/193",
       "number": "264/193",
@@ -3017,6 +3178,17 @@
       "regular_price": 6.7,
       "variants": {
         "Holofoil": 6.7
+      }
+    },
+    {
+      "id": 497696,
+      "name": "Ting-Lu ex - 275/193",
+      "number": "275/193",
+      "rarity": "Hyper Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497696_200w.jpg",
+      "regular_price": 3.72,
+      "variants": {
+        "Holofoil": 3.72
       }
     },
     {

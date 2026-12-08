@@ -652,17 +652,6 @@
       }
     },
     {
-      "id": 193275,
-      "name": "Squirtle - 33/214 (Premium Collection Promo)",
-      "number": "033/214",
-      "rarity": "Promo",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/193275_200w.jpg",
-      "regular_price": 11.11,
-      "variants": {
-        "Holofoil": 11.11
-      }
-    },
-    {
       "id": 212045,
       "name": "Raichu - 43/146 (Cosmos Holo)",
       "number": "043/146",
@@ -990,6 +979,17 @@
       "regular_price": 3.68,
       "variants": {
         "Holofoil": 3.68
+      }
+    },
+    {
+      "id": 228537,
+      "name": "Giratina - 97/214 (Cosmos Holo)",
+      "number": "097/214",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/228537_200w.jpg",
+      "regular_price": 47.31,
+      "variants": {
+        "Holofoil": 47.31
       }
     },
     {
@@ -1360,6 +1360,17 @@
       "regular_price": 16.12,
       "variants": {
         "Holofoil": 16.12
+      }
+    },
+    {
+      "id": 610743,
+      "name": "Tinkaton - 105/193 (Cosmos Holo)",
+      "number": "105/193",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/610743_200w.jpg",
+      "regular_price": 20.49,
+      "variants": {
+        "Holofoil": 20.49
       }
     },
     {

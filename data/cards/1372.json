@@ -1042,6 +1042,18 @@
       }
     },
     {
+      "id": 87181,
+      "name": "Mantine",
+      "number": "077/144",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87181_200w.jpg",
+      "regular_price": 18.93,
+      "variants": {
+        "Normal": 18.93,
+        "Reverse Holofoil": 120.66
+      }
+    },
+    {
       "id": 87314,
       "name": "Meowth",
       "number": "078/144",

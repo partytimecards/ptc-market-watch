@@ -1301,6 +1301,18 @@
       }
     },
     {
+      "id": 550154,
+      "name": "Ting-Lu",
+      "number": "110/167",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/550154_200w.jpg",
+      "regular_price": 0.24,
+      "variants": {
+        "Reverse Holofoil": 0.26,
+        "Holofoil": 0.24
+      }
+    },
+    {
       "id": 550155,
       "name": "Okidogi",
       "number": "111/167",

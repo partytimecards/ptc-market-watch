@@ -1587,6 +1587,17 @@
       }
     },
     {
+      "id": 211490,
+      "name": "Victini - 15/101",
+      "number": "015/101",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211490_200w.jpg",
+      "regular_price": 45.0,
+      "variants": {
+        "Holofoil": 45.0
+      }
+    },
+    {
       "id": 211491,
       "name": "Volcanion - 26/114",
       "number": "026/114",
@@ -2641,6 +2652,15 @@
       }
     },
     {
+      "id": 484446,
+      "name": "Giratina VSTAR",
+      "number": "131/196",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/484446_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
       "id": 484447,
       "name": "Charizard VSTAR",
       "number": "018/172",
@@ -2979,17 +2999,6 @@
       "variants": {}
     },
     {
-      "id": 599965,
-      "name": "Luxray ex - 068/167 (Meddling Sparks Premium Collection)",
-      "number": "068/167",
-      "rarity": "Promo",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/599965_200w.jpg",
-      "regular_price": 3.66,
-      "variants": {
-        "Holofoil": 3.66
-      }
-    },
-    {
       "id": 602875,
       "name": "Decidueye ex - 015/197",
       "number": "015/197",
@@ -3062,6 +3071,17 @@
       "regular_price": 4.26,
       "variants": {
         "Normal": 4.26
+      }
+    },
+    {
+      "id": 646170,
+      "name": "Victini - 208",
+      "number": "208",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/646170_200w.jpg",
+      "regular_price": 2.96,
+      "variants": {
+        "Holofoil": 2.96
       }
     },
     {

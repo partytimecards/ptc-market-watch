@@ -385,6 +385,17 @@
       }
     },
     {
+      "id": 85441,
+      "name": "Fighting Energy",
+      "number": "108/108",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85441_200w.jpg",
+      "regular_price": 6.61,
+      "variants": {
+        "Holofoil": 6.61
+      }
+    },
+    {
       "id": 85462,
       "name": "Fire Energy",
       "number": "104/108",
