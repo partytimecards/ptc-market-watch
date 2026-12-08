@@ -9,9 +9,8 @@ BASE = "https://tcgcsv.com/tcgplayer/3"
 TCGDEX = "https://api.tcgdex.net/v2/en"
 SET_META = DATA / "set_metadata.json"
 
-# Keep actual English expansions and standalone special expansions.
-# Remove promos, subsets, decks, kits, accessories, and boxed products
-# that TCGCSV lists as separate catalog groups.
+# Track standard English expansions and special sets/subsets together.
+# Promo-only catalog groups are kept in their own performance category.
 EXCLUDE_EXACT = {
     "Alternate Art Promos", "Best of Promos", "Blister Exclusives",
     "Burger King Promos", "Countdown Calendar Promos", "Deck Exclusives",
