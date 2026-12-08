@@ -41,7 +41,7 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 .value.up,.value.down{font-weight:500}
 .mover{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed #d1bd95}
 .detail{display:none;background:#fffaf0;border:1px solid #b59b70;padding:14px;border-radius:6px;margin-top:12px}
-.detail.show{display:block;scroll-margin-top:18px}.detail-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;padding:8px 12px;border:1px solid #b59b70;border-radius:6px;background:#f5e8ca;color:#624b2d;font:700 13px "Nunito",sans-serif;cursor:pointer}.detail-back:hover{background:#eddbb5}.detail .card-tools{display:flex;gap:8px;align-items:center;margin:12px 0}.detail .card-tools input{flex:1;min-width:180px}.card-thumb{width:48px;height:66px;object-fit:contain;vertical-align:middle;margin-right:8px;border-radius:4px;background:#f1e5cb}.card-entry{white-space:nowrap}.detail table{min-width:760px}.detail td{vertical-align:middle}
+.detail.show{display:block;scroll-margin-top:18px}.detail-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;padding:8px 12px;border:1px solid #b59b70;border-radius:6px;background:#f5e8ca;color:#624b2d;font:700 13px "Nunito",sans-serif;cursor:pointer}.detail-back:hover{background:#eddbb5}.detail .card-tools{display:flex;gap:8px;align-items:center;margin:12px 0}.detail .card-tools input{flex:1;min-width:180px}.card-price-sort{border:0;background:transparent;color:inherit;font:inherit;font-weight:800;letter-spacing:.7px;text-transform:uppercase;cursor:pointer;padding:0}.card-price-sort:hover{color:#ad6657}.card-reset{flex:0 0 auto;border:1px solid #c7ad83;border-radius:5px;background:#f2e7d2;color:#725b40;padding:8px 11px;font:800 11px "Nunito",sans-serif;cursor:pointer}.card-reset:hover{background:#ead9b9}.card-thumb{width:48px;height:66px;object-fit:contain;vertical-align:middle;margin-right:8px;border-radius:4px;background:#f1e5cb}.card-entry{white-space:nowrap}.detail table{min-width:760px}.detail td{vertical-align:middle}
 .notice{padding:12px;border:1px solid #c29b4e;background:#f7edcf;color:#70582c;border-radius:6px;font-size:12px;margin-top:18px}
 .foot{color:#786d59;font-size:11px;line-height:1.7;margin-top:22px;border-top:1px dashed #bca77f;padding-top:14px}
 @media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.cols,.category-grid{grid-template-columns:1fr}}
@@ -179,9 +179,16 @@ function renderSets(){
   const chosen=allSets().find(x=>String(x.id)===tr.dataset.setId);if(chosen)openSetDetail(chosen,document.getElementById("detail"));
  };
 }
-function renderCardRows(cards,query=""){
+function renderCardRows(cards,query="",sortMode="default",sortDirection="desc"){
  const q=query.trim().toLowerCase();
  const visible=cards.filter(c=>[c.name,c.number,c.rarity].some(v=>String(v||"").toLowerCase().includes(q)));
+ if(sortMode==="price")visible.sort((a,b)=>{
+  const av=a.regular_price===null||a.regular_price===undefined||a.regular_price===""?null:Number(a.regular_price);
+  const bv=b.regular_price===null||b.regular_price===undefined||b.regular_price===""?null:Number(b.regular_price);
+  const aValid=av!==null&&Number.isFinite(av),bValid=bv!==null&&Number.isFinite(bv);
+  if(!aValid&&!bValid)return 0;if(!aValid)return 1;if(!bValid)return -1;
+  return (av-bv)*(sortDirection==="asc"?1:-1);
+ });
  document.getElementById("card-count").textContent=visible.length+" of "+cards.length+" cards";
  document.getElementById("card-rows").innerHTML=visible.map(c=>'<tr><td class="card-entry">'+(c.image?'<img class="card-thumb" loading="lazy" src="'+esc(c.image)+'" alt="">':'')+esc(c.name)+'</td><td>'+esc(c.number)+'</td><td>'+esc(c.rarity||"—")+'</td><td class="num">'+money(c.regular_price)+'</td><td>'+esc(Object.keys(c.variants||{}).filter(k=>!k.toLowerCase().includes("1st edition")).join(", ")||"No price")+'</td></tr>').join("")||'<tr><td colspan="5">No cards match that search.</td></tr>';
 }
@@ -195,9 +202,14 @@ async function openSetDetail(x,el){
   if(!r.ok)throw new Error("Card list request failed (HTTP "+r.status+").");
   const j=await r.json(),cards=j.cards||[];
   cards.sort((a,b)=>String(a.number||"").localeCompare(String(b.number||""),undefined,{numeric:true}));
-  el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><div class="head"><div><h2>'+esc(x.name)+'</h2><div class="muted">'+(x.release_date?"Released "+esc(x.release_date)+" · ":"")+esc(x.series||x.era||"")+'</div></div><div class="muted">7D '+pct(x.change_7d)+' · 30D '+pct(x.change_30d)+' · 90D '+pct(x.change_90d)+' · 1Y '+pct(x.change_365d)+'</div></div><div class="card-tools"><input id="card-search" placeholder="Search cards by Pokémon, number, or rarity…"><span class="muted" id="card-count"></span></div><div style="overflow:auto;max-height:620px"><table><thead><tr><th>Card</th><th>Number</th><th>Rarity</th><th class="num">Current price</th><th>Available finishes</th></tr></thead><tbody id="card-rows"></tbody></table></div>';
-  renderCardRows(cards);
-  document.getElementById("card-search").addEventListener("input",e=>renderCardRows(cards,e.target.value));
+  el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><div class="head"><div><h2>'+esc(x.name)+'</h2><div class="muted">'+(x.release_date?"Released "+esc(x.release_date)+" · ":"")+esc(x.series||x.era||"")+'</div></div><div class="muted">7D '+pct(x.change_7d)+' · 30D '+pct(x.change_30d)+' · 90D '+pct(x.change_90d)+' · 1Y '+pct(x.change_365d)+'</div></div><div class="card-tools"><input id="card-search" placeholder="Search cards by Pokémon, number, or rarity…"><button class="card-reset" id="card-reset" type="button" title="Clear search and restore the original card order">Reset view</button><span class="muted" id="card-count"></span></div><div style="overflow:auto;max-height:620px"><table><thead><tr><th>Card</th><th>Number</th><th>Rarity</th><th class="num"><button class="card-price-sort" id="card-price-sort" type="button" aria-label="Sort by current price">Current price <span id="card-price-mark"></span></button></th><th>Available finishes</th></tr></thead><tbody id="card-rows"></tbody></table></div>';
+  let cardSortMode="default",cardSortDirection="desc";
+  const search=document.getElementById("card-search"),priceSort=document.getElementById("card-price-sort"),priceMark=document.getElementById("card-price-mark");
+  const renderCurrentCards=()=>{renderCardRows(cards,search.value,cardSortMode,cardSortDirection);priceMark.textContent=cardSortMode==="price"?(cardSortDirection==="desc"?" ▼":" ▲"):"";};
+  renderCurrentCards();
+  search.addEventListener("input",renderCurrentCards);
+  priceSort.addEventListener("click",()=>{if(cardSortMode==="price")cardSortDirection=cardSortDirection==="desc"?"asc":"desc";else{cardSortMode="price";cardSortDirection="desc";}renderCurrentCards();});
+  document.getElementById("card-reset").addEventListener("click",()=>{search.value="";cardSortMode="default";cardSortDirection="desc";renderCurrentCards();});
  }catch(err){el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><b>'+esc(x.name)+'</b><p class="muted">'+esc(err.message)+'</p><p class="muted">The set is listed, but its individual card file could not be loaded.</p>'}
 }
 function renderMovers(){
