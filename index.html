@@ -133,7 +133,7 @@ function renderMovers(){
  const a=allSets().filter(x=>x.change_30d!=null).sort((x,y)=>y.change_30d-x.change_30d);
  const leaders=a.slice(0,4),laggards=a.slice(-4).reverse(),used=new Set();
  const rows=[...leaders,...laggards].filter(x=>{const id=String(x.id);if(used.has(id))return false;used.add(id);return true;});
- document.getElementById("movers").innerHTML=rows.map(x=>'<div class="mover"><span>'+esc(x.name)+'<small class="set-sub"> · '+(x.category==="special"?"Special / subset":"Expansion")+'</small></span><b class="'+moveClass(x.change_30d)+'">'+pct(x.change_30d)+'</b></div>').join("")||"Not enough history yet.";
+ document.getElementById("movers").innerHTML=rows.map(x=>'<div class="mover"><span>'+esc(x.name)+'<small class="set-sub"> · '+(x.set_type|| (x.category==="special"?"Special Set":"Expansion"))+'</small></span><b class="'+moveClass(x.change_30d)+'">'+pct(x.change_30d)+'</b></div>').join("")||"Not enough history yet.";
 }
 function renderEras(){
  const groups={};allSets().forEach(x=>{const key=x.series||x.era||"Other";(groups[key]??=[]).push(x)});
