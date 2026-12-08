@@ -1,11 +1,11 @@
 {
   "as_of": "2026-12-08",
   "summary": {
-    "regular_market_value": 620818.86,
-    "change_7d": 19.71,
-    "change_30d": 1.08,
-    "change_90d": 44.24,
-    "change_365d": 109.49,
+    "regular_market_value": 481585.41,
+    "change_7d": 1.17,
+    "change_30d": 4.58,
+    "change_90d": 29.15,
+    "change_365d": 79.27,
     "set_count": 124,
     "card_count": 18626,
     "priced_count": 18604,
@@ -79,16 +79,16 @@
       "category": "main",
       "name": "Base Set (Shadowless)",
       "era": "Wizards / Classic",
-      "regular_value": 112105.79,
-      "master_estimate": 118485.32,
+      "regular_value": 6821.51,
+      "master_estimate": 6821.51,
       "card_count": 100,
       "priced_count": 100,
       "coverage": 1.0,
-      "change_7d": 756.48,
-      "change_30d": -0.03,
-      "change_90d": 701.82,
+      "change_7d": -1.29,
+      "change_30d": -1.26,
+      "change_90d": 20.41,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 807.73
+      "change_365d": 16.07
     },
     {
       "id": 605,
@@ -495,16 +495,16 @@
       "category": "main",
       "name": "Fossil",
       "era": "Wizards / Classic",
-      "regular_value": 4231.95,
-      "master_estimate": 5467.21,
+      "regular_value": 1235.26,
+      "master_estimate": 1235.26,
       "card_count": 62,
       "priced_count": 62,
       "coverage": 1.0,
-      "change_7d": 0.61,
-      "change_30d": 6.83,
-      "change_90d": 20.76,
+      "change_7d": 0.52,
+      "change_30d": 2.29,
+      "change_90d": 2.81,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 86.64
+      "change_365d": 63.41
     },
     {
       "id": 1405,
@@ -527,32 +527,32 @@
       "category": "main",
       "name": "Gym Challenge",
       "era": "Wizards / Classic",
-      "regular_value": 7851.23,
-      "master_estimate": 11121.3,
+      "regular_value": 3270.07,
+      "master_estimate": 3270.07,
       "card_count": 131,
       "priced_count": 131,
       "coverage": 1.0,
-      "change_7d": 1.82,
-      "change_30d": 1.77,
-      "change_90d": 23.38,
+      "change_7d": 0.24,
+      "change_30d": 2.07,
+      "change_90d": 4.73,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 53.47
+      "change_365d": 43.93
     },
     {
       "id": 1441,
       "category": "main",
       "name": "Gym Heroes",
       "era": "Wizards / Classic",
-      "regular_value": 5513.94,
-      "master_estimate": 7698.73,
+      "regular_value": 2184.79,
+      "master_estimate": 2184.79,
       "card_count": 130,
       "priced_count": 130,
       "coverage": 1.0,
-      "change_7d": 0.38,
-      "change_30d": 2.22,
-      "change_90d": 20.2,
+      "change_7d": 0.62,
+      "change_30d": 3.52,
+      "change_90d": 8.25,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 64.82
+      "change_365d": 56.82
     },
     {
       "id": 1402,
@@ -575,16 +575,16 @@
       "category": "main",
       "name": "Jungle",
       "era": "Wizards / Classic",
-      "regular_value": 3647.1,
-      "master_estimate": 4774.98,
+      "regular_value": 1127.88,
+      "master_estimate": 1127.88,
       "card_count": 64,
       "priced_count": 64,
       "coverage": 1.0,
-      "change_7d": 0.13,
-      "change_30d": 0.75,
-      "change_90d": 28.14,
+      "change_7d": 0.59,
+      "change_30d": 0.61,
+      "change_90d": 2.84,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 61.03
+      "change_365d": 61.21
     },
     {
       "id": 1522,
@@ -809,64 +809,64 @@
       "category": "main",
       "name": "Neo Destiny",
       "era": "Wizards / Classic",
-      "regular_value": 23708.88,
-      "master_estimate": 35297.72,
+      "regular_value": 14256.82,
+      "master_estimate": 14256.82,
       "card_count": 111,
       "priced_count": 111,
       "coverage": 1.0,
-      "change_7d": -0.67,
-      "change_30d": -32.19,
-      "change_90d": -41.39,
+      "change_7d": 2.83,
+      "change_30d": 40.01,
+      "change_90d": 38.24,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 27.43
+      "change_365d": 16.75
     },
     {
       "id": 1434,
       "category": "main",
       "name": "Neo Discovery",
       "era": "Wizards / Classic",
-      "regular_value": 5023.78,
-      "master_estimate": 7736.08,
+      "regular_value": 2712.3,
+      "master_estimate": 2712.3,
       "card_count": 75,
       "priced_count": 75,
       "coverage": 1.0,
-      "change_7d": 1.26,
-      "change_30d": -3.06,
-      "change_90d": 12.88,
+      "change_7d": 2.14,
+      "change_30d": 3.98,
+      "change_90d": 14.56,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 64.3
+      "change_365d": 82.5
     },
     {
       "id": 1396,
       "category": "main",
       "name": "Neo Genesis",
       "era": "Wizards / Classic",
-      "regular_value": 5984.47,
-      "master_estimate": 8189.12,
+      "regular_value": 2204.65,
+      "master_estimate": 2204.65,
       "card_count": 109,
       "priced_count": 109,
       "coverage": 1.0,
-      "change_7d": -0.48,
-      "change_30d": 2.68,
-      "change_90d": 21.84,
+      "change_7d": 0.94,
+      "change_30d": 0.58,
+      "change_90d": 7.03,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 44.72
+      "change_365d": 55.94
     },
     {
       "id": 1389,
       "category": "main",
       "name": "Neo Revelation",
       "era": "Wizards / Classic",
-      "regular_value": 6857.25,
-      "master_estimate": 10224.06,
+      "regular_value": 3766.62,
+      "master_estimate": 3766.62,
       "card_count": 66,
       "priced_count": 66,
       "coverage": 1.0,
-      "change_7d": -22.49,
-      "change_30d": 5.23,
-      "change_90d": 18.61,
+      "change_7d": 0.8,
+      "change_30d": -0.65,
+      "change_90d": 13.17,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 96.18
+      "change_365d": 47.58
     },
     {
       "id": 1412,
@@ -1705,16 +1705,16 @@
       "category": "main",
       "name": "Team Rocket",
       "era": "Wizards / Classic",
-      "regular_value": 3954.18,
-      "master_estimate": 6019.4,
+      "regular_value": 2065.22,
+      "master_estimate": 2065.22,
       "card_count": 82,
       "priced_count": 82,
       "coverage": 1.0,
-      "change_7d": -0.06,
-      "change_30d": 5.82,
-      "change_90d": 5.04,
+      "change_7d": 0.01,
+      "change_30d": 2.46,
+      "change_90d": 6.24,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 25.24
+      "change_365d": 44.62
     },
     {
       "id": 3179,
@@ -3406,11 +3406,11 @@
       },
       {
         "date": "2026-12-03",
-        "index": 98.85
+        "index": 98.78
       },
       {
         "date": "2026-12-08",
-        "index": 119.71
+        "index": 101.17
       }
     ],
     "30d": [
@@ -3420,27 +3420,27 @@
       },
       {
         "date": "2026-11-12",
-        "index": 101.11
+        "index": 101.64
       },
       {
         "date": "2026-11-19",
-        "index": 98.89
+        "index": 98.17
       },
       {
         "date": "2026-11-26",
-        "index": 98.75
+        "index": 100.75
       },
       {
         "date": "2026-12-01",
-        "index": 84.43
+        "index": 103.37
       },
       {
         "date": "2026-12-03",
-        "index": 83.46
+        "index": 102.11
       },
       {
         "date": "2026-12-08",
-        "index": 101.08
+        "index": 104.58
       }
     ],
     "90d": [
@@ -3450,43 +3450,43 @@
       },
       {
         "date": "2026-09-10",
-        "index": 101.02
+        "index": 101.2
       },
       {
         "date": "2026-10-29",
-        "index": 135.63
+        "index": 115.53
       },
       {
         "date": "2026-11-05",
-        "index": 117.62
+        "index": 121.12
       },
       {
         "date": "2026-11-08",
-        "index": 142.47
+        "index": 123.23
       },
       {
         "date": "2026-11-12",
-        "index": 144.06
+        "index": 125.25
       },
       {
         "date": "2026-11-19",
-        "index": 140.9
+        "index": 120.99
       },
       {
         "date": "2026-11-26",
-        "index": 140.72
+        "index": 124.19
       },
       {
         "date": "2026-12-01",
-        "index": 120.27
+        "index": 127.4
       },
       {
         "date": "2026-12-03",
-        "index": 118.88
+        "index": 125.84
       },
       {
         "date": "2026-12-08",
-        "index": 144.03
+        "index": 128.91
       }
     ],
     "365d": [
@@ -3496,203 +3496,203 @@
       },
       {
         "date": "2025-12-11",
-        "index": 99.61
+        "index": 100.42
       },
       {
         "date": "2025-12-18",
-        "index": 99.21
+        "index": 101.79
       },
       {
         "date": "2025-12-25",
-        "index": 99.05
+        "index": 101.45
       },
       {
         "date": "2026-01-01",
-        "index": 100.54
+        "index": 99.42
       },
       {
         "date": "2026-01-08",
-        "index": 100.73
+        "index": 99.74
       },
       {
         "date": "2026-01-15",
-        "index": 101.39
+        "index": 100.91
       },
       {
         "date": "2026-01-22",
-        "index": 106.61
+        "index": 106.57
       },
       {
         "date": "2026-01-29",
-        "index": 135.98
+        "index": 138.29
       },
       {
         "date": "2026-02-05",
-        "index": 137.31
+        "index": 139.25
       },
       {
         "date": "2026-02-12",
-        "index": 133.05
+        "index": 138.74
       },
       {
         "date": "2026-02-19",
-        "index": 139.05
+        "index": 141.24
       },
       {
         "date": "2026-02-26",
-        "index": 161.45
+        "index": 168.52
       },
       {
         "date": "2026-03-05",
-        "index": 138.93
+        "index": 140.78
       },
       {
         "date": "2026-03-12",
-        "index": 143.5
+        "index": 145.45
       },
       {
         "date": "2026-03-19",
-        "index": 136.71
+        "index": 139.57
       },
       {
         "date": "2026-03-26",
-        "index": 136.75
+        "index": 141.59
       },
       {
         "date": "2026-04-02",
-        "index": 141.79
+        "index": 146.18
       },
       {
         "date": "2026-04-09",
-        "index": 143.39
+        "index": 145.83
       },
       {
         "date": "2026-04-16",
-        "index": 129.95
+        "index": 128.27
       },
       {
         "date": "2026-04-23",
-        "index": 116.66
+        "index": 112.05
       },
       {
         "date": "2026-04-30",
-        "index": 111.67
+        "index": 110.57
       },
       {
         "date": "2026-05-07",
-        "index": 116.08
+        "index": 113.71
       },
       {
         "date": "2026-05-14",
-        "index": 111.98
+        "index": 113.28
       },
       {
         "date": "2026-05-21",
-        "index": 113.89
+        "index": 114.37
       },
       {
         "date": "2026-05-28",
-        "index": 117.6
+        "index": 116.93
       },
       {
         "date": "2026-06-04",
-        "index": 116.5
+        "index": 118.54
       },
       {
         "date": "2026-06-11",
-        "index": 121.02
+        "index": 116.51
       },
       {
         "date": "2026-06-18",
-        "index": 120.55
+        "index": 119.34
       },
       {
         "date": "2026-06-25",
-        "index": 116.68
+        "index": 118.57
       },
       {
         "date": "2026-07-02",
-        "index": 126.47
+        "index": 122.33
       },
       {
         "date": "2026-07-09",
-        "index": 127.1
+        "index": 123.3
       },
       {
         "date": "2026-07-16",
-        "index": 124.12
+        "index": 122.23
       },
       {
         "date": "2026-07-23",
-        "index": 126.14
+        "index": 123.48
       },
       {
         "date": "2026-07-30",
-        "index": 130.6
+        "index": 126.07
       },
       {
         "date": "2026-08-06",
-        "index": 130.42
+        "index": 125.65
       },
       {
         "date": "2026-08-13",
-        "index": 131.47
+        "index": 126.52
       },
       {
         "date": "2026-08-20",
-        "index": 135.57
-      },
-      {
-        "date": "2026-08-27",
         "index": 130.75
       },
       {
+        "date": "2026-08-27",
+        "index": 129.86
+      },
+      {
         "date": "2026-09-03",
-        "index": 133.69
+        "index": 128.22
       },
       {
         "date": "2026-09-09",
-        "index": 139.78
+        "index": 132.78
       },
       {
         "date": "2026-09-10",
-        "index": 139.76
+        "index": 132.8
       },
       {
         "date": "2026-10-29",
-        "index": 190.79
+        "index": 153.52
       },
       {
         "date": "2026-11-05",
-        "index": 164.97
+        "index": 161.66
       },
       {
         "date": "2026-11-08",
-        "index": 201.12
+        "index": 164.64
       },
       {
         "date": "2026-11-12",
-        "index": 203.51
+        "index": 167.54
       },
       {
         "date": "2026-11-19",
-        "index": 198.96
+        "index": 161.67
       },
       {
         "date": "2026-11-26",
-        "index": 198.81
+        "index": 166.24
       },
       {
         "date": "2026-12-01",
-        "index": 169.05
+        "index": 170.63
       },
       {
         "date": "2026-12-03",
-        "index": 167.73
+        "index": 169.23
       },
       {
         "date": "2026-12-08",
-        "index": 203.57
+        "index": 172.74
       }
     ],
     "all": [
@@ -3702,587 +3702,587 @@
       },
       {
         "date": "2024-02-15",
-        "index": 99.44
+        "index": 99.55
       },
       {
         "date": "2024-02-22",
-        "index": 101.59
+        "index": 99.68
       },
       {
         "date": "2024-02-29",
-        "index": 105.34
+        "index": 103.34
       },
       {
         "date": "2024-03-07",
-        "index": 105.27
+        "index": 103.65
       },
       {
         "date": "2024-03-14",
-        "index": 106.34
+        "index": 104.83
       },
       {
         "date": "2024-03-21",
-        "index": 103.8
+        "index": 104.44
       },
       {
         "date": "2024-03-28",
-        "index": 106.42
+        "index": 104.66
       },
       {
         "date": "2024-04-04",
-        "index": 106.85
+        "index": 105.19
       },
       {
         "date": "2024-04-11",
-        "index": 109.3
+        "index": 107.37
       },
       {
         "date": "2024-04-18",
-        "index": 107.86
+        "index": 106.48
       },
       {
         "date": "2024-04-25",
-        "index": 108.87
+        "index": 106.77
       },
       {
         "date": "2024-05-02",
-        "index": 109.21
+        "index": 107.06
       },
       {
         "date": "2024-05-09",
-        "index": 111.98
+        "index": 109.91
       },
       {
         "date": "2024-05-16",
-        "index": 115.97
+        "index": 111.37
       },
       {
         "date": "2024-05-23",
-        "index": 118.12
+        "index": 111.78
       },
       {
         "date": "2024-05-30",
-        "index": 117.63
+        "index": 111.02
       },
       {
         "date": "2024-06-06",
-        "index": 118.47
+        "index": 111.4
       },
       {
         "date": "2024-06-13",
-        "index": 120.38
+        "index": 113.55
       },
       {
         "date": "2024-06-20",
-        "index": 113.23
+        "index": 111.28
       },
       {
         "date": "2024-06-27",
-        "index": 111.81
+        "index": 109.71
       },
       {
         "date": "2024-07-04",
-        "index": 111.59
+        "index": 109.53
       },
       {
         "date": "2024-07-11",
-        "index": 160.8
+        "index": 166.33
       },
       {
         "date": "2024-07-18",
-        "index": 160.03
+        "index": 164.69
       },
       {
         "date": "2024-07-25",
-        "index": 160.05
+        "index": 164.95
       },
       {
         "date": "2024-08-01",
-        "index": 159.7
+        "index": 164.57
       },
       {
         "date": "2024-08-08",
-        "index": 161.27
+        "index": 165.94
       },
       {
         "date": "2024-08-15",
-        "index": 161.09
+        "index": 166.07
       },
       {
         "date": "2024-08-22",
-        "index": 155.29
+        "index": 159.21
       },
       {
         "date": "2024-08-29",
-        "index": 158.65
+        "index": 163.28
       },
       {
         "date": "2024-09-05",
-        "index": 160.46
+        "index": 165.29
       },
       {
         "date": "2024-09-12",
-        "index": 159.7
+        "index": 164.4
       },
       {
         "date": "2024-09-19",
-        "index": 149.24
+        "index": 152.44
       },
       {
         "date": "2024-09-26",
-        "index": 191.14
+        "index": 200.74
       },
       {
         "date": "2024-10-03",
-        "index": 193.62
+        "index": 203.6
       },
       {
         "date": "2024-10-10",
-        "index": 111.95
+        "index": 109.12
       },
       {
         "date": "2024-10-17",
-        "index": 112.23
+        "index": 110.04
       },
       {
         "date": "2024-10-24",
-        "index": 112.74
+        "index": 110.71
       },
       {
         "date": "2024-10-31",
-        "index": 113.67
+        "index": 111.86
       },
       {
         "date": "2024-11-07",
-        "index": 129.95
+        "index": 131.1
       },
       {
         "date": "2024-11-14",
-        "index": 130.43
+        "index": 131.61
       },
       {
         "date": "2024-11-21",
-        "index": 133.51
+        "index": 135.69
       },
       {
         "date": "2024-11-28",
-        "index": 127.8
+        "index": 129.95
       },
       {
         "date": "2024-12-05",
-        "index": 129.77
+        "index": 132.01
       },
       {
         "date": "2024-12-12",
-        "index": 127.72
+        "index": 132.54
       },
       {
         "date": "2024-12-19",
-        "index": 148.92
+        "index": 139.55
       },
       {
         "date": "2024-12-26",
-        "index": 154.49
+        "index": 145.64
       },
       {
         "date": "2025-01-02",
-        "index": 153.84
+        "index": 145.47
       },
       {
         "date": "2025-01-09",
-        "index": 138.44
+        "index": 126.8
       },
       {
         "date": "2025-01-16",
-        "index": 139.16
+        "index": 127.51
       },
       {
         "date": "2025-01-23",
-        "index": 152.42
+        "index": 147.64
       },
       {
         "date": "2025-01-30",
-        "index": 173.85
+        "index": 168.79
       },
       {
         "date": "2025-02-06",
-        "index": 177.13
+        "index": 173.34
       },
       {
         "date": "2025-02-13",
-        "index": 177.05
+        "index": 176.97
       },
       {
         "date": "2025-02-20",
-        "index": 194.09
+        "index": 196.24
       },
       {
         "date": "2025-02-27",
-        "index": 193.56
+        "index": 196.45
       },
       {
         "date": "2025-03-06",
-        "index": 165.8
+        "index": 161.63
       },
       {
         "date": "2025-03-13",
-        "index": 153.98
+        "index": 160.7
       },
       {
         "date": "2025-03-20",
-        "index": 155.55
+        "index": 162.16
       },
       {
         "date": "2025-03-27",
-        "index": 155.45
+        "index": 161.73
       },
       {
         "date": "2025-04-03",
-        "index": 156.84
+        "index": 163.36
       },
       {
         "date": "2025-04-10",
-        "index": 139.66
+        "index": 143.12
       },
       {
         "date": "2025-04-17",
-        "index": 141.01
+        "index": 144.48
       },
       {
         "date": "2025-04-24",
-        "index": 141.38
+        "index": 145.04
       },
       {
         "date": "2025-05-01",
-        "index": 138.43
+        "index": 138.9
       },
       {
         "date": "2025-05-08",
-        "index": 149.85
+        "index": 151.4
       },
       {
         "date": "2025-05-15",
-        "index": 145.14
+        "index": 148.82
       },
       {
         "date": "2025-05-22",
-        "index": 146.2
+        "index": 149.95
       },
       {
         "date": "2025-05-29",
-        "index": 144.27
+        "index": 147.51
       },
       {
         "date": "2025-06-05",
-        "index": 144.68
+        "index": 148.15
       },
       {
         "date": "2025-06-12",
-        "index": 141.13
+        "index": 144.43
       },
       {
         "date": "2025-06-19",
-        "index": 142.83
+        "index": 144.2
       },
       {
         "date": "2025-06-26",
-        "index": 132.7
+        "index": 134.64
       },
       {
         "date": "2025-07-03",
-        "index": 131.53
+        "index": 133.07
       },
       {
         "date": "2025-07-10",
-        "index": 136.93
+        "index": 139.49
       },
       {
         "date": "2025-07-17",
-        "index": 137.11
+        "index": 139.4
       },
       {
         "date": "2025-07-24",
-        "index": 143.59
+        "index": 146.76
       },
       {
         "date": "2025-07-31",
-        "index": 145.75
+        "index": 150.73
       },
       {
         "date": "2025-08-07",
-        "index": 146.46
+        "index": 154.84
       },
       {
         "date": "2025-08-14",
-        "index": 140.6
+        "index": 149.19
       },
       {
         "date": "2025-08-21",
-        "index": 140.95
+        "index": 150.76
       },
       {
         "date": "2025-08-28",
-        "index": 145.74
+        "index": 156.28
       },
       {
         "date": "2025-09-04",
-        "index": 145.81
+        "index": 156.04
       },
       {
         "date": "2025-09-11",
-        "index": 154.89
+        "index": 161.19
       },
       {
         "date": "2025-09-18",
-        "index": 156.32
+        "index": 161.44
       },
       {
         "date": "2025-09-25",
-        "index": 160.14
+        "index": 164.94
       },
       {
         "date": "2025-10-02",
-        "index": 205.79
+        "index": 211.78
       },
       {
         "date": "2025-10-09",
-        "index": 232.4
+        "index": 249.4
       },
       {
         "date": "2025-10-16",
-        "index": 248.46
+        "index": 268.07
       },
       {
         "date": "2025-10-23",
-        "index": 185.51
+        "index": 195.27
       },
       {
         "date": "2025-10-30",
-        "index": 186.34
+        "index": 189.34
       },
       {
         "date": "2025-11-06",
-        "index": 187.88
+        "index": 198.2
       },
       {
         "date": "2025-11-13",
-        "index": 187.63
+        "index": 202.71
       },
       {
         "date": "2025-11-20",
-        "index": 188.18
+        "index": 206.12
       },
       {
         "date": "2025-11-27",
-        "index": 197.92
+        "index": 208.65
       },
       {
         "date": "2025-12-04",
-        "index": 182.11
+        "index": 191.87
       },
       {
         "date": "2025-12-08",
-        "index": 184.39
+        "index": 193.24
       },
       {
         "date": "2025-12-11",
-        "index": 183.72
+        "index": 194.2
       },
       {
         "date": "2025-12-18",
-        "index": 183.38
+        "index": 197.59
       },
       {
         "date": "2025-12-25",
-        "index": 183.37
+        "index": 197.22
       },
       {
         "date": "2026-01-01",
-        "index": 186.54
+        "index": 193.28
       },
       {
         "date": "2026-01-08",
-        "index": 186.9
+        "index": 193.95
       },
       {
         "date": "2026-01-15",
-        "index": 188.23
+        "index": 196.39
       },
       {
         "date": "2026-01-22",
-        "index": 198.5
+        "index": 208.14
       },
       {
         "date": "2026-01-29",
-        "index": 256.04
+        "index": 273.73
       },
       {
         "date": "2026-02-05",
-        "index": 258.52
+        "index": 275.56
       },
       {
         "date": "2026-02-12",
-        "index": 250.1
+        "index": 274.45
       },
       {
         "date": "2026-02-19",
-        "index": 261.79
+        "index": 279.52
       },
       {
         "date": "2026-02-26",
-        "index": 305.67
+        "index": 335.91
       },
       {
         "date": "2026-03-05",
-        "index": 261.23
+        "index": 278.18
       },
       {
         "date": "2026-03-12",
-        "index": 270.07
+        "index": 287.7
       },
       {
         "date": "2026-03-19",
-        "index": 256.37
+        "index": 275.09
       },
       {
         "date": "2026-03-26",
-        "index": 256.13
+        "index": 278.91
       },
       {
         "date": "2026-04-02",
-        "index": 265.72
+        "index": 288.05
       },
       {
         "date": "2026-04-09",
-        "index": 268.46
+        "index": 286.85
       },
       {
         "date": "2026-04-16",
-        "index": 241.73
+        "index": 250.08
       },
       {
         "date": "2026-04-23",
-        "index": 215.26
+        "index": 216.03
       },
       {
         "date": "2026-04-30",
-        "index": 205.1
+        "index": 212.56
       },
       {
         "date": "2026-05-07",
-        "index": 213.32
+        "index": 218.54
       },
       {
         "date": "2026-05-14",
-        "index": 204.91
+        "index": 217.26
       },
       {
         "date": "2026-05-21",
-        "index": 208.49
+        "index": 219.29
       },
       {
         "date": "2026-05-28",
-        "index": 215.45
+        "index": 224.23
       },
       {
         "date": "2026-06-04",
-        "index": 212.81
+        "index": 227.0
       },
       {
         "date": "2026-06-11",
-        "index": 221.48
+        "index": 222.54
       },
       {
         "date": "2026-06-18",
-        "index": 220.26
+        "index": 228.08
       },
       {
         "date": "2026-06-25",
-        "index": 212.5
+        "index": 226.28
       },
       {
         "date": "2026-07-02",
-        "index": 231.82
+        "index": 234.21
       },
       {
         "date": "2026-07-09",
-        "index": 233.19
+        "index": 236.35
       },
       {
         "date": "2026-07-16",
-        "index": 227.46
+        "index": 234.29
       },
       {
         "date": "2026-07-23",
-        "index": 231.68
+        "index": 237.18
       },
       {
         "date": "2026-07-30",
-        "index": 240.61
+        "index": 242.72
       },
       {
         "date": "2026-08-06",
-        "index": 240.38
+        "index": 242.01
       },
       {
         "date": "2026-08-13",
-        "index": 242.61
+        "index": 244.02
       },
       {
         "date": "2026-08-20",
-        "index": 250.89
+        "index": 253.03
       },
       {
         "date": "2026-08-27",
-        "index": 241.45
+        "index": 251.23
       },
       {
         "date": "2026-09-03",
-        "index": 247.39
+        "index": 248.02
       },
       {
         "date": "2026-09-09",
-        "index": 259.42
+        "index": 257.55
       },
       {
         "date": "2026-09-10",
-        "index": 259.42
+        "index": 257.61
       },
       {
         "date": "2026-10-29",
-        "index": 361.98
+        "index": 303.26
       },
       {
         "date": "2026-11-05",
-        "index": 311.5
+        "index": 320.41
       },
       {
         "date": "2026-11-08",
-        "index": 382.6
+        "index": 326.68
       },
       {
         "date": "2026-11-12",
-        "index": 387.52
+        "index": 332.97
       },
       {
         "date": "2026-11-19",
-        "index": 378.88
+        "index": 321.13
       },
       {
         "date": "2026-11-26",
-        "index": 378.82
+        "index": 330.87
       },
       {
         "date": "2026-12-01",
-        "index": 320.49
+        "index": 340.15
       },
       {
         "date": "2026-12-03",
-        "index": 317.88
+        "index": 337.23
       },
       {
         "date": "2026-12-08",
-        "index": 388.31
+        "index": 344.51
       }
     ]
   },
@@ -4295,11 +4295,11 @@
         },
         {
           "date": "2026-12-03",
-          "index": 98.85
+          "index": 98.78
         },
         {
           "date": "2026-12-08",
-          "index": 119.71
+          "index": 101.17
         }
       ],
       "30d": [
@@ -4309,27 +4309,27 @@
         },
         {
           "date": "2026-11-12",
-          "index": 101.11
+          "index": 101.64
         },
         {
           "date": "2026-11-19",
-          "index": 98.89
+          "index": 98.17
         },
         {
           "date": "2026-11-26",
-          "index": 98.75
+          "index": 100.75
         },
         {
           "date": "2026-12-01",
-          "index": 84.43
+          "index": 103.37
         },
         {
           "date": "2026-12-03",
-          "index": 83.46
+          "index": 102.11
         },
         {
           "date": "2026-12-08",
-          "index": 101.08
+          "index": 104.58
         }
       ],
       "90d": [
@@ -4339,43 +4339,43 @@
         },
         {
           "date": "2026-09-10",
-          "index": 101.02
+          "index": 101.2
         },
         {
           "date": "2026-10-29",
-          "index": 135.63
+          "index": 115.53
         },
         {
           "date": "2026-11-05",
-          "index": 117.62
+          "index": 121.12
         },
         {
           "date": "2026-11-08",
-          "index": 142.47
+          "index": 123.23
         },
         {
           "date": "2026-11-12",
-          "index": 144.06
+          "index": 125.25
         },
         {
           "date": "2026-11-19",
-          "index": 140.9
+          "index": 120.99
         },
         {
           "date": "2026-11-26",
-          "index": 140.72
+          "index": 124.19
         },
         {
           "date": "2026-12-01",
-          "index": 120.27
+          "index": 127.4
         },
         {
           "date": "2026-12-03",
-          "index": 118.88
+          "index": 125.84
         },
         {
           "date": "2026-12-08",
-          "index": 144.03
+          "index": 128.91
         }
       ],
       "365d": [
@@ -4385,203 +4385,203 @@
         },
         {
           "date": "2025-12-11",
-          "index": 99.61
+          "index": 100.42
         },
         {
           "date": "2025-12-18",
-          "index": 99.21
+          "index": 101.79
         },
         {
           "date": "2025-12-25",
-          "index": 99.05
+          "index": 101.45
         },
         {
           "date": "2026-01-01",
-          "index": 100.54
+          "index": 99.42
         },
         {
           "date": "2026-01-08",
-          "index": 100.73
+          "index": 99.74
         },
         {
           "date": "2026-01-15",
-          "index": 101.39
+          "index": 100.91
         },
         {
           "date": "2026-01-22",
-          "index": 106.61
+          "index": 106.57
         },
         {
           "date": "2026-01-29",
-          "index": 135.98
+          "index": 138.29
         },
         {
           "date": "2026-02-05",
-          "index": 137.31
+          "index": 139.25
         },
         {
           "date": "2026-02-12",
-          "index": 133.05
+          "index": 138.74
         },
         {
           "date": "2026-02-19",
-          "index": 139.05
+          "index": 141.24
         },
         {
           "date": "2026-02-26",
-          "index": 161.45
+          "index": 168.52
         },
         {
           "date": "2026-03-05",
-          "index": 138.93
+          "index": 140.78
         },
         {
           "date": "2026-03-12",
-          "index": 143.5
+          "index": 145.45
         },
         {
           "date": "2026-03-19",
-          "index": 136.71
+          "index": 139.57
         },
         {
           "date": "2026-03-26",
-          "index": 136.75
+          "index": 141.59
         },
         {
           "date": "2026-04-02",
-          "index": 141.79
+          "index": 146.18
         },
         {
           "date": "2026-04-09",
-          "index": 143.39
+          "index": 145.83
         },
         {
           "date": "2026-04-16",
-          "index": 129.95
+          "index": 128.27
         },
         {
           "date": "2026-04-23",
-          "index": 116.66
+          "index": 112.05
         },
         {
           "date": "2026-04-30",
-          "index": 111.67
+          "index": 110.57
         },
         {
           "date": "2026-05-07",
-          "index": 116.08
+          "index": 113.71
         },
         {
           "date": "2026-05-14",
-          "index": 111.98
+          "index": 113.28
         },
         {
           "date": "2026-05-21",
-          "index": 113.89
+          "index": 114.37
         },
         {
           "date": "2026-05-28",
-          "index": 117.6
+          "index": 116.93
         },
         {
           "date": "2026-06-04",
-          "index": 116.5
+          "index": 118.54
         },
         {
           "date": "2026-06-11",
-          "index": 121.02
+          "index": 116.51
         },
         {
           "date": "2026-06-18",
-          "index": 120.55
+          "index": 119.34
         },
         {
           "date": "2026-06-25",
-          "index": 116.68
+          "index": 118.57
         },
         {
           "date": "2026-07-02",
-          "index": 126.47
+          "index": 122.33
         },
         {
           "date": "2026-07-09",
-          "index": 127.1
+          "index": 123.3
         },
         {
           "date": "2026-07-16",
-          "index": 124.12
+          "index": 122.23
         },
         {
           "date": "2026-07-23",
-          "index": 126.14
+          "index": 123.48
         },
         {
           "date": "2026-07-30",
-          "index": 130.6
+          "index": 126.07
         },
         {
           "date": "2026-08-06",
-          "index": 130.42
+          "index": 125.65
         },
         {
           "date": "2026-08-13",
-          "index": 131.47
+          "index": 126.52
         },
         {
           "date": "2026-08-20",
-          "index": 135.57
-        },
-        {
-          "date": "2026-08-27",
           "index": 130.75
         },
         {
+          "date": "2026-08-27",
+          "index": 129.86
+        },
+        {
           "date": "2026-09-03",
-          "index": 133.69
+          "index": 128.22
         },
         {
           "date": "2026-09-09",
-          "index": 139.78
+          "index": 132.78
         },
         {
           "date": "2026-09-10",
-          "index": 139.76
+          "index": 132.8
         },
         {
           "date": "2026-10-29",
-          "index": 190.79
+          "index": 153.52
         },
         {
           "date": "2026-11-05",
-          "index": 164.97
+          "index": 161.66
         },
         {
           "date": "2026-11-08",
-          "index": 201.12
+          "index": 164.64
         },
         {
           "date": "2026-11-12",
-          "index": 203.51
+          "index": 167.54
         },
         {
           "date": "2026-11-19",
-          "index": 198.96
+          "index": 161.67
         },
         {
           "date": "2026-11-26",
-          "index": 198.81
+          "index": 166.24
         },
         {
           "date": "2026-12-01",
-          "index": 169.05
+          "index": 170.63
         },
         {
           "date": "2026-12-03",
-          "index": 167.73
+          "index": 169.23
         },
         {
           "date": "2026-12-08",
-          "index": 203.57
+          "index": 172.74
         }
       ],
       "all": [
@@ -4591,587 +4591,587 @@
         },
         {
           "date": "2024-02-15",
-          "index": 99.44
+          "index": 99.55
         },
         {
           "date": "2024-02-22",
-          "index": 101.59
+          "index": 99.68
         },
         {
           "date": "2024-02-29",
-          "index": 105.34
+          "index": 103.34
         },
         {
           "date": "2024-03-07",
-          "index": 105.27
+          "index": 103.65
         },
         {
           "date": "2024-03-14",
-          "index": 106.34
+          "index": 104.83
         },
         {
           "date": "2024-03-21",
-          "index": 103.8
+          "index": 104.44
         },
         {
           "date": "2024-03-28",
-          "index": 106.42
+          "index": 104.66
         },
         {
           "date": "2024-04-04",
-          "index": 106.85
+          "index": 105.19
         },
         {
           "date": "2024-04-11",
-          "index": 109.3
+          "index": 107.37
         },
         {
           "date": "2024-04-18",
-          "index": 107.86
+          "index": 106.48
         },
         {
           "date": "2024-04-25",
-          "index": 108.87
+          "index": 106.77
         },
         {
           "date": "2024-05-02",
-          "index": 109.21
+          "index": 107.06
         },
         {
           "date": "2024-05-09",
-          "index": 111.98
+          "index": 109.91
         },
         {
           "date": "2024-05-16",
-          "index": 115.97
+          "index": 111.37
         },
         {
           "date": "2024-05-23",
-          "index": 118.12
+          "index": 111.78
         },
         {
           "date": "2024-05-30",
-          "index": 117.63
+          "index": 111.02
         },
         {
           "date": "2024-06-06",
-          "index": 118.47
+          "index": 111.4
         },
         {
           "date": "2024-06-13",
-          "index": 120.38
+          "index": 113.55
         },
         {
           "date": "2024-06-20",
-          "index": 113.23
+          "index": 111.28
         },
         {
           "date": "2024-06-27",
-          "index": 111.81
+          "index": 109.71
         },
         {
           "date": "2024-07-04",
-          "index": 111.59
+          "index": 109.53
         },
         {
           "date": "2024-07-11",
-          "index": 160.8
+          "index": 166.33
         },
         {
           "date": "2024-07-18",
-          "index": 160.03
+          "index": 164.69
         },
         {
           "date": "2024-07-25",
-          "index": 160.05
+          "index": 164.95
         },
         {
           "date": "2024-08-01",
-          "index": 159.7
+          "index": 164.57
         },
         {
           "date": "2024-08-08",
-          "index": 161.27
+          "index": 165.94
         },
         {
           "date": "2024-08-15",
-          "index": 161.09
+          "index": 166.07
         },
         {
           "date": "2024-08-22",
-          "index": 155.29
+          "index": 159.21
         },
         {
           "date": "2024-08-29",
-          "index": 158.65
+          "index": 163.28
         },
         {
           "date": "2024-09-05",
-          "index": 160.46
+          "index": 165.29
         },
         {
           "date": "2024-09-12",
-          "index": 159.7
+          "index": 164.4
         },
         {
           "date": "2024-09-19",
-          "index": 149.24
+          "index": 152.44
         },
         {
           "date": "2024-09-26",
-          "index": 191.14
+          "index": 200.74
         },
         {
           "date": "2024-10-03",
-          "index": 193.62
+          "index": 203.6
         },
         {
           "date": "2024-10-10",
-          "index": 111.95
+          "index": 109.12
         },
         {
           "date": "2024-10-17",
-          "index": 112.23
+          "index": 110.04
         },
         {
           "date": "2024-10-24",
-          "index": 112.74
+          "index": 110.71
         },
         {
           "date": "2024-10-31",
-          "index": 113.67
+          "index": 111.86
         },
         {
           "date": "2024-11-07",
-          "index": 129.95
+          "index": 131.1
         },
         {
           "date": "2024-11-14",
-          "index": 130.43
+          "index": 131.61
         },
         {
           "date": "2024-11-21",
-          "index": 133.51
+          "index": 135.69
         },
         {
           "date": "2024-11-28",
-          "index": 127.8
+          "index": 129.95
         },
         {
           "date": "2024-12-05",
-          "index": 129.77
+          "index": 132.01
         },
         {
           "date": "2024-12-12",
-          "index": 127.72
+          "index": 132.54
         },
         {
           "date": "2024-12-19",
-          "index": 148.92
+          "index": 139.55
         },
         {
           "date": "2024-12-26",
-          "index": 154.49
+          "index": 145.64
         },
         {
           "date": "2025-01-02",
-          "index": 153.84
+          "index": 145.47
         },
         {
           "date": "2025-01-09",
-          "index": 138.44
+          "index": 126.8
         },
         {
           "date": "2025-01-16",
-          "index": 139.16
+          "index": 127.51
         },
         {
           "date": "2025-01-23",
-          "index": 152.42
+          "index": 147.64
         },
         {
           "date": "2025-01-30",
-          "index": 173.85
+          "index": 168.79
         },
         {
           "date": "2025-02-06",
-          "index": 177.13
+          "index": 173.34
         },
         {
           "date": "2025-02-13",
-          "index": 177.05
+          "index": 176.97
         },
         {
           "date": "2025-02-20",
-          "index": 194.09
+          "index": 196.24
         },
         {
           "date": "2025-02-27",
-          "index": 193.56
+          "index": 196.45
         },
         {
           "date": "2025-03-06",
-          "index": 165.8
+          "index": 161.63
         },
         {
           "date": "2025-03-13",
-          "index": 153.98
+          "index": 160.7
         },
         {
           "date": "2025-03-20",
-          "index": 155.55
+          "index": 162.16
         },
         {
           "date": "2025-03-27",
-          "index": 155.45
+          "index": 161.73
         },
         {
           "date": "2025-04-03",
-          "index": 156.84
+          "index": 163.36
         },
         {
           "date": "2025-04-10",
-          "index": 139.66
+          "index": 143.12
         },
         {
           "date": "2025-04-17",
-          "index": 141.01
+          "index": 144.48
         },
         {
           "date": "2025-04-24",
-          "index": 141.38
+          "index": 145.04
         },
         {
           "date": "2025-05-01",
-          "index": 138.43
+          "index": 138.9
         },
         {
           "date": "2025-05-08",
-          "index": 149.85
+          "index": 151.4
         },
         {
           "date": "2025-05-15",
-          "index": 145.14
+          "index": 148.82
         },
         {
           "date": "2025-05-22",
-          "index": 146.2
+          "index": 149.95
         },
         {
           "date": "2025-05-29",
-          "index": 144.27
+          "index": 147.51
         },
         {
           "date": "2025-06-05",
-          "index": 144.68
+          "index": 148.15
         },
         {
           "date": "2025-06-12",
-          "index": 141.13
+          "index": 144.43
         },
         {
           "date": "2025-06-19",
-          "index": 142.83
+          "index": 144.2
         },
         {
           "date": "2025-06-26",
-          "index": 132.7
+          "index": 134.64
         },
         {
           "date": "2025-07-03",
-          "index": 131.53
+          "index": 133.07
         },
         {
           "date": "2025-07-10",
-          "index": 136.93
+          "index": 139.49
         },
         {
           "date": "2025-07-17",
-          "index": 137.11
+          "index": 139.4
         },
         {
           "date": "2025-07-24",
-          "index": 143.59
+          "index": 146.76
         },
         {
           "date": "2025-07-31",
-          "index": 145.75
+          "index": 150.73
         },
         {
           "date": "2025-08-07",
-          "index": 146.46
+          "index": 154.84
         },
         {
           "date": "2025-08-14",
-          "index": 140.6
+          "index": 149.19
         },
         {
           "date": "2025-08-21",
-          "index": 140.95
+          "index": 150.76
         },
         {
           "date": "2025-08-28",
-          "index": 145.74
+          "index": 156.28
         },
         {
           "date": "2025-09-04",
-          "index": 145.81
+          "index": 156.04
         },
         {
           "date": "2025-09-11",
-          "index": 154.89
+          "index": 161.19
         },
         {
           "date": "2025-09-18",
-          "index": 156.32
+          "index": 161.44
         },
         {
           "date": "2025-09-25",
-          "index": 160.14
+          "index": 164.94
         },
         {
           "date": "2025-10-02",
-          "index": 205.79
+          "index": 211.78
         },
         {
           "date": "2025-10-09",
-          "index": 232.4
+          "index": 249.4
         },
         {
           "date": "2025-10-16",
-          "index": 248.46
+          "index": 268.07
         },
         {
           "date": "2025-10-23",
-          "index": 185.51
+          "index": 195.27
         },
         {
           "date": "2025-10-30",
-          "index": 186.34
+          "index": 189.34
         },
         {
           "date": "2025-11-06",
-          "index": 187.88
+          "index": 198.2
         },
         {
           "date": "2025-11-13",
-          "index": 187.63
+          "index": 202.71
         },
         {
           "date": "2025-11-20",
-          "index": 188.18
+          "index": 206.12
         },
         {
           "date": "2025-11-27",
-          "index": 197.92
+          "index": 208.65
         },
         {
           "date": "2025-12-04",
-          "index": 182.11
+          "index": 191.87
         },
         {
           "date": "2025-12-08",
-          "index": 184.39
+          "index": 193.24
         },
         {
           "date": "2025-12-11",
-          "index": 183.72
+          "index": 194.2
         },
         {
           "date": "2025-12-18",
-          "index": 183.38
+          "index": 197.59
         },
         {
           "date": "2025-12-25",
-          "index": 183.37
+          "index": 197.22
         },
         {
           "date": "2026-01-01",
-          "index": 186.54
+          "index": 193.28
         },
         {
           "date": "2026-01-08",
-          "index": 186.9
+          "index": 193.95
         },
         {
           "date": "2026-01-15",
-          "index": 188.23
+          "index": 196.39
         },
         {
           "date": "2026-01-22",
-          "index": 198.5
+          "index": 208.14
         },
         {
           "date": "2026-01-29",
-          "index": 256.04
+          "index": 273.73
         },
         {
           "date": "2026-02-05",
-          "index": 258.52
+          "index": 275.56
         },
         {
           "date": "2026-02-12",
-          "index": 250.1
+          "index": 274.45
         },
         {
           "date": "2026-02-19",
-          "index": 261.79
+          "index": 279.52
         },
         {
           "date": "2026-02-26",
-          "index": 305.67
+          "index": 335.91
         },
         {
           "date": "2026-03-05",
-          "index": 261.23
+          "index": 278.18
         },
         {
           "date": "2026-03-12",
-          "index": 270.07
+          "index": 287.7
         },
         {
           "date": "2026-03-19",
-          "index": 256.37
+          "index": 275.09
         },
         {
           "date": "2026-03-26",
-          "index": 256.13
+          "index": 278.91
         },
         {
           "date": "2026-04-02",
-          "index": 265.72
+          "index": 288.05
         },
         {
           "date": "2026-04-09",
-          "index": 268.46
+          "index": 286.85
         },
         {
           "date": "2026-04-16",
-          "index": 241.73
+          "index": 250.08
         },
         {
           "date": "2026-04-23",
-          "index": 215.26
+          "index": 216.03
         },
         {
           "date": "2026-04-30",
-          "index": 205.1
+          "index": 212.56
         },
         {
           "date": "2026-05-07",
-          "index": 213.32
+          "index": 218.54
         },
         {
           "date": "2026-05-14",
-          "index": 204.91
+          "index": 217.26
         },
         {
           "date": "2026-05-21",
-          "index": 208.49
+          "index": 219.29
         },
         {
           "date": "2026-05-28",
-          "index": 215.45
+          "index": 224.23
         },
         {
           "date": "2026-06-04",
-          "index": 212.81
+          "index": 227.0
         },
         {
           "date": "2026-06-11",
-          "index": 221.48
+          "index": 222.54
         },
         {
           "date": "2026-06-18",
-          "index": 220.26
+          "index": 228.08
         },
         {
           "date": "2026-06-25",
-          "index": 212.5
+          "index": 226.28
         },
         {
           "date": "2026-07-02",
-          "index": 231.82
+          "index": 234.21
         },
         {
           "date": "2026-07-09",
-          "index": 233.19
+          "index": 236.35
         },
         {
           "date": "2026-07-16",
-          "index": 227.46
+          "index": 234.29
         },
         {
           "date": "2026-07-23",
-          "index": 231.68
+          "index": 237.18
         },
         {
           "date": "2026-07-30",
-          "index": 240.61
+          "index": 242.72
         },
         {
           "date": "2026-08-06",
-          "index": 240.38
+          "index": 242.01
         },
         {
           "date": "2026-08-13",
-          "index": 242.61
+          "index": 244.02
         },
         {
           "date": "2026-08-20",
-          "index": 250.89
+          "index": 253.03
         },
         {
           "date": "2026-08-27",
-          "index": 241.45
+          "index": 251.23
         },
         {
           "date": "2026-09-03",
-          "index": 247.39
+          "index": 248.02
         },
         {
           "date": "2026-09-09",
-          "index": 259.42
+          "index": 257.55
         },
         {
           "date": "2026-09-10",
-          "index": 259.42
+          "index": 257.61
         },
         {
           "date": "2026-10-29",
-          "index": 361.98
+          "index": 303.26
         },
         {
           "date": "2026-11-05",
-          "index": 311.5
+          "index": 320.41
         },
         {
           "date": "2026-11-08",
-          "index": 382.6
+          "index": 326.68
         },
         {
           "date": "2026-11-12",
-          "index": 387.52
+          "index": 332.97
         },
         {
           "date": "2026-11-19",
-          "index": 378.88
+          "index": 321.13
         },
         {
           "date": "2026-11-26",
-          "index": 378.82
+          "index": 330.87
         },
         {
           "date": "2026-12-01",
-          "index": 320.49
+          "index": 340.15
         },
         {
           "date": "2026-12-03",
-          "index": 317.88
+          "index": 337.23
         },
         {
           "date": "2026-12-08",
-          "index": 388.31
+          "index": 344.51
         }
       ]
     },
