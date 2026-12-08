@@ -105,11 +105,13 @@ def normalize_set_name(value):
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 def set_name_aliases(name):
-    clean = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(name or "")).strip()
-    normalized = normalize_set_name(name)
+    clean = str(name or "").strip()
+    if ":" in clean:
+        prefix, remainder = clean.split(":", 1)
+        if prefix.isalnum() and len(prefix) <= 8:
+            clean = remainder.strip()
 
-    # Explicit aliases prevent era-prefixed "Base Set" entries from being
-    # incorrectly matched to the original 1999 Base Set.
+    normalized = normalize_set_name(name)
     exact_aliases = {
         "sm base set": ["Sun & Moon"],
         "xy base set": ["XY"],
@@ -120,26 +122,24 @@ def set_name_aliases(name):
         return list(dict.fromkeys(normalize_set_name(x) for x in exact_aliases[normalized]))
 
     aliases = [clean]
-    # TCGCSV includes era abbreviations on some older expansion names.
-    stripped = re.sub(r"^(?:SM|XY|EX|BW|DP)\\s*[-:]?\\s*", "", clean, flags=re.I).strip()
-    if stripped != clean:
-        aliases.append(stripped)
+    for prefix in ("SM - ", "SM ", "XY - ", "XY ", "EX ", "BW ", "DP "):
+        if clean.lower().startswith(prefix.lower()):
+            aliases.append(clean[len(prefix):].strip())
+            break
 
     suffixes = (
-        r"\\s+trainer gallery$", r"\\s+galarian gallery$",
-        r"\\s+shiny vault$", r"\\s+classic collection$",
-        r"\\s+radiant collection$", r"\\s+base set$",
+        " Trainer Gallery", " Galarian Gallery", " Shiny Vault",
+        " Classic Collection", " Radiant Collection", " Base Set",
     )
     for alias in list(aliases):
         for suffix in suffixes:
-            shortened = re.sub(suffix, "", alias, flags=re.I).strip()
-            if shortened != alias:
-                aliases.append(shortened)
+            if alias.lower().endswith(suffix.lower()):
+                aliases.append(alias[:-len(suffix)].strip())
 
     aliases.extend({
         "Base Set (Shadowless)": ["Base Set"],
         "Rumble": ["Pokemon Rumble"],
-    }.get(clean, []))
+    }.get(str(name or "").strip(), []))
     return list(dict.fromkeys(normalize_set_name(x) for x in aliases if x))
 
 def tcgdex_metadata(groups):
