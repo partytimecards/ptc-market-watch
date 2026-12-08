@@ -791,11 +791,11 @@
     "series": "Sun & Moon"
   },
   "1863": {
-    "id": "base1",
-    "name": "Base Set",
-    "release_order": 1,
-    "release_date": "1999-01-09",
-    "series": "Base"
+    "id": "sm1",
+    "name": "Sun & Moon",
+    "release_order": 123,
+    "release_date": "2017-02-03",
+    "series": "Sun & Moon"
   },
   "1842": {
     "id": "xy12",
@@ -903,11 +903,11 @@
     "series": "XY"
   },
   "1387": {
-    "id": "base1",
-    "name": "Base Set",
-    "release_order": 1,
-    "release_date": "1999-01-09",
-    "series": "Base"
+    "id": "xy1",
+    "name": "XY",
+    "release_order": 98,
+    "release_date": "2014-02-05",
+    "series": "XY"
   },
   "1522": {
     "id": "xy0",
@@ -1076,5 +1076,19 @@
     "release_order": 22,
     "release_date": "2003-07-01",
     "series": "EX"
+  },
+  "23237": {
+    "id": "sv03.5",
+    "name": "151",
+    "release_order": 180,
+    "release_date": "2023-09-22",
+    "series": "Scarlet & Violet"
+  },
+  "1375": {
+    "id": "ecard1",
+    "name": "Expedition Base Set",
+    "release_order": 18,
+    "release_date": "2002-09-15",
+    "series": "E-Card"
   }
 }
