@@ -105,27 +105,37 @@ def normalize_set_name(value):
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 def set_name_aliases(name):
-    clean = re.sub(r"^[A-Z0-9]{2,8}:\s*", "", str(name or "")).strip()
+    clean = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(name or "")).strip()
+    normalized = normalize_set_name(name)
+
+    # Explicit aliases prevent era-prefixed "Base Set" entries from being
+    # incorrectly matched to the original 1999 Base Set.
+    exact_aliases = {
+        "sm base set": ["Sun & Moon"],
+        "xy base set": ["XY"],
+        "expedition": ["Expedition Base Set"],
+        "scarlet violet 151": ["151"],
+    }
+    if normalized in exact_aliases:
+        return list(dict.fromkeys(normalize_set_name(x) for x in exact_aliases[normalized]))
+
     aliases = [clean]
     # TCGCSV includes era abbreviations on some older expansion names.
-    for prefix in (r"^(?:SM|XY|EX|BW|DP)\s*[-:]?\s*",):
-        stripped = re.sub(prefix, "", clean, flags=re.I).strip()
-        if stripped != clean:
-            aliases.append(stripped)
-    if normalize_set_name(clean) == "sm base set":
-        aliases.append("Sun & Moon")
-    if normalize_set_name(clean) == "xy base set":
-        aliases.append("XY")
+    stripped = re.sub(r"^(?:SM|XY|EX|BW|DP)\\s*[-:]?\\s*", "", clean, flags=re.I).strip()
+    if stripped != clean:
+        aliases.append(stripped)
+
     suffixes = (
-        r"\s+trainer gallery$", r"\s+galarian gallery$",
-        r"\s+shiny vault$", r"\s+classic collection$",
-        r"\s+radiant collection$", r"\s+base set$",
+        r"\\s+trainer gallery$", r"\\s+galarian gallery$",
+        r"\\s+shiny vault$", r"\\s+classic collection$",
+        r"\\s+radiant collection$", r"\\s+base set$",
     )
     for alias in list(aliases):
         for suffix in suffixes:
             shortened = re.sub(suffix, "", alias, flags=re.I).strip()
             if shortened != alias:
                 aliases.append(shortened)
+
     aliases.extend({
         "Base Set (Shadowless)": ["Base Set"],
         "Rumble": ["Pokemon Rumble"],
@@ -154,7 +164,8 @@ def tcgdex_metadata(groups):
     for group in groups:
         gid, name = str(group.get("groupId")), group.get("name", "")
         prior = cached.get(gid, {})
-        if prior.get("release_date") and prior.get("series"):
+        force_refresh = normalize_set_name(name) in {"sm base set", "xy base set"}
+        if prior.get("release_date") and prior.get("series") and not force_refresh:
             continue
         match = next((by_name[a] for a in set_name_aliases(name) if a in by_name), None)
         if not match:
