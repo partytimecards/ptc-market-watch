@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/build_market.py"
+      - "scripts/backfill_history.py"
       - ".github/workflows/daily-market.yml"
   schedule:
     - cron: "23 10 * * *"
