@@ -141,10 +141,10 @@ def main():
             product_id = product.get("productId")
             if product_id in seen_product_ids:
                 continue
-            seen_product_ids.add(product_id)
             variants = price_map.get(product_id, {})
             if not variants:
                 continue
+            seen_product_ids.add(product_id)
             # Prefer the standard non-foil printing; fall back only if absent.
             regular = next(
                 (variants[key] for key in ("Normal", "Holofoil", "Reverse Holofoil") if key in variants),
