@@ -29,7 +29,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/market.json data/history/ data/cards/ data/set_metadata.json
+          git add data/market.json data/history/ data/cards/
+          if [ -f data/set_metadata.json ]; then git add data/set_metadata.json; fi
           git diff --cached --quiet || git commit -m "Update daily Pokémon market data"
           git pull --rebase origin main
           git push
