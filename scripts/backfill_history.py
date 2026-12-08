@@ -64,7 +64,7 @@ def main():
     dates.add(START)
     dates = sorted(dates)
     done = {p.stem for p in HIST.glob("*.json")}
-    marker = HIST / ".archive_backfill_v2"
+    marker = HIST / ".archive_backfill_v3"
     rebuild_all = not marker.exists()
     for i, day in enumerate(dates, 1):
         stamp = day.isoformat()
