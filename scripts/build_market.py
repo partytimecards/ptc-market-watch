@@ -1,4 +1,4 @@
-import json, re, urllib.request
+import json, re, urllib.request, unicodedata, time, urllib.parse
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 
@@ -6,6 +6,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 HIST = DATA / "history"
 BASE = "https://tcgcsv.com/tcgplayer/3"
+TCGDEX = "https://api.tcgdex.net/v2/en"
+SET_META = DATA / "set_metadata.json"
 
 # Keep actual English expansions and standalone special expansions.
 # Remove promos, subsets, decks, kits, accessories, and boxed products
@@ -91,6 +93,74 @@ def era(name):
             return label
     return "Other / Special Sets"
 
+def normalize_set_name(value):
+    value = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(value or "")).strip()
+    value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
+
+def set_name_aliases(name):
+    clean = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(name or "")).strip()
+    aliases = [clean]
+    suffixes = (
+        r"\\s+trainer gallery$", r"\\s+galarian gallery$",
+        r"\\s+shiny vault$", r"\\s+classic collection$",
+        r"\\s+radiant collection$",
+    )
+    for suffix in suffixes:
+        shortened = re.sub(suffix, "", clean, flags=re.I).strip()
+        if shortened != clean:
+            aliases.append(shortened)
+    aliases.extend({
+        "Base Set (Shadowless)": ["Base Set"],
+        "Rumble": ["Pokemon Rumble"],
+    }.get(clean, []))
+    return list(dict.fromkeys(normalize_set_name(x) for x in aliases if x))
+
+def tcgdex_metadata(groups):
+    """Add release dates and series from TCGdex; cache by TCGCSV group ID."""
+    try:
+        cached = json.loads(SET_META.read_text()) if SET_META.exists() else {}
+    except Exception:
+        cached = {}
+    try:
+        briefs = fetch(TCGDEX + "/sets?sort:field=releaseDate&sort:order=ASC")
+    except Exception as error:
+        print("TCGdex set catalog unavailable; using cached dates:", error)
+        return cached
+
+    by_name = {}
+    for order, item in enumerate(briefs):
+        key = normalize_set_name(item.get("name"))
+        if key:
+            by_name[key] = {"id": item.get("id"), "name": item.get("name"), "release_order": order}
+
+    updated = False
+    for group in groups:
+        gid, name = str(group.get("groupId")), group.get("name", "")
+        prior = cached.get(gid, {})
+        if prior.get("release_date") and prior.get("series"):
+            continue
+        match = next((by_name[a] for a in set_name_aliases(name) if a in by_name), None)
+        if not match:
+            continue
+        meta = dict(match)
+        try:
+            detail = fetch(TCGDEX + "/sets/" + urllib.parse.quote(str(match["id"]), safe=""))
+            meta["release_date"] = detail.get("releaseDate")
+            series = detail.get("serie") or detail.get("series") or {}
+            meta["series"] = series.get("name") if isinstance(series, dict) else str(series)
+        except Exception as error:
+            print("TCGdex detail unavailable for", name, error)
+            meta.update({k: prior.get(k) for k in ("release_date", "series")})
+        if meta.get("release_date") or meta.get("series"):
+            cached[gid] = meta
+            updated = True
+        time.sleep(0.04)
+
+    if updated or not SET_META.exists():
+        SET_META.write_text(json.dumps(cached, indent=2) + "\\n")
+    return cached
+
 def standard_variants(variants):
     """Exclude 1st Edition prices from standard set valuation when Unlimited exists."""
     standard = {k: v for k, v in variants.items() if "1st edition" not in k.lower()}
@@ -118,6 +188,7 @@ def main():
     buckets = {"main": [], "special": [], "promos": []}
     seen_product_ids = set()
     all_groups = fetch(BASE + "/groups")
+    set_metadata = tcgdex_metadata(all_groups)
     all_groups.sort(key=lambda g: {"main": 0, "special": 1, "promos": 2}.get(classify_group(g.get("name", "")), 9))
 
     for group in all_groups:
@@ -177,7 +248,11 @@ def main():
                 "id": group_id,
                 "category": category,
                 "name": name,
-                "era": era(name),
+                "era": set_metadata.get(str(group_id), {}).get("series") or era(name),
+                "series": set_metadata.get(str(group_id), {}).get("series"),
+                "release_date": set_metadata.get(str(group_id), {}).get("release_date"),
+                "release_order": set_metadata.get(str(group_id), {}).get("release_order"),
+                "set_type": "Special set / subset" if category == "special" else "Expansion",
                 "regular_value": round(regular_total, 2),
                 "master_estimate": round(master_total, 2),
                 "card_count": len(candidates),
@@ -289,6 +364,7 @@ def main():
         "summary": summary,
         "sets": sorted(buckets["main"], key=lambda x: x["name"].lower()),
         "special_sets": sorted(buckets["special"], key=lambda x: x["name"].lower()),
+        "pokemon_sets": sorted(buckets["main"] + buckets["special"], key=lambda x: (x.get("release_date") or "9999-12-31", x.get("release_order") if x.get("release_order") is not None else 99999, 0 if x.get("category") == "main" else 1, x["name"].lower())),
         "promo_sets": sorted(buckets["promos"], key=lambda x: x["name"].lower()),
         "history": category_history["main"],
         "category_history": category_history,
