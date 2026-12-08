@@ -104,10 +104,10 @@ def normalize_set_name(value):
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 def set_name_aliases(name):
-    clean = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(name or "")).strip()
+    clean = re.sub(r"^[A-Z0-9]{2,8}:\s*", "", str(name or "")).strip()
     aliases = [clean]
     # TCGCSV includes era abbreviations on some older expansion names.
-    for prefix in (r"^(?:SM|XY|EX|BW|DP)\\s*[-:]?\\s*",):
+    for prefix in (r"^(?:SM|XY|EX|BW|DP)\s*[-:]?\s*",):
         stripped = re.sub(prefix, "", clean, flags=re.I).strip()
         if stripped != clean:
             aliases.append(stripped)
@@ -116,9 +116,9 @@ def set_name_aliases(name):
     if normalize_set_name(clean) == "xy base set":
         aliases.append("XY")
     suffixes = (
-        r"\\s+trainer gallery$", r"\\s+galarian gallery$",
-        r"\\s+shiny vault$", r"\\s+classic collection$",
-        r"\\s+radiant collection$", r"\\s+base set$",
+        r"\s+trainer gallery$", r"\s+galarian gallery$",
+        r"\s+shiny vault$", r"\s+classic collection$",
+        r"\s+radiant collection$", r"\s+base set$",
     )
     for alias in list(aliases):
         for suffix in suffixes:
