@@ -62,9 +62,11 @@ def main():
     dates.add(START)
     dates = sorted(dates)
     done = {p.stem for p in HIST.glob("*.json")}
+    marker = HIST / ".archive_backfill_v2"
+    rebuild_all = not marker.exists()
     for i, day in enumerate(dates, 1):
         stamp = day.isoformat()
-        if stamp in done:
+        if stamp in done and not rebuild_all:
             continue
         url = f"{MIRROR}/{day.year}/prices-{stamp}.tar.gz"
         try:
@@ -111,6 +113,9 @@ def main():
             print(f"[{i}/{len(dates)}] {stamp}: {len(sets)} groups")
         except Exception as e:
             print("archive unavailable", stamp, str(e)[:240])
+    if rebuild_all:
+        marker.write_text("Historical snapshots rebuilt with standard print selection.\\n")
+        print("Historical price archive rebuild completed.")
 
 if __name__ == "__main__":
     main()
