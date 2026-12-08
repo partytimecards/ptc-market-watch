@@ -11,7 +11,8 @@ GitHub Actions imports public TCGCSV Pokémon category exports daily and writes 
 ## Pricing methodology and limitations
 - Data source: TCGCSV's public community-maintained TCGplayer catalog and market-price exports.
 - Values estimate raw singles, not sealed product prices or eBay sold prices. TCGplayer market prices can be missing, stale, thinly traded, and are not guaranteed Near Mint.
-- The initial importer is a prototype. Product filtering, group-to-expansion mapping, finish selection, and era classification need validation.
+- The importer groups standard expansions and special sets/subsets into one chronological Pokémon Sets directory. Release dates and series labels are matched from the public TCGdex English set catalog; unmatched catalog groups appear without a verified date and sort after dated entries.
+- Percentage changes are the primary dashboard metric. Dollar set totals are retained internally to calculate weighted market movements and are not the headline display.
 - Master estimates currently sum available catalog price subtypes. They are **not verified master-set checklists**. A curated, expansion-by-expansion variant map is required before these can be called complete master-set values.
 - Historical movement becomes meaningful only after daily snapshots accumulate. The normalized index is separate from the dollar market total.
 
