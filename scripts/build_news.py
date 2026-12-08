@@ -71,6 +71,8 @@ def collect_drove(parser):
         if urlparse(link["url"]).netloc not in ("thedrovetcg.com", "www.thedrovetcg.com"):
             continue
         if MARKET_HINT.search(title) and re.search(r"/(articles|article|blog)/", urlparse(link["url"]).path):
+            if "The Drove Weekly" in title:
+                title = "The Drove Weekly: this week's biggest Pokémon card price movers"
             items.append(article_item("The Drove", title, link["url"]))
     return items
 
