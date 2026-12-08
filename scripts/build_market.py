@@ -100,7 +100,7 @@ def era(name):
 def normalize_set_name(value):
     value = re.sub(r"^[A-Z0-9]{2,8}:\s*", "", str(value or "")).strip()
     value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
-    value = re.sub(r"\\band\\b", " ", value, flags=re.I)
+    value = re.sub(r"\band\b", " ", value, flags=re.I)
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 def set_name_aliases(name):
@@ -109,7 +109,7 @@ def set_name_aliases(name):
     suffixes = (
         r"\s+trainer gallery$", r"\s+galarian gallery$",
         r"\s+shiny vault$", r"\s+classic collection$",
-        r"\s+radiant collection$",
+        r"\s+radiant collection$", r"\s+base set$",
     )
     for suffix in suffixes:
         shortened = re.sub(suffix, "", clean, flags=re.I).strip()
