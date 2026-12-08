@@ -22,10 +22,13 @@ def chosen_price(rows):
         value = num(row.get("marketPrice")) or num(row.get("midPrice"))
         if value and value > 0:
             vals[str(row.get("subTypeName") or "Unknown")] = value
-    for key in ("Normal", "Holofoil", "Reverse Holofoil"):
-        if key in vals:
-            return vals[key]
-    return next(iter(vals.values()), None)
+    standard = {k: v for k, v in vals.items() if "1st edition" not in k.lower()}
+    eligible = standard or vals
+    for key in ("Normal", "Unlimited", "Unlimited Holofoil", "Holofoil",
+                "Unlimited Reverse Holofoil", "Reverse Holofoil"):
+        if key in eligible:
+            return eligible[key]
+    return next(iter(eligible.values()), None)
 
 def main():
     HIST.mkdir(parents=True, exist_ok=True)
