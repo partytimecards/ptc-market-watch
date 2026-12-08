@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a compact three-headline Pokémon TCG feed from publisher news pages."""
+"""Build a compact, market-first Pokémon TCG headline feed."""
 import json
 import re
 import urllib.request
@@ -9,91 +9,148 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 SOURCES = [
+    ("The Drove", "https://thedrovetcg.com/articles"),
+    ("Trading Card Axis", "https://tradingcardaxis.com/pokemon/market-report/"),
+    ("TickerMint", "https://tickermint.cards/press"),
+    # Hobby news is a fallback only; market reporting always takes priority.
     ("PokéBeach", "https://www.pokebeach.com/category/news/tcg"),
-    ("PokéGuardian", "https://www.pokeguardian.com/"),
 ]
 OUT = Path("data/news.json")
-TITLE_HINT = re.compile(r"pokemon|pok[eé]mon|\btc[g]?\b|card|booster|trainer|collector|grading|psa|cgc|tin|set|revealed|announced|price|market|auction|release|collection", re.I)
+MARKET_HINT = re.compile(r"market|price|mover|gainer|declin|sales|graded|grading|psa|cgc|auction|value|record high|index|worth", re.I)
 SKIP = re.compile(r"^(home|about|contact|forums?|news|guides|podcast|shop|login|register|read more|view all|next|previous)$", re.I)
 
-class LinkParser(HTMLParser):
+class PageParser(HTMLParser):
     def __init__(self, base):
         super().__init__(convert_charrefs=True)
         self.base = base
         self.current = None
         self.links = []
+        self.text = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "a" and attrs.get("href"):
             self.current = {"url": urljoin(self.base, attrs["href"]), "parts": []}
     def handle_data(self, data):
-        if self.current is not None:
-            self.current["parts"].append(data)
+        cleaned = " ".join(data.split())
+        if cleaned:
+            self.text.append(cleaned)
+            if self.current is not None:
+                self.current["parts"].append(cleaned)
     def handle_endtag(self, tag):
         if tag == "a" and self.current is not None:
-            title = " ".join(" ".join(self.current["parts"]).split())
+            title = " ".join(self.current["parts"]).strip()
             url = self.current["url"]
-            host = urlparse(url).netloc.lower()
-            if title and len(title) >= 22 and not SKIP.match(title) and host in ("www.pokebeach.com", "pokebeach.com", "www.pokeguardian.com", "pokeguardian.com"):
+            if title and len(title) >= 18 and not SKIP.match(title):
                 self.links.append({"title": title, "url": url})
             self.current = None
 
-def fetch_page(source, url):
+def fetch_page(url):
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PTC-Market-Watch/1.0; +https://partytimecards.github.io/ptc-market-watch/)"})
     with urllib.request.urlopen(request, timeout=25) as response:
         html = response.read().decode("utf-8", errors="replace")
-    parser = LinkParser(url)
+    parser = PageParser(url)
     parser.feed(html)
-    results = []
-    seen = set()
+    return parser
+
+def article_item(source, title, url):
+    return {"title": title, "url": url, "source": source, "published": "", "category": "MARKET"}
+
+def collect_drove(parser):
+    items = []
     for link in parser.links:
-        title, href = link["title"], link["url"]
-        path = urlparse(href).path.rstrip("/")
-        if not path or path in ("/category/news/tcg", "/"):
+        title = link["title"]
+        if urlparse(link["url"]).netloc not in ("thedrovetcg.com", "www.thedrovetcg.com"):
             continue
-        if source == "PokéBeach" and not TITLE_HINT.search(title):
+        if MARKET_HINT.search(title) and re.search(r"/(articles|article|blog)/", urlparse(link["url"]).path):
+            items.append(article_item("The Drove", title, link["url"]))
+    return items
+
+def collect_axis(parser):
+    items = []
+    for link in parser.links:
+        title = link["title"]
+        if "tradingcardaxis.com" not in urlparse(link["url"]).netloc:
             continue
-        if href in seen:
+        if "Poke Pulse" in title and "Market Report" in title:
+            items.append(article_item("Trading Card Axis", title, link["url"]))
+    return items[:1]
+
+def collect_tickermint(parser):
+    text = " ".join(parser.text)
+    items = []
+    singles = re.search(
+        r"Pokemon single cards worth \$5 or more had a median price change of ([^:]+):\s*([\d.]+)%? rose and ([\d.]+)%? fell, across ([\d,]+) cards",
+        text, re.I
+    )
+    if singles:
+        change, rose, fell, count = singles.groups()
+        title = f"Pokémon singles $5+ moved {change.strip()} week over week; {rose}% rose and {fell}% fell across {count} cards"
+        items.append(article_item("TickerMint", title, "https://tickermint.cards/press"))
+    gainer = re.search(
+        r"biggest Pokemon gainer in the week to ([A-Za-z0-9 ,]+) was (.*?) from (.*?) \((.*?)\), up ([\d.]+)% from",
+        text, re.I
+    )
+    if gainer:
+        _, card, set_name, finish, move = gainer.groups()
+        title = f"Biggest weekly Pokémon card gainer: {card.strip()} from {set_name.strip()} rose {move}%"
+        items.append(article_item("TickerMint", title, "https://tickermint.cards/press"))
+    return items[:1]
+
+def collect_pokebeach(parser):
+    items = []
+    for link in parser.links:
+        title, url = link["title"], link["url"]
+        host = urlparse(url).netloc.lower()
+        if host not in ("www.pokebeach.com", "pokebeach.com"):
             continue
-        seen.add(href)
-        low = title.lower()
-        category = "MARKET" if re.search(r"price|market|grading|psa|cgc|auction|value|sales", low) else "RELEASES" if re.search(r"revealed|announced|release|collection|booster|tin|set", low) else "HOBBY"
-        results.append({"title": title, "url": href, "source": source, "published": "", "category": category})
-    return results
+        if MARKET_HINT.search(title) and urlparse(url).path not in ("", "/category/news/tcg"):
+            items.append(article_item("PokéBeach", title, url))
+    return items
 
 def main():
-    items = []
+    collected = []
+    collectors = {
+        "The Drove": collect_drove,
+        "Trading Card Axis": collect_axis,
+        "TickerMint": collect_tickermint,
+        "PokéBeach": collect_pokebeach,
+    }
     for source, url in SOURCES:
         try:
-            found = fetch_page(source, url)
-            print(f"{source}: found {len(found)} candidate headlines")
-            items.extend(found)
+            parser = fetch_page(url)
+            found = collectors[source](parser)
+            print(f"{source}: found {len(found)} market-relevant headlines")
+            collected.extend(found)
         except Exception as exc:
             print(f"Source unavailable ({source}): {exc}")
+
     unique = {}
-    for item in items:
-        unique[item["url"]] = item
+    for item in collected:
+        unique.setdefault(item["url"] + "|" + item["title"], item)
     items = list(unique.values())
+
+    # Prefer one headline per market-focused publisher, then fill any gaps.
     chosen = []
-    # Lead with one headline from each publisher, then fill remaining slots by feed order.
-    for source in ("PokéBeach", "PokéGuardian"):
+    for source in ("TickerMint", "Trading Card Axis", "The Drove", "PokéBeach"):
         item = next((x for x in items if x["source"] == source), None)
-        if item and not any(x["url"] == item["url"] for x in chosen):
+        if item and item not in chosen:
             chosen.append(item)
-    for item in items:
-        if any(x["url"] == item["url"] or x["title"].lower() == item["title"].lower() for x in chosen):
-            continue
-        chosen.append(item)
         if len(chosen) == 3:
             break
+    for item in items:
+        if item not in chosen:
+            chosen.append(item)
+        if len(chosen) == 3:
+            break
+
     if not chosen:
         if OUT.exists():
             print("No headlines retrieved; keeping the previous news file.")
             return
-        raise RuntimeError("No headlines retrieved from either publisher.")
+        raise RuntimeError("No market headlines retrieved from any source.")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updated_at": datetime.now(timezone.utc).isoformat(), "headlines": chosen}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote {len(chosen)} headlines to {OUT}")
+    print(f"Wrote {len(chosen)} market-first headlines to {OUT}")
 
 if __name__ == "__main__":
     main()
