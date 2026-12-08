@@ -159,7 +159,7 @@ def main():
 
         if candidates:
             (DATA / "cards").mkdir(parents=True, exist_ok=True)
-            (DATA / "cards" / f"{group_id}.json").write_text(json.dumps({"set_id": group_id, "set_name": name, "cards": cards_out}, indent=2) + "\\n")
+            (DATA / "cards" / f"{group_id}.json").write_text(json.dumps({"set_id": group_id, "set_name": name, "cards": cards_out}, indent=2) + "\n")
             buckets[category].append({
                 "id": group_id,
                 "category": category,
@@ -220,7 +220,7 @@ def main():
         }
 
     summary_changes = {}
-    for days, key in ((7, "change_7d"), (30, "change_30d"), (90, "change_90d")):
+    for days, key in ((7, "change_7d"), (30, "change_30d"), (90, "change_90d"), (365, "change_365d")):
         cutoff = datetime.fromisoformat(today).date() - timedelta(days=days)
         prior = [snap for snap in snapshots if date_of(snap) <= cutoff]
         if not prior:
