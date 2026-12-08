@@ -194,28 +194,28 @@ th{color:#5c5145}
 .sort-mark{color:#914b3e}
 
 </style></head><body><main class="wrap">
-<header class="top"><div class="brand"><div class="logo">PTC</div><div><div class="eyebrow">PARTY TIME CARDS PRESENTS</div><h1>PTC Market Watch</h1><div class="muted">The English Pokémon TCG market, at a glance.</div></div></div><div class="pill" id="status">Waiting for first import</div></header>
+<header class="top"><div class="brand"><div class="logo">PTC</div><div><div class="eyebrow">PARTY TIME CARDS PRESENTS</div><h1>PTC Market Watch</h1><div class="muted">A collector-friendly look at English Pokémon card prices and market trends.</div></div></div><div class="pill" id="status">Waiting for first import</div></header>
 
 <section class="news-panel" id="news-panel" aria-label="Pokémon TCG news" hidden>
   <div class="news-head"><span class="news-kicker">Market pulse</span><span class="muted">Card movers, market reports & price trends</span><span class="news-updated" id="news-updated"></span></div>
   <div class="news-list" id="news-list"></div>
 </section>
-<div class="head" style="margin-top:28px"><div><h2>Main market performance</h2><div class="muted">How the standard English expansion market is moving. Percentage change is the headline; dollar totals stay out of the overview.</div></div><div class="muted" id="updated">No snapshot yet</div></div>
-<div class="notice" id="notice">Dashboard is ready. Market performance will appear after the pricing import.</div>
+<div class="head" style="margin-top:28px"><div><h2>English expansion market</h2><div class="muted">See how English Pokémon expansions are moving over time. Gains and drops are shown as percentages, not total dollar values.</div></div><div class="muted" id="updated">No snapshot yet</div></div>
+<div class="notice" id="notice">The dashboard is ready. Market trends will appear once the first price update is available.</div>
 <section class="stats performance-stats">
-  <div class="card performance-card"><div class="label">Main market · 7D</div><div class="value" id="move-7d">—</div><div class="hint">Change over 7 days</div></div>
-  <div class="card performance-card primary"><div class="label">Main market · 30D</div><div class="value" id="move-30d">—</div><div class="hint">Change over 30 days</div></div>
-  <div class="card performance-card"><div class="label">Main market · 90D</div><div class="value" id="move-90d">—</div><div class="hint">Change over 90 days</div></div>
-  <div class="card performance-card"><div class="label">Main market · 1Y</div><div class="value" id="move-365d">—</div><div class="hint">Change over 1 year</div></div>
+  <div class="card performance-card"><div class="label">Expansion market · 7D</div><div class="value" id="move-7d">—</div><div class="hint">Change in the last 7 days</div></div>
+  <div class="card performance-card primary"><div class="label">Expansion market · 30D</div><div class="value" id="move-30d">—</div><div class="hint">Change in the last 30 days</div></div>
+  <div class="card performance-card"><div class="label">Expansion market · 90D</div><div class="value" id="move-90d">—</div><div class="hint">Change in the last 90 days</div></div>
+  <div class="card performance-card"><div class="label">Expansion market · 1Y</div><div class="value" id="move-365d">—</div><div class="hint">Change in the last year</div></div>
 </section>
-<div class="overview-note" id="overview-meta">Main expansions and special sets are tracked individually below. Promos are shown separately.</div>
-<section class="panel"><div class="head index-head"><div><h2>Main expansion market index</h2><div class="muted">A normalized view of standard expansion performance. Each selected period starts at 100.</div></div><div><div class="index-return" id="chart-move">—</div><div class="muted" id="chart-range-label">30-day index return</div></div><div class="tabs" id="tabs"><button data-r="7d">7D</button><button class="active" data-r="30d">30D</button><button data-r="90d">90D</button><button data-r="365d">1Y</button><button data-r="all">ALL</button></div></div><div class="chart" id="chart">Historical movement will appear when dated snapshots are available.</div></section>
-<section class="panel" id="sets-directory"><div class="head"><div><h2>Pokémon Sets</h2><div class="muted">English expansions, special releases, and card subsets — singles only, ordered by release date.</div></div><div class="pill" id="sets-count">Loading sets…</div></div>
-<div class="tools"><input id="q" placeholder="Search Pokémon sets…"><select id="era"><option value="">All eras / series</option></select><select id="sort"><option value="newest" selected>Newest → oldest</option><option value="release">Oldest → newest</option><option value="change">Best performance (selected period)</option><option value="worst">Worst performance (selected period)</option><option value="name">Name A–Z</option></select></div>
+<div class="overview-note" id="overview-meta">Browse individual sets below. Promo cards and other exclusive releases have their own section.</div>
+<section class="panel"><div class="head index-head"><div><h2>Expansion market trend</h2><div class="muted">See how the expansion market has moved. Each timeframe starts at 100, making percentage gains and drops easy to compare.</div></div><div><div class="index-return" id="chart-move">—</div><div class="muted" id="chart-range-label">30-day index return</div></div><div class="tabs" id="tabs"><button data-r="7d">7D</button><button class="active" data-r="30d">30D</button><button data-r="90d">90D</button><button data-r="365d">1Y</button><button data-r="all">ALL</button></div></div><div class="chart" id="chart">The market trend will appear as more dated price history becomes available.</div></section>
+<section class="panel" id="sets-directory"><div class="head"><div><h2>Pokémon Sets</h2><div class="muted">Browse English expansions, special releases, and subsets. We track individual cards, with the newest sets first.</div></div><div class="pill" id="sets-count">Loading sets…</div></div>
+<div class="tools"><input id="q" placeholder="Search sets by name…"><select id="era"><option value="">All eras</option></select><select id="sort"><option value="newest" selected>Newest → oldest</option><option value="release">Oldest → newest</option><option value="change">Biggest gain (selected period)</option><option value="worst">Biggest drop (selected period)</option><option value="name">Name A–Z</option></select></div>
 <div class="detail" id="detail"></div><div style="overflow:auto"><table class="set-table"><thead><tr><th>Release</th><th>Set</th><th>Type</th><th class="num sortable" data-sort-period="7d">7D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="30d">30D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="60d">60D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="365d">1Y <span class="sort-mark"></span></th></tr></thead><tbody id="sets"><tr><td colspan="7">Loading Pokémon sets…</td></tr></tbody></table></div></section>
-<div class="cols"><section class="panel"><h2>Market movers</h2><div class="muted">Biggest percentage gains and declines across expansions and special sets · 30D</div><div id="movers" class="muted" style="padding:18px 0">Not enough history yet.</div></section><section class="panel"><h2>Era performance</h2><div class="muted">Percentage movement weighted across the sets in each era.</div><div id="eras" class="muted" style="padding:8px 0">Will appear after import.</div></section></div>
-<section class="panel"><h2>Promos & Exclusives</h2><div class="muted">Promo cards, deck exclusives, McDonald’s releases, and other non-expansion releases are kept separate from the Pokémon Sets directory.</div><div id="promo-list" style="margin-top:12px">Loading promos…</div><div class="detail" id="promo-detail"></div></section>
-<div class="foot">Pricing source: TCGCSV community-maintained TCGplayer market-price exports. Every tracked price is for an individual card; sealed products, decks, kits, and accessories are excluded. Expansions, special card sets, subsets, and promos are categorized separately; duplicate catalog product IDs are assigned to one category only. Prices may be missing, stale, thinly traded, or differ from strict Near Mint values. Master-set estimates are provisional until each expansion's variant checklist is audited. Independent collector project; not affiliated with Nintendo, The Pokémon Company, or TCGplayer.</div></main>
+<div class="cols"><section class="panel"><h2>Market movers</h2><div class="muted">Sets with the biggest gains and drops over the last 30 days.</div><div id="movers" class="muted" style="padding:18px 0">More price history is needed before we can show this.</div></section><section class="panel"><h2>Era performance</h2><div class="muted">See how each Pokémon era is performing, based on its tracked sets.</div><div id="eras" class="muted" style="padding:8px 0">This will fill in as price data becomes available.</div></section></div>
+<section class="panel"><h2>Promos & Exclusives</h2><div class="muted">Promo cards, deck exclusives, McDonald’s cards, and other special releases live here instead of in the main set list.</div><div id="promo-list" style="margin-top:12px">Loading promos…</div><div class="detail" id="promo-detail"></div></section>
+<div class="foot">Where prices come from: TCGCSV, a community-maintained source of TCGplayer market prices. We track individual cards—not sealed boxes, decks, kits, or accessories. Prices can be missing or out of date, and cards with few recent sales may have less reliable prices. TCGplayer market prices can also differ from Near Mint listings or eBay sold prices. Set comparisons are estimates while some card and finish checklists are still being reviewed. This is an independent collector project and is not affiliated with Nintendo, The Pokémon Company, or TCGplayer.</div></main>
 <script>
 let data=null,range="30d",setSortPeriod="30d",setSortDirection="desc";
 const money=n=>Number.isFinite(+n)?(+n).toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}):"—";
@@ -226,18 +226,18 @@ function moveClass(n){return n>0?"up":n<0?"down":""}
 function draw(){
  if(!data)return;
  const sets=allSets(),s=data.summary||{};
- document.getElementById("status").textContent="Daily data loaded";
- document.getElementById("updated").textContent="Pricing snapshot: "+(data.as_of||"—");
+ document.getElementById("status").textContent="Prices loaded";
+ document.getElementById("updated").textContent="Prices updated: "+(data.as_of||"—");
  document.getElementById("notice").style.display=sets.length?"none":"block";
  [["7d","change_7d"],["30d","change_30d"],["90d","change_90d"],["365d","change_365d"]].forEach(([period,key])=>{
    const el=document.getElementById("move-"+period);el.textContent=pct(s[key]);el.className="value "+moveClass(s[key]);
  });
  const mainCount=(data.sets||[]).length,specialCount=(data.special_sets||[]).length,promoCount=(data.promo_sets||[]).length;
- document.getElementById("overview-meta").textContent=sets.length+" Pokémon sets tracked ("+mainCount+" expansions and "+specialCount+" special sets / subsets) · "+promoCount+" promo / exclusive groups · "+Math.round((s.coverage||0)*100)+"% main-set price coverage";
+ document.getElementById("overview-meta").textContent="Tracking "+sets.length+" sets: "+mainCount+" main expansions and "+specialCount+" special sets / subsets · "+promoCount+" promo / exclusive groups · Prices available for "+Math.round((s.coverage||0)*100)+"% of main-set cards";
  const eraDates=new Map();sets.forEach(x=>{const key=x.series||x.era;if(!key)return;const date=x.release_date||"0000-00-00";if(!eraDates.has(key)||date>eraDates.get(key))eraDates.set(key,date);});
  const eras=[...eraDates.keys()].sort((a,b)=>eraDates.get(b).localeCompare(eraDates.get(a))||a.localeCompare(b));
  const selected=document.getElementById("era").value;
- document.getElementById("era").innerHTML='<option value="">All eras / series</option>'+eras.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");
+ document.getElementById("era").innerHTML='<option value="">All eras</option>'+eras.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");
  document.getElementById("era").value=selected;
  renderSets();renderMovers();renderEras();renderPromos();renderChart();
 }
@@ -273,14 +273,14 @@ function renderCardRows(cards,query="",sortMode="default",sortDirection="desc"){
 function closeSetDetail(){const detail=document.getElementById("detail");detail.className="detail";detail.innerHTML="";document.getElementById("sets-directory").scrollIntoView({behavior:"smooth",block:"start"});}
 async function openSetDetail(x,el){
  el.className="detail show";
- el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><p class="muted">Loading the full card checklist and current prices…</p>';
+ el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><p class="muted">Loading the card list and latest prices…</p>';
  el.scrollIntoView({behavior:"smooth",block:"start"});
  try{
   const r=await fetch('./data/cards/'+encodeURIComponent(x.id)+'.json?v='+(data.as_of||""),{cache:"no-store"});
   if(!r.ok)throw new Error("Card list request failed (HTTP "+r.status+").");
   const j=await r.json(),cards=j.cards||[];
   cards.sort((a,b)=>String(a.number||"").localeCompare(String(b.number||""),undefined,{numeric:true}));
-  el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><div class="head"><div><h2>'+esc(x.name)+'</h2><div class="muted">'+(x.release_date?"Released "+esc(x.release_date)+" · ":"")+esc(x.series||x.era||"")+'</div></div><div class="muted">7D '+pct(x.change_7d)+' · 30D '+pct(x.change_30d)+' · 90D '+pct(x.change_90d)+' · 1Y '+pct(x.change_365d)+'</div></div><div class="card-tools"><input id="card-search" placeholder="Search cards by Pokémon, number, or rarity…"><button class="card-reset" id="card-reset" type="button" title="Clear search and restore the original card order">Reset view</button><span class="muted" id="card-count"></span></div><div style="overflow:auto;max-height:620px"><table><thead><tr><th>Card</th><th>Number</th><th>Rarity</th><th class="num"><button class="card-price-sort" id="card-price-sort" type="button" aria-label="Sort by current price">Current price <span id="card-price-mark"></span></button></th><th>Available finishes</th></tr></thead><tbody id="card-rows"></tbody></table></div>';
+  el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><div class="head"><div><h2>'+esc(x.name)+'</h2><div class="muted">'+(x.release_date?"Released "+esc(x.release_date)+" · ":"")+esc(x.series||x.era||"")+'</div></div><div class="muted">7D '+pct(x.change_7d)+' · 30D '+pct(x.change_30d)+' · 90D '+pct(x.change_90d)+' · 1Y '+pct(x.change_365d)+'</div></div><div class="card-tools"><input id="card-search" placeholder="Find a card by name, number, or rarity…"><button class="card-reset" id="card-reset" type="button" title="Clear search and restore the original card order">Reset view</button><span class="muted" id="card-count"></span></div><div style="overflow:auto;max-height:620px"><table><thead><tr><th>Card</th><th>Number</th><th>Rarity</th><th class="num"><button class="card-price-sort" id="card-price-sort" type="button" aria-label="Sort by current price">Current price <span id="card-price-mark"></span></button></th><th>Card versions</th></tr></thead><tbody id="card-rows"></tbody></table></div>';
   let cardSortMode="default",cardSortDirection="desc";
   const search=document.getElementById("card-search"),priceSort=document.getElementById("card-price-sort"),priceMark=document.getElementById("card-price-mark");
   const renderCurrentCards=()=>{renderCardRows(cards,search.value,cardSortMode,cardSortDirection);priceMark.textContent=cardSortMode==="price"?(cardSortDirection==="desc"?" ▼":" ▲"):"";};
@@ -294,7 +294,7 @@ function renderMovers(){
  const a=allSets().filter(x=>x.change_30d!=null).sort((x,y)=>y.change_30d-x.change_30d);
  const leaders=a.slice(0,4),laggards=a.slice(-4).reverse(),used=new Set();
  const rows=[...leaders,...laggards].filter(x=>{const id=String(x.id);if(used.has(id))return false;used.add(id);return true;});
- document.getElementById("movers").innerHTML=rows.map(x=>'<div class="mover"><span>'+esc(x.name)+'<small class="set-sub"> · '+(x.set_type|| (x.category==="special"?"Special Set":"Expansion"))+'</small></span><b class="'+moveClass(x.change_30d)+'">'+pct(x.change_30d)+'</b></div>').join("")||"Not enough history yet.";
+ document.getElementById("movers").innerHTML=rows.map(x=>'<div class="mover"><span>'+esc(x.name)+'<small class="set-sub"> · '+(x.set_type|| (x.category==="special"?"Special Set":"Expansion"))+'</small></span><b class="'+moveClass(x.change_30d)+'">'+pct(x.change_30d)+'</b></div>').join("")||"More price history is needed before we can show this.";
 }
 function renderEras(){
  const groups={};allSets().forEach(x=>{const key=x.series||x.era||"Other";(groups[key]??=[]).push(x)});
@@ -307,7 +307,7 @@ function renderEras(){
    return '<div class="era-metric"><small>'+label+'</small><b class="'+moveClass(change)+'">'+pct(change)+'</b></div>';
   }).join("");
   return '<div class="era-row"><div class="era-name"><b>'+esc(name)+'</b><small>'+items.length+' sets</small></div><div class="era-moves">'+moves+'</div></div>';
- }).join("")||"Will appear after import.";
+ }).join("")||"This will fill in as price data becomes available.";
 }
 function renderPromos(){
  const items=data.promo_sets||[];
@@ -319,7 +319,7 @@ function renderPromos(){
 function renderChart(){
  const a=data.history?.[range]||[],el=document.getElementById("chart");
  document.getElementById("chart-range-label").textContent=({"7d":"7D","30d":"30D","90d":"90D","365d":"1Y","all":"All-time"}[range]||range)+" index return";
- if(a.length<2){el.textContent="Not enough dated snapshots for this comparison period yet.";document.getElementById("chart-move").textContent="—";return}
+ if(a.length<2){el.textContent="There isn't enough past price data for this timeframe yet.";document.getElementById("chart-move").textContent="—";return}
  const change=a[a.length-1].index-100;
  document.getElementById("chart-move").textContent=pct(change);
  document.getElementById("chart-move").className="index-return "+moveClass(change);
@@ -361,7 +361,7 @@ async function loadMarket(){
  }catch(error){
   document.getElementById("status").textContent="Data connection error";
   document.getElementById("sets").innerHTML='<tr><td colspan="7">'+esc(error.message)+'</td></tr>';
-  document.getElementById("notice").textContent="The site is online, but it could not retrieve the pricing file.";
+  document.getElementById("notice").textContent="The site is up, but the latest price data couldn't be loaded. Please try again in a moment.";
  }
 }
 loadMarket();
