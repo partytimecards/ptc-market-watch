@@ -333,7 +333,7 @@ def main():
     snapshots = [snapshots_by_date[key] for key in sorted(snapshots_by_date)]
 
     for current in sets:
-        for days, key in ((7, "change_7d"), (30, "change_30d"), (90, "change_90d"), (365, "change_365d")):
+        for days, key in ((7, "change_7d"), (30, "change_30d"), (60, "change_60d"), (90, "change_90d"), (365, "change_365d")):
             cutoff = datetime.fromisoformat(today).date() - timedelta(days=days)
             prior = [snap for snap in snapshots if date_of(snap) <= cutoff]
             if prior:
