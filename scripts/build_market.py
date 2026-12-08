@@ -44,10 +44,31 @@ def num(value):
     except (TypeError, ValueError):
         return None
 
-def is_main_expansion(name):
-    if name in EXCLUDE_EXACT:
-        return False
-    return not any(re.search(pattern, name, re.I) for pattern in EXCLUDE_PATTERNS)
+PROMO_PATTERNS = (
+    r"\bpromos?\b", r"mcdonald", r"burger king", r"deck exclusives?",
+    r"league & championship", r"prize pack", r"world championship",
+    r"pikachu world collection", r"blister exclusives", r"first partner",
+    r"jumbo cards", r"wotc promo",
+)
+SPECIAL_PATTERNS = (
+    r"trainer gallery", r"galarian gallery", r"shiny vault",
+    r"radiant collection", r"classic collection", r"trainer kit",
+    r"pop series", r"\brumble\b", r"southern islands", r"dragon vault",
+    r"double crisis", r"detective pikachu", r"\bgenerations\b",
+    r"\bcelebrations\b", r"hidden fates", r"shining fates",
+    r"champion.?s path", r"pokemon go", r"crown zenith", r"dragon majesty",
+    r"trading card game classic", r"battle academy", r"my first battle",
+    r"\btrainer deck\b", r"\bbattle stadium\b",
+    r"first partner collection", r"miscellaneous cards", r"e-reader sample",
+)
+def classify_group(name):
+    if any(re.search(p, name, re.I) for p in PROMO_PATTERNS):
+        return "promos"
+    if any(re.search(p, name, re.I) for p in SPECIAL_PATTERNS):
+        return "special"
+    if name in EXCLUDE_EXACT or any(re.search(p, name, re.I) for p in EXCLUDE_PATTERNS):
+        return None
+    return "main"
 
 def era(name):
     s = name.lower()
@@ -79,12 +100,16 @@ def date_of(snapshot):
 def main():
     HIST.mkdir(parents=True, exist_ok=True)
     today = datetime.now(timezone.utc).date().isoformat()
-    sets = []
+    buckets = {"main": [], "special": [], "promos": []}
+    seen_product_ids = set()
+    all_groups = fetch(BASE + "/groups")
+    all_groups.sort(key=lambda g: {"main": 0, "special": 1, "promos": 2}.get(classify_group(g.get("name", "")), 9))
 
-    for group in fetch(BASE + "/groups"):
+    for group in all_groups:
         group_id = group.get("groupId")
         name = group.get("name", "")
-        if group_id is None or not name or not is_main_expansion(name):
+        category = classify_group(name)
+        if group_id is None or not name or category is None:
             continue
         try:
             products = fetch(f"{BASE}/{group_id}/products")
@@ -113,7 +138,11 @@ def main():
         priced_count = 0
 
         for product in candidates:
-            variants = price_map.get(product.get("productId"), {})
+            product_id = product.get("productId")
+            if product_id in seen_product_ids:
+                continue
+            seen_product_ids.add(product_id)
+            variants = price_map.get(product_id, {})
             if not variants:
                 continue
             # Prefer the standard non-foil printing; fall back only if absent.
@@ -126,8 +155,9 @@ def main():
             priced_count += 1
 
         if candidates:
-            sets.append({
+            buckets[category].append({
                 "id": group_id,
+                "category": category,
                 "name": name,
                 "era": era(name),
                 "regular_value": round(regular_total, 2),
@@ -141,13 +171,21 @@ def main():
                 "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
             })
 
-    # Load prior daily snapshots and retain only today's approved expansion universe.
-    allowed_ids = {item["id"] for item in sets}
+    # Save all three categories in daily snapshots. Older snapshots are mapped
+    # to the current category assignment by group ID, preserving usable history.
+    sets = buckets["main"] + buckets["special"] + buckets["promos"]
+    category_by_id = {item["id"]: item["category"] for item in sets}
+    allowed_ids = set(category_by_id)
     snapshots_by_date = {}
     for path in sorted(HIST.glob("*.json")):
         try:
             snapshot = json.loads(path.read_text())
-            snapshot["sets"] = [x for x in snapshot.get("sets", []) if x.get("id") in allowed_ids]
+            kept = []
+            for item in snapshot.get("sets", []):
+                if item.get("id") in allowed_ids:
+                    item["category"] = category_by_id[item["id"]]
+                    kept.append(item)
+            snapshot["sets"] = kept
             snapshots_by_date[snapshot["as_of"]] = snapshot
         except Exception as error:
             print("could not read snapshot", path, error)
@@ -155,7 +193,6 @@ def main():
     snapshots_by_date[today] = {"as_of": today, "sets": sets}
     snapshots = [snapshots_by_date[key] for key in sorted(snapshots_by_date)]
 
-    # Per-set changes compare with the latest snapshot on or before each cutoff.
     for current in sets:
         for days, key in ((7, "change_7d"), (30, "change_30d"), (90, "change_90d")):
             cutoff = datetime.fromisoformat(today).date() - timedelta(days=days)
@@ -165,66 +202,84 @@ def main():
                 if old and old.get("regular_value"):
                     current[key] = pct_change(current["regular_value"], old["regular_value"])
 
-    # Overall market movement is dollar-weighted: compare combined dollars for
-    # the same expansions in both snapshots, not the simple average of set % moves.
+    def bucket_summary(category):
+        items = buckets[category]
+        card_count = sum(x["card_count"] for x in items)
+        priced_count = sum(x["priced_count"] for x in items)
+        return {
+            "market_value": round(sum(x["regular_value"] for x in items), 2),
+            "set_count": len(items),
+            "card_count": card_count,
+            "priced_count": priced_count,
+            "coverage": round(priced_count / card_count, 4) if card_count else None,
+        }
+
     summary_changes = {}
-    current_by_id = {item["id"]: item for item in sets}
     for days, key in ((7, "change_7d"), (30, "change_30d"), (90, "change_90d")):
         cutoff = datetime.fromisoformat(today).date() - timedelta(days=days)
         prior = [snap for snap in snapshots if date_of(snap) <= cutoff]
         if not prior:
             summary_changes[key] = None
             continue
-        old_by_id = {item["id"]: item for item in prior[-1]["sets"]}
-        shared = set(current_by_id) & set(old_by_id)
-        old_total = sum(old_by_id[item_id]["regular_value"] for item_id in shared)
-        new_total = sum(current_by_id[item_id]["regular_value"] for item_id in shared)
+        old_items = [x for x in prior[-1]["sets"] if x.get("category") == "main"]
+        current_items = buckets["main"]
+        old_by_id = {x["id"]: x for x in old_items}
+        current_by_id = {x["id"]: x for x in current_items}
+        shared = set(old_by_id) & set(current_by_id)
+        old_total = sum(old_by_id[i]["regular_value"] for i in shared)
+        new_total = sum(current_by_id[i]["regular_value"] for i in shared)
         summary_changes[key] = pct_change(new_total, old_total) if old_total else None
 
-    # Market index is also dollar-weighted, with its first available point = 100.
-    history = {}
-    for label, days in (("7d", 7), ("30d", 30), ("90d", 90), ("365d", 365), ("all", None)):
-        start = datetime.fromisoformat(today).date() - timedelta(days=days) if days else None
-        chosen = [snap for snap in snapshots if start is None or date_of(snap) >= start]
-        if len(chosen) < 2:
-            history[label] = []
-            continue
-        base_values = {item["id"]: item["regular_value"] for item in chosen[0]["sets"] if item.get("regular_value")}
-        points = []
-        for snap in chosen:
-            values = {item["id"]: item["regular_value"] for item in snap["sets"] if item.get("regular_value")}
-            shared = set(base_values) & set(values)
-            base_total = sum(base_values[item_id] for item_id in shared)
-            current_total = sum(values[item_id] for item_id in shared)
-            if base_total:
-                points.append({"date": snap["as_of"], "index": round(current_total / base_total * 100, 2)})
-        history[label] = points
+    category_history = {}
+    for category in ("main", "special", "promos"):
+        category_history[category] = {}
+        for label, days in (("7d", 7), ("30d", 30), ("90d", 90), ("365d", 365), ("all", None)):
+            start_date = datetime.fromisoformat(today).date() - timedelta(days=days) if days else None
+            chosen = [snap for snap in snapshots if start_date is None or date_of(snap) >= start_date]
+            if len(chosen) < 2:
+                category_history[category][label] = []
+                continue
+            base = {x["id"]: x["regular_value"] for x in chosen[0]["sets"]
+                    if x.get("category") == category and x.get("regular_value")}
+            points = []
+            for snap in chosen:
+                values = {x["id"]: x["regular_value"] for x in snap["sets"]
+                          if x.get("category") == category and x.get("regular_value")}
+                shared = set(base) & set(values)
+                base_total = sum(base[i] for i in shared)
+                current_total = sum(values[i] for i in shared)
+                if base_total:
+                    points.append({"date": snap["as_of"], "index": round(current_total / base_total * 100, 2)})
+            category_history[category][label] = points
 
-    total_value = round(sum(item["regular_value"] for item in sets), 2)
-    total_cards = sum(item["card_count"] for item in sets)
-    priced_cards = sum(item["priced_count"] for item in sets)
+    main_summary = bucket_summary("main")
     summary = {
-        "regular_market_value": total_value,
+        "regular_market_value": main_summary["market_value"],
         "change_7d": summary_changes["change_7d"],
         "change_30d": summary_changes["change_30d"],
         "change_90d": summary_changes["change_90d"],
-        "set_count": len(sets),
-        "card_count": total_cards,
-        "priced_count": priced_cards,
-        "coverage": round(priced_cards / total_cards, 4) if total_cards else None,
+        "set_count": main_summary["set_count"],
+        "card_count": main_summary["card_count"],
+        "priced_count": main_summary["priced_count"],
+        "coverage": main_summary["coverage"],
+        "special": bucket_summary("special"),
+        "promos": bucket_summary("promos"),
     }
-
     output = {
         "as_of": today,
         "summary": summary,
-        "sets": sorted(sets, key=lambda item: item["name"].lower()),
-        "history": history,
+        "sets": sorted(buckets["main"], key=lambda x: x["name"].lower()),
+        "special_sets": sorted(buckets["special"], key=lambda x: x["name"].lower()),
+        "promo_sets": sorted(buckets["promos"], key=lambda x: x["name"].lower()),
+        "history": category_history["main"],
+        "category_history": category_history,
     }
     (DATA / "market.json").write_text(json.dumps(output, indent=2) + "\n")
     (HIST / f"{today}.json").write_text(json.dumps({"as_of": today, "sets": sets}, indent=2) + "\n")
-    print("Updated", len(sets), "main English expansion groups on", today)
-    print("Card price coverage:", priced_cards, "/", total_cards)
-    print("30-day dollar-weighted market change:", summary_changes["change_30d"])
+    print("Updated category counts:", {key: len(value) for key, value in buckets.items()})
+    print("Main expansion card price coverage:", main_summary["priced_count"], "/", main_summary["card_count"])
+    print("Special-set market value:", summary["special"]["market_value"])
+    print("Promo market value:", summary["promos"]["market_value"])
 
 if __name__ == "__main__":
     main()
