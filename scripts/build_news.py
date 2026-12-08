@@ -2,6 +2,7 @@
 """Build a compact, market-first Pokémon TCG headline feed."""
 import json
 import re
+import time
 import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -46,11 +47,19 @@ class PageParser(HTMLParser):
 
 def fetch_page(url):
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PTC-Market-Watch/1.0; +https://partytimecards.github.io/ptc-market-watch/)"})
-    with urllib.request.urlopen(request, timeout=25) as response:
-        html = response.read().decode("utf-8", errors="replace")
-    parser = PageParser(url)
-    parser.feed(html)
-    return parser
+    last_error = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                html = response.read().decode("utf-8", errors="replace")
+            parser = PageParser(url)
+            parser.feed(html)
+            return parser
+        except Exception as exc:
+            last_error = exc
+            if attempt < 2:
+                time.sleep(3 * (attempt + 1))
+    raise last_error
 
 def article_item(source, title, url):
     return {"title": title, "url": url, "source": source, "published": "", "category": "MARKET"}
@@ -142,6 +151,19 @@ def main():
             chosen.append(item)
         if len(chosen) == 3:
             break
+
+    # If a publisher is temporarily unavailable, retain its previous market headline
+    # rather than shrinking the strip or replacing it with unrelated hobby news.
+    if OUT.exists() and len(chosen) < 3:
+        try:
+            previous = json.loads(OUT.read_text(encoding="utf-8")).get("headlines", [])
+            for item in previous:
+                if item.get("category") == "MARKET" and item.get("url") not in {x.get("url") for x in chosen}:
+                    chosen.append(item)
+                if len(chosen) == 3:
+                    break
+        except (OSError, ValueError, TypeError):
+            pass
 
     if not chosen:
         if OUT.exists():
