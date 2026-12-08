@@ -20,7 +20,7 @@ h2{font-size:19px;margin:0 0 12px;color:#33445b}
 .category-subtitle{color:var(--muted);font-size:12px;margin:4px 0 12px}
 .card,.panel{background:linear-gradient(180deg,#fff9e9 0%,#f6ecd5 100%);border:2px solid var(--line);border-radius:8px;padding:18px;box-shadow:4px 4px 0 rgba(111,87,52,.17)}
 .label{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.4px}
-.value{font:700 29px/1.2 "Fredoka","Nunito",sans-serif;margin:8px 0;color:#30445b}
+.value{font:500 29px/1.2 "Fredoka","Nunito",sans-serif;margin:8px 0;color:#30445b}
 .panel{margin-bottom:18px}
 .tabs{display:flex;gap:6px}
 .tabs button,select,input{background:#fffdf5;color:var(--text);border:1px solid #b9a27a;border-radius:5px;padding:9px;font:inherit}
@@ -36,8 +36,9 @@ th{color:#756a55;font-size:11px;font-weight:800;letter-spacing:.7px;text-transfo
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 tbody tr{cursor:pointer}
 tbody tr:hover{background:rgba(191,160,103,.16)}
-.up{color:var(--green);font-weight:800}
-.down{color:var(--red);font-weight:800}
+.up{color:var(--green);font-weight:700}
+.down{color:var(--red);font-weight:700}
+.value.up,.value.down{font-weight:500}
 .mover{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed #d1bd95}
 .detail{display:none;background:#fffaf0;border:1px solid #b59b70;padding:14px;border-radius:6px;margin-top:12px}
 .detail.show{display:block}
@@ -52,7 +53,7 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 .performance-card.primary{background:linear-gradient(180deg,#fff5dc 0%,#f1e0bc 100%);border-color:#a78b58}
 .overview-note{color:var(--muted);font-size:12px;margin:0 0 20px}
 .index-head{align-items:flex-end}
-.index-return{font:800 21px Georgia,"Times New Roman",serif;text-align:right}
+.index-return{font:600 21px Georgia,"Times New Roman",serif;text-align:right}
 #chart{height:240px}
 #chart svg{display:block}
 .set-table td{vertical-align:middle}
@@ -77,7 +78,7 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 <div class="overview-note" id="overview-meta">Main expansions and special sets are tracked individually below. Promos are shown separately.</div>
 <section class="panel"><div class="head index-head"><div><h2>Main expansion market index</h2><div class="muted">A normalized view of standard expansion performance. Each selected period starts at 100.</div></div><div><div class="index-return" id="chart-move">—</div><div class="muted" id="chart-range-label">30-day index return</div></div><div class="tabs" id="tabs"><button data-r="7d">7D</button><button class="active" data-r="30d">30D</button><button data-r="90d">90D</button><button data-r="365d">1Y</button><button data-r="all">ALL</button></div></div><div class="chart" id="chart">Historical movement will appear when dated snapshots are available.</div></section>
 <section class="panel"><div class="head"><div><h2>Pokémon Sets</h2><div class="muted">English expansions, special releases, and card subsets — singles only, ordered by release date.</div></div><div class="pill" id="sets-count">Loading sets…</div></div>
-<div class="tools"><input id="q" placeholder="Search Pokémon sets…"><select id="era"><option value="">All eras / series</option></select><select id="sort"><option value="release">Oldest → newest</option><option value="newest">Newest → oldest</option><option value="change">Best 30D performance</option><option value="worst">Worst 30D performance</option><option value="name">Name A–Z</option></select></div>
+<div class="tools"><input id="q" placeholder="Search Pokémon sets…"><select id="era"><option value="">All eras / series</option></select><select id="sort"><option value="newest" selected>Newest → oldest</option><option value="release">Oldest → newest</option><option value="change">Best 30D performance</option><option value="worst">Worst 30D performance</option><option value="name">Name A–Z</option></select></div>
 <div style="overflow:auto"><table class="set-table"><thead><tr><th>Release</th><th>Set</th><th>Type</th><th class="num">7D</th><th class="num">30D</th><th class="num">90D</th><th class="num">1Y</th></tr></thead><tbody id="sets"><tr><td colspan="7">Loading Pokémon sets…</td></tr></tbody></table></div><div class="detail" id="detail"></div></section>
 <div class="cols"><section class="panel"><h2>Market movers</h2><div class="muted">Biggest percentage gains and declines across expansions and special sets · 30D</div><div id="movers" class="muted" style="padding:18px 0">Not enough history yet.</div></section><section class="panel"><h2>Era performance</h2><div class="muted">Percentage movement weighted across the sets in each era.</div><div id="eras" class="muted" style="padding:8px 0">Will appear after import.</div></section></div>
 <section class="panel"><h2>Promos & Exclusives</h2><div class="muted">Promo cards, deck exclusives, McDonald’s releases, and other non-expansion releases are kept separate from the Pokémon Sets directory.</div><div id="promo-list" style="margin-top:12px">Loading promos…</div><div class="detail" id="promo-detail"></div></section>
@@ -114,7 +115,7 @@ function renderSets(){
  if(!data)return;
  const q=document.getElementById("q").value.toLowerCase(),eraFilter=document.getElementById("era").value,sort=document.getElementById("sort").value;
  const a=allSets().filter(x=>(x.name||"").toLowerCase().includes(q)&&(!eraFilter||(x.series||x.era)===eraFilter));
- a.sort((x,y)=>sort==="newest"?releaseSort(y,x):sort==="change"?(y.change_30d??-999)-(x.change_30d??-999):sort==="worst"?(x.change_30d??999)-(y.change_30d??999):sort==="name"?x.name.localeCompare(y.name):releaseSort(x,y));
+ a.sort((x,y)=>sort==="newest"?releaseSort(y,x):sort==="change"?(y.change_30d??-999)-(x.change_30d??-999):sort==="worst"?(x.change_30d??999)-(y.change_30d??999):sort==="name"?x.name.localeCompare(y.name):sort==="release"?releaseSort(x,y):releaseSort(y,x));
  document.getElementById("sets-count").textContent=a.length+" sets shown";
  document.getElementById("sets").innerHTML=a.length?a.map((x,i)=>'<tr data-i="'+i+'"><td class="set-date">'+(x.release_date?esc(x.release_date):"—")+'</td><td><div class="set-name">'+esc(x.name)+'</div><div class="set-sub">'+esc(x.series||x.era||"Series not assigned")+'</div></td><td><span class="set-kind">'+(x.set_type|| (x.category==="special"?"Special Set":"Expansion"))+'</span></td><td class="num '+moveClass(x.change_7d)+'">'+pct(x.change_7d)+'</td><td class="num '+moveClass(x.change_30d)+'">'+pct(x.change_30d)+'</td><td class="num '+moveClass(x.change_90d)+'">'+pct(x.change_90d)+'</td><td class="num '+moveClass(x.change_365d)+'">'+pct(x.change_365d)+'</td></tr>').join(""):'<tr><td colspan="7">No matching Pokémon sets.</td></tr>';
  document.querySelectorAll("#sets tr[data-i]").forEach((tr,i)=>tr.onclick=()=>openSetDetail(a[i],document.getElementById("detail")));
