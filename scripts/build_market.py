@@ -91,6 +91,19 @@ def era(name):
             return label
     return "Other / Special Sets"
 
+def standard_variants(variants):
+    """Exclude 1st Edition prices from standard set valuation when Unlimited exists."""
+    standard = {k: v for k, v in variants.items() if "1st edition" not in k.lower()}
+    return standard or variants
+
+def standard_price(variants):
+    eligible = standard_variants(variants)
+    for key in ("Normal", "Unlimited", "Unlimited Holofoil", "Holofoil",
+                "Unlimited Reverse Holofoil", "Reverse Holofoil"):
+        if key in eligible:
+            return eligible[key]
+    return next(iter(eligible.values()), None)
+
 def pct_change(current, previous):
     if previous <= 0:
         return None
@@ -147,14 +160,14 @@ def main():
                 continue
             variants = price_map.get(product_id, {})
             ext = {x.get("name"): x.get("value") for x in product.get("extendedData", [])}
-            regular = next((variants[key] for key in ("Normal", "Holofoil", "Reverse Holofoil") if key in variants), next(iter(variants.values()), None))
+            regular = standard_price(variants)
             cards_out.append({"id": product_id, "name": product.get("name", "Unknown"), "number": ext.get("Number", ""), "rarity": ext.get("Rarity", ""), "image": product.get("imageUrl", ""), "regular_price": regular, "variants": variants})
             if not variants:
                 continue
             seen_product_ids.add(product_id)
             # Prefer the standard non-foil printing; fall back only if absent.
             regular_total += regular
-            master_total += sum(variants.values())
+            master_total += sum(standard_variants(variants).values())
             priced_count += 1
 
         if candidates:
