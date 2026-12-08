@@ -29,3 +29,5 @@ jobs:
           git add data/market.json data/history/ data/cards/
           git diff --cached --quiet || git commit -m "Update daily Pokémon market data"
           git push
+
+# Trigger historical archive import
