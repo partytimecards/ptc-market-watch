@@ -63,7 +63,7 @@ SPECIAL_PATTERNS = (
     r"double crisis", r"detective pikachu", r"\bgenerations\b",
     r"\bcelebrations\b", r"hidden fates", r"shining fates",
     r"champion.?s path", r"pokemon go", r"crown zenith", r"dragon majesty",
-    r"trading card game classic", r"battle academy", r"my first battle",
+    r"trading card game classic", r"battle academy", r"my first battle",\n    r"trick or trade", r"kalos starter set",
     r"\btrainer deck\b", r"\bbattle stadium\b",
     r"first partner collection", r"miscellaneous cards", r"e-reader sample",
 )
@@ -104,17 +104,27 @@ def normalize_set_name(value):
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 def set_name_aliases(name):
-    clean = re.sub(r"^[A-Z0-9]{2,8}:\s*", "", str(name or "")).strip()
+    clean = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(name or "")).strip()
     aliases = [clean]
+    # TCGCSV includes era abbreviations on some older expansion names.
+    for prefix in (r"^(?:SM|XY|EX|BW|DP)\\s*[-:]?\\s*",):
+        stripped = re.sub(prefix, "", clean, flags=re.I).strip()
+        if stripped != clean:
+            aliases.append(stripped)
+    if normalize_set_name(clean) == "sm base set":
+        aliases.append("Sun & Moon")
+    if normalize_set_name(clean) == "xy base set":
+        aliases.append("XY")
     suffixes = (
-        r"\s+trainer gallery$", r"\s+galarian gallery$",
-        r"\s+shiny vault$", r"\s+classic collection$",
-        r"\s+radiant collection$", r"\s+base set$",
+        r"\\s+trainer gallery$", r"\\s+galarian gallery$",
+        r"\\s+shiny vault$", r"\\s+classic collection$",
+        r"\\s+radiant collection$", r"\\s+base set$",
     )
-    for suffix in suffixes:
-        shortened = re.sub(suffix, "", clean, flags=re.I).strip()
-        if shortened != clean:
-            aliases.append(shortened)
+    for alias in list(aliases):
+        for suffix in suffixes:
+            shortened = re.sub(suffix, "", alias, flags=re.I).strip()
+            if shortened != alias:
+                aliases.append(shortened)
     aliases.extend({
         "Base Set (Shadowless)": ["Base Set"],
         "Rumble": ["Pokemon Rumble"],
