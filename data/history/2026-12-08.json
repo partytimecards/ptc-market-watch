@@ -4,210 +4,156 @@
     {
       "id": 24955,
       "name": "ME07: Flowing Fists",
-      "era": "Other / Unclassified",
+      "era": "Mega Evolution",
       "regular_value": 172.81,
       "master_estimate": 172.81,
-      "card_count": 4,
+      "card_count": 8,
       "priced_count": 4,
+      "coverage": 0.5,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24831,
       "name": "ME06: Delta Reign",
-      "era": "Other / Unclassified",
+      "era": "Mega Evolution",
       "regular_value": 1054.99,
       "master_estimate": 1075.86,
       "card_count": 148,
       "priced_count": 148,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24938,
-      "name": "McDonald's Promos 2026",
-      "era": "Other / Unclassified",
-      "regular_value": 21.12,
-      "master_estimate": 21.12,
-      "card_count": 15,
-      "priced_count": 15,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24722,
       "name": "ME: 30th Celebration",
-      "era": "Other / Unclassified",
-      "regular_value": 13745.28,
-      "master_estimate": 13745.28,
-      "card_count": 186,
-      "priced_count": 186,
+      "era": "Mega Evolution",
+      "regular_value": 13563.74,
+      "master_estimate": 13563.74,
+      "card_count": 183,
+      "priced_count": 183,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24837,
-      "name": "ME: 30th Celebration Classic Collection",
-      "era": "Other / Unclassified",
-      "regular_value": 591.99,
-      "master_estimate": 591.99,
-      "card_count": 30,
-      "priced_count": 30,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24688,
       "name": "ME05: Pitch Black",
-      "era": "Other / Unclassified",
+      "era": "Mega Evolution",
       "regular_value": 699.06,
       "master_estimate": 714.53,
       "card_count": 130,
       "priced_count": 130,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24655,
       "name": "ME04: Chaos Rising",
-      "era": "Other / Unclassified",
+      "era": "Mega Evolution",
       "regular_value": 577.2,
       "master_estimate": 594.65,
       "card_count": 132,
       "priced_count": 132,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24584,
-      "name": "First Partner Collection 2026",
-      "era": "Other / Unclassified",
-      "regular_value": 101.34,
-      "master_estimate": 101.34,
-      "card_count": 6,
-      "priced_count": 6,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24587,
       "name": "ME03: Perfect Order",
-      "era": "Other / Unclassified",
+      "era": "Mega Evolution",
       "regular_value": 590.58,
       "master_estimate": 609.75,
-      "card_count": 133,
+      "card_count": 134,
       "priced_count": 133,
+      "coverage": 0.9925,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24541,
       "name": "ME: Ascended Heroes",
-      "era": "Other / Unclassified",
+      "era": "Mega Evolution",
       "regular_value": 4321.08,
       "master_estimate": 4332.56,
       "card_count": 587,
       "priced_count": 587,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24448,
       "name": "ME02: Phantasmal Flames",
-      "era": "Other / Unclassified",
+      "era": "Mega Evolution",
       "regular_value": 1233.73,
       "master_estimate": 1251.95,
       "card_count": 142,
       "priced_count": 142,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24451,
-      "name": "ME: Mega Evolution Promo",
-      "era": "Scarlet & Violet",
-      "regular_value": 4304.02,
-      "master_estimate": 4304.02,
-      "card_count": 151,
-      "priced_count": 151,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24380,
       "name": "ME01: Mega Evolution",
-      "era": "Scarlet & Violet",
+      "era": "Mega Evolution",
       "regular_value": 1524.86,
       "master_estimate": 1552.84,
       "card_count": 194,
       "priced_count": 194,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24461,
-      "name": "MEE: Mega Evolution Energies",
-      "era": "Scarlet & Violet",
-      "regular_value": 2.77,
-      "master_estimate": 4.64,
-      "card_count": 18,
-      "priced_count": 18,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24325,
       "name": "SV: Black Bolt",
       "era": "Scarlet & Violet",
-      "regular_value": 3361.04,
-      "master_estimate": 3378.41,
-      "card_count": 329,
-      "priced_count": 329,
+      "regular_value": 3161.6,
+      "master_estimate": 3178.97,
+      "card_count": 327,
+      "priced_count": 327,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24326,
       "name": "SV: White Flare",
       "era": "Scarlet & Violet",
-      "regular_value": 2960.45,
-      "master_estimate": 2979.66,
-      "card_count": 329,
-      "priced_count": 329,
+      "regular_value": 2763.43,
+      "master_estimate": 2782.64,
+      "card_count": 327,
+      "priced_count": 327,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24269,
@@ -217,10 +163,11 @@
       "master_estimate": 1285.39,
       "card_count": 244,
       "priced_count": 244,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 24073,
@@ -228,38 +175,27 @@
       "era": "Scarlet & Violet",
       "regular_value": 691.35,
       "master_estimate": 731.18,
-      "card_count": 204,
+      "card_count": 205,
       "priced_count": 204,
+      "coverage": 0.9951,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24163,
-      "name": "McDonald's Promos 2024",
-      "era": "Other / Unclassified",
-      "regular_value": 28.43,
-      "master_estimate": 28.43,
-      "card_count": 16,
-      "priced_count": 16,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23821,
       "name": "SV: Prismatic Evolutions",
       "era": "Scarlet & Violet",
-      "regular_value": 5264.56,
-      "master_estimate": 5285.93,
-      "card_count": 365,
-      "priced_count": 365,
+      "regular_value": 4975.22,
+      "master_estimate": 4996.59,
+      "card_count": 363,
+      "priced_count": 363,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23651,
@@ -267,38 +203,41 @@
       "era": "Scarlet & Violet",
       "regular_value": 1410.66,
       "master_estimate": 1452.84,
-      "card_count": 267,
+      "card_count": 268,
       "priced_count": 267,
+      "coverage": 0.9963,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23537,
       "name": "SV07: Stellar Crown",
       "era": "Scarlet & Violet",
-      "regular_value": 2482.09,
-      "master_estimate": 2517.68,
-      "card_count": 195,
-      "priced_count": 195,
+      "regular_value": 1329.78,
+      "master_estimate": 1365.37,
+      "card_count": 194,
+      "priced_count": 194,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23561,
       "name": "Trick or Trade BOOster Bundle 2024",
-      "era": "Other / Unclassified",
+      "era": "Other / Special Sets",
       "regular_value": 424.63,
       "master_estimate": 424.63,
       "card_count": 33,
       "priced_count": 33,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23529,
@@ -308,23 +247,11 @@
       "master_estimate": 1238.16,
       "card_count": 115,
       "priced_count": 115,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 23520,
-      "name": "Battle Academy 2024",
-      "era": "Other / Unclassified",
-      "regular_value": 133.74,
-      "master_estimate": 133.74,
-      "card_count": 140,
-      "priced_count": 140,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23473,
@@ -334,10 +261,11 @@
       "master_estimate": 1476.69,
       "card_count": 245,
       "priced_count": 245,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23381,
@@ -345,38 +273,27 @@
       "era": "Scarlet & Violet",
       "regular_value": 1372.31,
       "master_estimate": 1413.04,
-      "card_count": 234,
+      "card_count": 237,
       "priced_count": 234,
+      "coverage": 0.9873,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23353,
       "name": "SV: Paldean Fates",
-      "era": "Other / Unclassified",
+      "era": "Scarlet & Violet",
       "regular_value": 4663.4,
       "master_estimate": 4684.8,
       "card_count": 258,
       "priced_count": 258,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 23323,
-      "name": "Trading Card Game Classic",
-      "era": "Other / Unclassified",
-      "regular_value": 1212.41,
-      "master_estimate": 1212.41,
-      "card_count": 102,
-      "priced_count": 102,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23286,
@@ -386,62 +303,39 @@
       "master_estimate": 1604.08,
       "card_count": 280,
       "priced_count": 280,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 23330,
-      "name": "My First Battle",
-      "era": "Other / Unclassified",
-      "regular_value": 509.46,
-      "master_estimate": 509.46,
-      "card_count": 49,
-      "priced_count": 49,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23237,
       "name": "SV: Scarlet & Violet 151",
       "era": "Scarlet & Violet",
-      "regular_value": 3641.44,
-      "master_estimate": 3748.57,
-      "card_count": 219,
-      "priced_count": 219,
+      "regular_value": 3431.9,
+      "master_estimate": 3539.03,
+      "card_count": 218,
+      "priced_count": 218,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 23306,
-      "name": "McDonald's Promos 2023",
-      "era": "Other / Unclassified",
-      "regular_value": 25.57,
-      "master_estimate": 25.57,
-      "card_count": 16,
-      "priced_count": 16,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23266,
       "name": "Trick or Trade BOOster Bundle 2023",
-      "era": "Other / Unclassified",
+      "era": "Other / Special Sets",
       "regular_value": 275.21,
       "master_estimate": 275.54,
       "card_count": 32,
       "priced_count": 32,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23228,
@@ -451,23 +345,11 @@
       "master_estimate": 1124.82,
       "card_count": 246,
       "priced_count": 246,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24864,
-      "name": "Southeast Asia Exclusives",
-      "era": "Other / Unclassified",
-      "regular_value": 532.1,
-      "master_estimate": 532.1,
-      "card_count": 11,
-      "priced_count": 11,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 23120,
@@ -475,25 +357,13 @@
       "era": "Scarlet & Violet",
       "regular_value": 2176.26,
       "master_estimate": 2220.4,
-      "card_count": 278,
+      "card_count": 281,
       "priced_count": 278,
+      "coverage": 0.9893,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 22872,
-      "name": "SV: Scarlet & Violet Promo Cards",
-      "era": "Scarlet & Violet",
-      "regular_value": 7800.27,
-      "master_estimate": 7800.27,
-      "card_count": 271,
-      "priced_count": 271,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 22873,
@@ -501,64 +371,27 @@
       "era": "Scarlet & Violet",
       "regular_value": 1140.36,
       "master_estimate": 1193.5,
-      "card_count": 277,
+      "card_count": 282,
       "priced_count": 277,
+      "coverage": 0.9823,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 24382,
-      "name": "SVE: Scarlet & Violet Energies",
-      "era": "Scarlet & Violet",
-      "regular_value": 31.62,
-      "master_estimate": 35.16,
-      "card_count": 35,
-      "priced_count": 35,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 17688,
       "name": "SWSH: Crown Zenith",
       "era": "Sword & Shield",
-      "regular_value": 4309.77,
-      "master_estimate": 4370.38,
-      "card_count": 188,
-      "priced_count": 188,
+      "regular_value": 2789.62,
+      "master_estimate": 2850.23,
+      "card_count": 181,
+      "priced_count": 181,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 17689,
-      "name": "SWSH: Crown Zenith: Galarian Gallery",
-      "era": "Sword & Shield",
-      "regular_value": 1719.41,
-      "master_estimate": 1719.41,
-      "card_count": 69,
-      "priced_count": 69,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 22880,
-      "name": "Prize Pack Series Cards",
-      "era": "Other / Unclassified",
-      "regular_value": 12479.61,
-      "master_estimate": 12747.8,
-      "card_count": 861,
-      "priced_count": 861,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 3170,
@@ -566,25 +399,13 @@
       "era": "Sword & Shield",
       "regular_value": 1654.72,
       "master_estimate": 1700.84,
-      "card_count": 233,
+      "card_count": 236,
       "priced_count": 233,
+      "coverage": 0.9873,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 17674,
-      "name": "SWSH12: Silver Tempest Trainer Gallery",
-      "era": "Sword & Shield",
-      "regular_value": 405.86,
-      "master_estimate": 405.86,
-      "card_count": 30,
-      "priced_count": 30,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 3118,
@@ -592,51 +413,27 @@
       "era": "Sword & Shield",
       "regular_value": 3477.47,
       "master_estimate": 3537.55,
-      "card_count": 238,
+      "card_count": 241,
       "priced_count": 238,
+      "coverage": 0.9876,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 3172,
-      "name": "SWSH11: Lost Origin Trainer Gallery",
-      "era": "Sword & Shield",
-      "regular_value": 510.48,
-      "master_estimate": 510.48,
-      "card_count": 30,
-      "priced_count": 30,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 3179,
       "name": "Trick or Trade BOOster Bundle",
-      "era": "Other / Unclassified",
+      "era": "Other / Special Sets",
       "regular_value": 286.7,
       "master_estimate": 286.7,
       "card_count": 32,
       "priced_count": 32,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 3150,
-      "name": "McDonald's Promos 2022",
-      "era": "Other / Unclassified",
-      "regular_value": 21.59,
-      "master_estimate": 21.59,
-      "card_count": 15,
-      "priced_count": 15,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 3064,
@@ -646,10 +443,11 @@
       "master_estimate": 1853.95,
       "card_count": 115,
       "priced_count": 115,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 3040,
@@ -657,64 +455,27 @@
       "era": "Sword & Shield",
       "regular_value": 1703.56,
       "master_estimate": 1745.21,
-      "card_count": 235,
+      "card_count": 236,
       "priced_count": 235,
+      "coverage": 0.9958,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 3068,
-      "name": "SWSH10: Astral Radiance Trainer Gallery",
-      "era": "Sword & Shield",
-      "regular_value": 344.53,
-      "master_estimate": 344.53,
-      "card_count": 30,
-      "priced_count": 30,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 3051,
-      "name": "Battle Academy 2022",
-      "era": "Other / Unclassified",
-      "regular_value": 70.74,
-      "master_estimate": 70.74,
-      "card_count": 138,
-      "priced_count": 138,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2948,
       "name": "SWSH09: Brilliant Stars",
       "era": "Sword & Shield",
-      "regular_value": 1836.73,
-      "master_estimate": 1873.89,
-      "card_count": 212,
-      "priced_count": 212,
+      "regular_value": 1689.71,
+      "master_estimate": 1726.87,
+      "card_count": 214,
+      "priced_count": 210,
+      "coverage": 0.9813,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 3020,
-      "name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "era": "Sword & Shield",
-      "regular_value": 598.21,
-      "master_estimate": 598.21,
-      "card_count": 30,
-      "priced_count": 30,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2906,
@@ -722,38 +483,27 @@
       "era": "Sword & Shield",
       "regular_value": 4055.44,
       "master_estimate": 4126.38,
-      "card_count": 308,
+      "card_count": 310,
       "priced_count": 308,
+      "coverage": 0.9935,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2867,
       "name": "Celebrations",
       "era": "Sword & Shield",
-      "regular_value": 3004.12,
-      "master_estimate": 3004.12,
-      "card_count": 45,
-      "priced_count": 45,
+      "regular_value": 2496.28,
+      "master_estimate": 2496.28,
+      "card_count": 42,
+      "priced_count": 42,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2931,
-      "name": "Celebrations: Classic Collection",
-      "era": "Sword & Shield",
-      "regular_value": 379.22,
-      "master_estimate": 379.22,
-      "card_count": 25,
-      "priced_count": 25,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2848,
@@ -761,12 +511,13 @@
       "era": "Sword & Shield",
       "regular_value": 10137.46,
       "master_estimate": 10178.03,
-      "card_count": 261,
+      "card_count": 265,
       "priced_count": 261,
+      "coverage": 0.9849,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2807,
@@ -774,12 +525,13 @@
       "era": "Sword & Shield",
       "regular_value": 2810.8,
       "master_estimate": 2866.19,
-      "card_count": 253,
+      "card_count": 254,
       "priced_count": 253,
+      "coverage": 0.9961,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2765,
@@ -787,51 +539,27 @@
       "era": "Sword & Shield",
       "regular_value": 1177.39,
       "master_estimate": 1213.47,
-      "card_count": 199,
+      "card_count": 203,
       "priced_count": 199,
+      "coverage": 0.9803,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2754,
       "name": "Shining Fates",
-      "era": "Other / Unclassified",
+      "era": "Sword & Shield",
       "regular_value": 1330.35,
       "master_estimate": 1344.39,
       "card_count": 95,
       "priced_count": 95,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2781,
-      "name": "Shining Fates: Shiny Vault",
-      "era": "Other / Unclassified",
-      "regular_value": 603.39,
-      "master_estimate": 603.39,
-      "card_count": 122,
-      "priced_count": 122,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2782,
-      "name": "McDonald's 25th Anniversary Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 16.09,
-      "master_estimate": 113.48,
-      "card_count": 25,
-      "priced_count": 25,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2701,
@@ -839,25 +567,27 @@
       "era": "Sword & Shield",
       "regular_value": 823.35,
       "master_estimate": 883.67,
-      "card_count": 217,
+      "card_count": 221,
       "priced_count": 217,
+      "coverage": 0.9819,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2685,
       "name": "Champion's Path",
-      "era": "Other / Unclassified",
+      "era": "Sword & Shield",
       "regular_value": 1545.79,
       "master_estimate": 1560.69,
       "card_count": 99,
       "priced_count": 99,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2675,
@@ -865,38 +595,27 @@
       "era": "Sword & Shield",
       "regular_value": 1559.74,
       "master_estimate": 1629.29,
-      "card_count": 221,
+      "card_count": 228,
       "priced_count": 221,
+      "coverage": 0.9693,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2686,
-      "name": "Battle Academy",
-      "era": "Other / Unclassified",
-      "regular_value": 165.15,
-      "master_estimate": 165.15,
-      "card_count": 140,
-      "priced_count": 140,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2626,
       "name": "SWSH02: Rebel Clash",
       "era": "Sword & Shield",
-      "regular_value": 1466.03,
-      "master_estimate": 1599.37,
+      "regular_value": 1209.35,
+      "master_estimate": 1342.69,
       "card_count": 225,
-      "priced_count": 225,
+      "priced_count": 223,
+      "coverage": 0.9911,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2585,
@@ -904,25 +623,13 @@
       "era": "Sword & Shield",
       "regular_value": 1765.54,
       "master_estimate": 1883.96,
-      "card_count": 243,
+      "card_count": 248,
       "priced_count": 243,
+      "coverage": 0.9798,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2545,
-      "name": "SWSH: Sword & Shield Promo Cards",
-      "era": "Sword & Shield",
-      "regular_value": 19554.04,
-      "master_estimate": 19554.04,
-      "card_count": 339,
-      "priced_count": 339,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2534,
@@ -930,51 +637,27 @@
       "era": "Sun & Moon",
       "regular_value": 7937.75,
       "master_estimate": 8360.55,
-      "card_count": 279,
+      "card_count": 282,
       "priced_count": 279,
+      "coverage": 0.9894,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2555,
-      "name": "McDonald's Promos 2019",
-      "era": "Other / Unclassified",
-      "regular_value": 200.04,
-      "master_estimate": 200.04,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2480,
       "name": "Hidden Fates",
-      "era": "Other / Unclassified",
+      "era": "Sword & Shield",
       "regular_value": 8990.51,
       "master_estimate": 9063.99,
       "card_count": 85,
       "priced_count": 85,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2594,
-      "name": "Hidden Fates: Shiny Vault",
-      "era": "Other / Unclassified",
-      "regular_value": 3468.74,
-      "master_estimate": 3468.74,
-      "card_count": 94,
-      "priced_count": 94,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2464,
@@ -982,38 +665,41 @@
       "era": "Sun & Moon",
       "regular_value": 7743.97,
       "master_estimate": 8128.58,
-      "card_count": 269,
+      "card_count": 271,
       "priced_count": 269,
+      "coverage": 0.9926,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2420,
       "name": "SM - Unbroken Bonds",
       "era": "Sun & Moon",
-      "regular_value": 6840.5,
-      "master_estimate": 7369.3,
-      "card_count": 249,
-      "priced_count": 249,
+      "regular_value": 5920.93,
+      "master_estimate": 6449.73,
+      "card_count": 256,
+      "priced_count": 247,
+      "coverage": 0.9648,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2409,
       "name": "Detective Pikachu",
-      "era": "Other / Unclassified",
-      "regular_value": 1022.3,
-      "master_estimate": 1022.3,
-      "card_count": 22,
-      "priced_count": 22,
+      "era": "Other / Special Sets",
+      "regular_value": 533.57,
+      "master_estimate": 533.57,
+      "card_count": 20,
+      "priced_count": 20,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2377,
@@ -1021,12 +707,13 @@
       "era": "Sun & Moon",
       "regular_value": 15700.62,
       "master_estimate": 16189.48,
-      "card_count": 211,
+      "card_count": 221,
       "priced_count": 211,
+      "coverage": 0.9548,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2328,
@@ -1034,38 +721,27 @@
       "era": "Sun & Moon",
       "regular_value": 6813.64,
       "master_estimate": 7347.46,
-      "card_count": 246,
+      "card_count": 257,
       "priced_count": 246,
+      "coverage": 0.9572,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2364,
-      "name": "McDonald's Promos 2018",
-      "era": "Other / Unclassified",
-      "regular_value": 344.9,
-      "master_estimate": 344.9,
-      "card_count": 11,
-      "priced_count": 11,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2295,
       "name": "Dragon Majesty",
       "era": "Sun & Moon",
-      "regular_value": 5002.73,
-      "master_estimate": 5248.94,
-      "card_count": 83,
-      "priced_count": 83,
+      "regular_value": 4995.04,
+      "master_estimate": 5241.25,
+      "card_count": 86,
+      "priced_count": 82,
+      "coverage": 0.9535,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2278,
@@ -1073,25 +749,13 @@
       "era": "Sun & Moon",
       "regular_value": 4460.79,
       "master_estimate": 4762.02,
-      "card_count": 195,
+      "card_count": 203,
       "priced_count": 195,
+      "coverage": 0.9606,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2282,
-      "name": "World Championship Decks",
-      "era": "Other / Unclassified",
-      "regular_value": 9130.22,
-      "master_estimate": 9130.22,
-      "card_count": 1875,
-      "priced_count": 1875,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2209,
@@ -1099,25 +763,13 @@
       "era": "Sun & Moon",
       "regular_value": 2188.51,
       "master_estimate": 2446.31,
-      "card_count": 152,
+      "card_count": 165,
       "priced_count": 152,
+      "coverage": 0.9212,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2208,
-      "name": "SM Trainer Kit: Alolan Sandslash & Alolan Ninetales",
-      "era": "Other / Unclassified",
-      "regular_value": 123.69,
-      "master_estimate": 123.69,
-      "card_count": 61,
-      "priced_count": 61,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2178,
@@ -1125,129 +777,83 @@
       "era": "Sun & Moon",
       "regular_value": 3381.61,
       "master_estimate": 3605.18,
-      "card_count": 182,
+      "card_count": 186,
       "priced_count": 182,
+      "coverage": 0.9785,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2148,
-      "name": "McDonald's Promos 2017",
-      "era": "Other / Unclassified",
-      "regular_value": 105.72,
-      "master_estimate": 105.72,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2071,
       "name": "SM - Crimson Invasion",
       "era": "Sun & Moon",
-      "regular_value": 3250.98,
-      "master_estimate": 3375.91,
-      "card_count": 141,
-      "priced_count": 141,
+      "regular_value": 2701.62,
+      "master_estimate": 2826.55,
+      "card_count": 146,
+      "priced_count": 137,
+      "coverage": 0.9384,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 2054,
       "name": "Shining Legends",
       "era": "Sun & Moon",
-      "regular_value": 7716.28,
-      "master_estimate": 7790.5,
-      "card_count": 95,
-      "priced_count": 95,
+      "regular_value": 6951.3,
+      "master_estimate": 7025.52,
+      "card_count": 96,
+      "priced_count": 93,
+      "coverage": 0.9688,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1957,
       "name": "SM - Burning Shadows",
       "era": "Sun & Moon",
-      "regular_value": 4080.08,
-      "master_estimate": 4160.79,
-      "card_count": 187,
-      "priced_count": 187,
+      "regular_value": 4080.03,
+      "master_estimate": 4160.74,
+      "card_count": 191,
+      "priced_count": 186,
+      "coverage": 0.9738,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1919,
       "name": "SM - Guardians Rising",
       "era": "Sun & Moon",
-      "regular_value": 7224.39,
-      "master_estimate": 7354.86,
-      "card_count": 204,
-      "priced_count": 204,
+      "regular_value": 7038.39,
+      "master_estimate": 7168.86,
+      "card_count": 212,
+      "priced_count": 202,
+      "coverage": 0.9528,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2069,
-      "name": "SM Trainer Kit: Lycanroc & Alolan Raichu",
-      "era": "Other / Unclassified",
-      "regular_value": 29.49,
-      "master_estimate": 29.49,
-      "card_count": 49,
-      "priced_count": 49,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1938,
-      "name": "Alternate Art Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 5618.79,
-      "master_estimate": 5641.59,
-      "card_count": 57,
-      "priced_count": 57,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1863,
       "name": "SM Base Set",
-      "era": "Wizards / Classic",
+      "era": "Sun & Moon",
       "regular_value": 4898.34,
       "master_estimate": 4991.89,
-      "card_count": 189,
+      "card_count": 194,
       "priced_count": 189,
+      "coverage": 0.9742,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1861,
-      "name": "SM Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 15347.81,
-      "master_estimate": 15381.94,
-      "card_count": 304,
-      "priced_count": 304,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1842,
@@ -1255,38 +861,13 @@
       "era": "XY",
       "regular_value": 11946.6,
       "master_estimate": 12245.81,
-      "card_count": 141,
+      "card_count": 158,
       "priced_count": 141,
+      "coverage": 0.8924,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1840,
-      "name": "Deck Exclusives",
-      "era": "Other / Unclassified",
-      "regular_value": 4744.9,
-      "master_estimate": 4757.19,
-      "card_count": 526,
-      "priced_count": 526,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 3087,
-      "name": "McDonald's Promos 2016",
-      "era": "Other / Unclassified",
-      "regular_value": 1279.19,
-      "master_estimate": 1279.19,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1815,
@@ -1294,25 +875,13 @@
       "era": "XY",
       "regular_value": 1323.0,
       "master_estimate": 1411.94,
-      "card_count": 122,
+      "card_count": 137,
       "priced_count": 122,
+      "coverage": 0.8905,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1539,
-      "name": "League & Championship Cards",
-      "era": "Other / Unclassified",
-      "regular_value": 27288.86,
-      "master_estimate": 27301.44,
-      "card_count": 563,
-      "priced_count": 563,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1780,
@@ -1320,25 +889,13 @@
       "era": "XY",
       "regular_value": 2285.74,
       "master_estimate": 2484.73,
-      "card_count": 130,
+      "card_count": 144,
       "priced_count": 130,
+      "coverage": 0.9028,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1796,
-      "name": "XY Trainer Kit: Pikachu Libre & Suicune",
-      "era": "XY",
-      "regular_value": 122.57,
-      "master_estimate": 122.57,
-      "card_count": 61,
-      "priced_count": 61,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1728,
@@ -1346,25 +903,13 @@
       "era": "XY",
       "regular_value": 11673.96,
       "master_estimate": 12014.54,
-      "card_count": 91,
+      "card_count": 93,
       "priced_count": 91,
+      "coverage": 0.9785,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1729,
-      "name": "Generations: Radiant Collection",
-      "era": "XY",
-      "regular_value": 1209.54,
-      "master_estimate": 1209.54,
-      "card_count": 32,
-      "priced_count": 32,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1701,
@@ -1372,25 +917,13 @@
       "era": "XY",
       "regular_value": 1950.81,
       "master_estimate": 2214.38,
-      "card_count": 124,
+      "card_count": 135,
       "priced_count": 124,
+      "coverage": 0.9185,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1694,
-      "name": "McDonald's Promos 2015",
-      "era": "Other / Unclassified",
-      "regular_value": 314.54,
-      "master_estimate": 314.54,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1661,
@@ -1398,12 +931,13 @@
       "era": "XY",
       "regular_value": 12025.79,
       "master_estimate": 12397.99,
-      "card_count": 173,
+      "card_count": 212,
       "priced_count": 173,
+      "coverage": 0.816,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1576,
@@ -1411,12 +945,13 @@
       "era": "XY",
       "regular_value": 5641.41,
       "master_estimate": 5855.38,
-      "card_count": 102,
+      "card_count": 116,
       "priced_count": 102,
+      "coverage": 0.8793,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1534,
@@ -1424,51 +959,27 @@
       "era": "XY",
       "regular_value": 4384.93,
       "master_estimate": 4615.82,
-      "card_count": 114,
+      "card_count": 126,
       "priced_count": 114,
+      "coverage": 0.9048,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1536,
-      "name": "XY Trainer Kit: Latias & Latios",
-      "era": "XY",
-      "regular_value": 40.48,
-      "master_estimate": 40.48,
-      "card_count": 52,
-      "priced_count": 52,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1528,
-      "name": "Jumbo Cards",
-      "era": "Other / Unclassified",
-      "regular_value": 18760.14,
-      "master_estimate": 18760.14,
-      "card_count": 294,
-      "priced_count": 294,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1525,
       "name": "Double Crisis",
-      "era": "Other / Unclassified",
+      "era": "Other / Special Sets",
       "regular_value": 6022.02,
       "master_estimate": 6321.99,
-      "card_count": 36,
+      "card_count": 38,
       "priced_count": 36,
+      "coverage": 0.9474,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1509,
@@ -1476,25 +987,13 @@
       "era": "XY",
       "regular_value": 7628.84,
       "master_estimate": 7980.29,
-      "card_count": 167,
+      "card_count": 178,
       "priced_count": 167,
+      "coverage": 0.9382,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1533,
-      "name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "era": "XY",
-      "regular_value": 191.88,
-      "master_estimate": 191.88,
-      "card_count": 51,
-      "priced_count": 51,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1494,
@@ -1502,12 +1001,13 @@
       "era": "XY",
       "regular_value": 4113.32,
       "master_estimate": 4295.08,
-      "card_count": 127,
+      "card_count": 146,
       "priced_count": 127,
+      "coverage": 0.8699,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1481,
@@ -1515,25 +1015,13 @@
       "era": "XY",
       "regular_value": 4281.96,
       "master_estimate": 4551.42,
-      "card_count": 118,
+      "card_count": 140,
       "priced_count": 118,
+      "coverage": 0.8429,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1692,
-      "name": "McDonald's Promos 2014",
-      "era": "Other / Unclassified",
-      "regular_value": 226.15,
-      "master_estimate": 226.15,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1464,
@@ -1541,64 +1029,41 @@
       "era": "XY",
       "regular_value": 14630.16,
       "master_estimate": 14783.35,
-      "card_count": 113,
+      "card_count": 131,
       "priced_count": 113,
+      "coverage": 0.8626,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1532,
-      "name": "XY Trainer Kit: Sylveon & Noivern",
-      "era": "XY",
-      "regular_value": 119.55,
-      "master_estimate": 119.55,
-      "card_count": 60,
-      "priced_count": 60,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1387,
       "name": "XY Base Set",
       "era": "XY",
-      "regular_value": 4615.92,
-      "master_estimate": 4877.35,
-      "card_count": 151,
-      "priced_count": 151,
+      "regular_value": 1613.94,
+      "master_estimate": 1875.37,
+      "card_count": 169,
+      "priced_count": 148,
+      "coverage": 0.8757,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1451,
-      "name": "XY Promos",
-      "era": "XY",
-      "regular_value": 26191.61,
-      "master_estimate": 26191.61,
-      "card_count": 231,
-      "priced_count": 231,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1522,
       "name": "Kalos Starter Set",
-      "era": "Other / Unclassified",
+      "era": "Other / Special Sets",
       "regular_value": 142.86,
       "master_estimate": 179.33,
       "card_count": 44,
       "priced_count": 44,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1409,
@@ -1608,23 +1073,11 @@
       "master_estimate": 2923.72,
       "card_count": 113,
       "priced_count": 113,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1465,
-      "name": "Legendary Treasures: Radiant Collection",
-      "era": "Black & White",
-      "regular_value": 1065.72,
-      "master_estimate": 1065.72,
-      "card_count": 25,
-      "priced_count": 25,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1370,
@@ -1634,10 +1087,11 @@
       "master_estimate": 2898.21,
       "card_count": 105,
       "priced_count": 105,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1382,
@@ -1645,12 +1099,13 @@
       "era": "Black & White",
       "regular_value": 5791.8,
       "master_estimate": 7017.06,
-      "card_count": 120,
+      "card_count": 121,
       "priced_count": 120,
+      "coverage": 0.9917,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1413,
@@ -1658,12 +1113,13 @@
       "era": "Black & White",
       "regular_value": 6097.52,
       "master_estimate": 6819.34,
-      "card_count": 135,
+      "card_count": 139,
       "priced_count": 135,
+      "coverage": 0.9712,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1408,
@@ -1673,23 +1129,25 @@
       "master_estimate": 4924.45,
       "card_count": 152,
       "priced_count": 152,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1426,
       "name": "Dragon Vault",
-      "era": "Other / Unclassified",
+      "era": "Other / Special Sets",
       "regular_value": 334.96,
       "master_estimate": 334.96,
-      "card_count": 19,
+      "card_count": 20,
       "priced_count": 19,
+      "coverage": 0.95,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1394,
@@ -1699,23 +1157,11 @@
       "master_estimate": 3675.23,
       "card_count": 126,
       "priced_count": 126,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1427,
-      "name": "McDonald's Promos 2012",
-      "era": "Other / Unclassified",
-      "regular_value": 137.5,
-      "master_estimate": 137.5,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1386,
@@ -1723,12 +1169,13 @@
       "era": "Black & White",
       "regular_value": 4328.44,
       "master_estimate": 5579.1,
-      "card_count": 112,
+      "card_count": 114,
       "priced_count": 112,
+      "coverage": 0.9825,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1412,
@@ -1736,12 +1183,13 @@
       "era": "Black & White",
       "regular_value": 2857.8,
       "master_estimate": 3270.35,
-      "card_count": 104,
+      "card_count": 107,
       "priced_count": 104,
+      "coverage": 0.972,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1385,
@@ -1749,376 +1197,279 @@
       "era": "Black & White",
       "regular_value": 657.54,
       "master_estimate": 1047.56,
-      "card_count": 98,
+      "card_count": 106,
       "priced_count": 98,
+      "coverage": 0.9245,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1538,
-      "name": "BW Trainer Kit: Excadrill & Zoroark",
-      "era": "Other / Unclassified",
-      "regular_value": 28.23,
-      "master_estimate": 28.23,
-      "card_count": 48,
-      "priced_count": 48,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1424,
       "name": "Emerging Powers",
       "era": "Black & White",
-      "regular_value": 1516.18,
-      "master_estimate": 1758.8,
-      "card_count": 99,
-      "priced_count": 99,
+      "regular_value": 116.18,
+      "master_estimate": 358.8,
+      "card_count": 105,
+      "priced_count": 98,
+      "coverage": 0.9333,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1401,
-      "name": "McDonald's Promos 2011",
-      "era": "Other / Unclassified",
-      "regular_value": 103.91,
-      "master_estimate": 103.91,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1400,
       "name": "Black and White",
-      "era": "Other / Unclassified",
+      "era": "Black & White",
       "regular_value": 583.49,
       "master_estimate": 937.48,
-      "card_count": 115,
+      "card_count": 117,
       "priced_count": 115,
+      "coverage": 0.9829,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1407,
-      "name": "Black and White Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 10628.51,
-      "master_estimate": 10628.51,
-      "card_count": 119,
-      "priced_count": 119,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1415,
       "name": "Call of Legends",
-      "era": "Other / Unclassified",
+      "era": "HeartGold & SoulSilver",
       "regular_value": 9198.52,
       "master_estimate": 13238.86,
       "card_count": 105,
       "priced_count": 105,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1381,
       "name": "Triumphant",
-      "era": "Other / Unclassified",
+      "era": "HeartGold & SoulSilver",
       "regular_value": 3171.2,
       "master_estimate": 5020.52,
-      "card_count": 102,
+      "card_count": 103,
       "priced_count": 102,
+      "coverage": 0.9903,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1403,
       "name": "Undaunted",
-      "era": "Other / Unclassified",
+      "era": "HeartGold & SoulSilver",
       "regular_value": 5157.48,
       "master_estimate": 7090.97,
       "card_count": 91,
       "priced_count": 91,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1540,
-      "name": "HGSS Trainer Kit: Gyarados & Raichu",
-      "era": "Other / Unclassified",
-      "regular_value": 227.71,
-      "master_estimate": 227.71,
-      "card_count": 60,
-      "priced_count": 60,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1399,
       "name": "Unleashed",
-      "era": "Other / Unclassified",
+      "era": "HeartGold & SoulSilver",
       "regular_value": 2881.29,
       "master_estimate": 4079.71,
       "card_count": 96,
       "priced_count": 96,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1402,
       "name": "HeartGold SoulSilver",
-      "era": "Other / Unclassified",
+      "era": "HeartGold & SoulSilver",
       "regular_value": 3590.13,
       "master_estimate": 6572.41,
       "card_count": 122,
       "priced_count": 122,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1453,
-      "name": "HGSS Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 5758.02,
-      "master_estimate": 5758.02,
-      "card_count": 32,
-      "priced_count": 32,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1433,
       "name": "Rumble",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 7187.31,
       "master_estimate": 7187.31,
       "card_count": 16,
       "priced_count": 16,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1391,
       "name": "Arceus",
-      "era": "Other / Unclassified",
+      "era": "Other / Special Sets",
       "regular_value": 3057.4,
       "master_estimate": 5041.17,
-      "card_count": 111,
+      "card_count": 116,
       "priced_count": 111,
+      "coverage": 0.9569,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1384,
       "name": "Supreme Victors",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 4276.77,
       "master_estimate": 6634.42,
       "card_count": 153,
       "priced_count": 153,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1367,
       "name": "Rising Rivals",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 4335.82,
       "master_estimate": 6093.05,
       "card_count": 120,
       "priced_count": 120,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1406,
       "name": "Platinum",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 2022.11,
       "master_estimate": 3856.01,
       "card_count": 128,
       "priced_count": 128,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1369,
       "name": "Stormfront",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 2396.53,
       "master_estimate": 3863.04,
       "card_count": 106,
       "priced_count": 106,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2155,
-      "name": "Countdown Calendar Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 1661.77,
-      "master_estimate": 1661.77,
-      "card_count": 22,
-      "priced_count": 22,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1417,
       "name": "Legends Awakened",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 2420.97,
       "master_estimate": 5259.76,
       "card_count": 144,
       "priced_count": 144,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2175,
-      "name": "Burger King Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 407.51,
-      "master_estimate": 407.51,
-      "card_count": 12,
-      "priced_count": 12,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1390,
       "name": "Majestic Dawn",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 2902.76,
       "master_estimate": 4869.58,
       "card_count": 100,
       "priced_count": 100,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1405,
       "name": "Great Encounters",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 1510.96,
       "master_estimate": 3268.26,
       "card_count": 106,
       "priced_count": 106,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1380,
       "name": "Secret Wonders",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 2232.01,
       "master_estimate": 4978.22,
       "card_count": 132,
       "priced_count": 132,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1541,
-      "name": "DP Trainer Kit: Manaphy & Lucario",
-      "era": "Other / Unclassified",
-      "regular_value": 31.07,
-      "master_estimate": 31.07,
-      "card_count": 22,
-      "priced_count": 22,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1368,
       "name": "Mysterious Treasures",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 1288.68,
       "master_estimate": 2773.94,
       "card_count": 123,
       "priced_count": 123,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1430,
       "name": "Diamond and Pearl",
-      "era": "Other / Unclassified",
+      "era": "Diamond & Pearl / Platinum",
       "regular_value": 1137.83,
       "master_estimate": 2831.5,
       "card_count": 129,
       "priced_count": 129,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1421,
-      "name": "Diamond and Pearl Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 7056.56,
-      "master_estimate": 7056.56,
-      "card_count": 59,
-      "priced_count": 59,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1383,
@@ -2126,12 +1477,13 @@
       "era": "EX",
       "regular_value": 7566.13,
       "master_estimate": 10745.23,
-      "card_count": 107,
+      "card_count": 108,
       "priced_count": 107,
+      "coverage": 0.9907,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1411,
@@ -2139,12 +1491,13 @@
       "era": "EX",
       "regular_value": 43673.23,
       "master_estimate": 48709.86,
-      "card_count": 98,
+      "card_count": 100,
       "priced_count": 98,
+      "coverage": 0.98,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1395,
@@ -2152,12 +1505,13 @@
       "era": "EX",
       "regular_value": 4891.3,
       "master_estimate": 10616.05,
-      "card_count": 99,
+      "card_count": 100,
       "priced_count": 99,
+      "coverage": 0.99,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1379,
@@ -2165,12 +1519,13 @@
       "era": "EX",
       "regular_value": 16675.89,
       "master_estimate": 26312.35,
-      "card_count": 109,
+      "card_count": 110,
       "priced_count": 109,
+      "coverage": 0.9909,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1378,
@@ -2178,12 +1533,13 @@
       "era": "EX",
       "regular_value": 4484.15,
       "master_estimate": 8720.75,
-      "card_count": 90,
+      "card_count": 93,
       "priced_count": 90,
+      "coverage": 0.9677,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1429,
@@ -2193,10 +1549,11 @@
       "master_estimate": 30559.96,
       "card_count": 112,
       "priced_count": 112,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1398,
@@ -2204,12 +1561,13 @@
       "era": "EX",
       "regular_value": 13331.77,
       "master_estimate": 20297.75,
-      "card_count": 144,
+      "card_count": 145,
       "priced_count": 144,
+      "coverage": 0.9931,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1410,
@@ -2219,10 +1577,11 @@
       "master_estimate": 13476.58,
       "card_count": 106,
       "priced_count": 106,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1404,
@@ -2230,12 +1589,13 @@
       "era": "XY",
       "regular_value": 7898.52,
       "master_estimate": 16518.04,
-      "card_count": 105,
+      "card_count": 107,
       "priced_count": 105,
+      "coverage": 0.9813,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1428,
@@ -2243,25 +1603,13 @@
       "era": "EX",
       "regular_value": 12092.94,
       "master_estimate": 26142.0,
-      "card_count": 104,
+      "card_count": 108,
       "priced_count": 104,
+      "coverage": 0.963,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1853,
-      "name": "EX Battle Stadium",
-      "era": "Other / Unclassified",
-      "regular_value": 242.4,
-      "master_estimate": 242.4,
-      "card_count": 48,
-      "priced_count": 48,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1419,
@@ -2269,25 +1617,13 @@
       "era": "EX",
       "regular_value": 7863.33,
       "master_estimate": 16009.28,
-      "card_count": 116,
+      "card_count": 117,
       "priced_count": 116,
+      "coverage": 0.9915,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2332,
-      "name": "Professor Program Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 7867.52,
-      "master_estimate": 7867.52,
-      "card_count": 54,
-      "priced_count": 54,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1416,
@@ -2297,10 +1633,11 @@
       "master_estimate": 7136.44,
       "card_count": 102,
       "priced_count": 102,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1377,
@@ -2310,10 +1647,11 @@
       "master_estimate": 9662.69,
       "card_count": 97,
       "priced_count": 97,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1376,
@@ -2323,10 +1661,11 @@
       "master_estimate": 8171.02,
       "card_count": 99,
       "priced_count": 99,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1392,
@@ -2336,23 +1675,11 @@
       "master_estimate": 6805.95,
       "card_count": 100,
       "priced_count": 100,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1423,
-      "name": "Nintendo Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 18620.85,
-      "master_estimate": 18811.25,
-      "card_count": 59,
-      "priced_count": 59,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1393,
@@ -2360,12 +1687,13 @@
       "era": "EX",
       "regular_value": 2750.94,
       "master_estimate": 5514.05,
-      "card_count": 107,
+      "card_count": 108,
       "priced_count": 107,
+      "coverage": 0.9907,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1372,
@@ -2373,12 +1701,13 @@
       "era": "Wizards / Classic",
       "regular_value": 38687.75,
       "master_estimate": 57832.01,
-      "card_count": 175,
+      "card_count": 181,
       "priced_count": 175,
+      "coverage": 0.9669,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1397,
@@ -2386,25 +1715,13 @@
       "era": "Wizards / Classic",
       "regular_value": 19422.7,
       "master_estimate": 32111.89,
-      "card_count": 184,
+      "card_count": 185,
       "priced_count": 184,
+      "coverage": 0.9946,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1455,
-      "name": "Best of Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 4031.81,
-      "master_estimate": 4031.81,
-      "card_count": 15,
-      "priced_count": 15,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1375,
@@ -2414,23 +1731,39 @@
       "master_estimate": 28156.31,
       "card_count": 163,
       "priced_count": 163,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
+    },
+    {
+      "id": 24493,
+      "name": "e-Reader Sample Cards",
+      "era": "Other / Special Sets",
+      "regular_value": 0.0,
+      "master_estimate": 0.0,
+      "card_count": 1,
+      "priced_count": 0,
+      "coverage": 0.0,
+      "change_7d": null,
+      "change_30d": null,
+      "change_90d": null,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1374,
       "name": "Legendary Collection",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 3305.11,
       "master_estimate": 37499.38,
       "card_count": 109,
       "priced_count": 109,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1444,
@@ -2440,10 +1773,11 @@
       "master_estimate": 35297.72,
       "card_count": 111,
       "priced_count": 111,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1389,
@@ -2453,23 +1787,25 @@
       "master_estimate": 10224.06,
       "card_count": 66,
       "priced_count": 66,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 648,
       "name": "Southern Islands",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 32213.77,
       "master_estimate": 32213.77,
       "card_count": 19,
       "priced_count": 19,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1434,
@@ -2477,12 +1813,13 @@
       "era": "Wizards / Classic",
       "regular_value": 5023.78,
       "master_estimate": 7736.08,
-      "card_count": 75,
+      "card_count": 76,
       "priced_count": 75,
+      "coverage": 0.9868,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1396,
@@ -2492,10 +1829,11 @@
       "master_estimate": 8189.12,
       "card_count": 109,
       "priced_count": 109,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1440,
@@ -2505,10 +1843,11 @@
       "master_estimate": 11121.3,
       "card_count": 131,
       "priced_count": 131,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1441,
@@ -2518,23 +1857,11 @@
       "master_estimate": 7698.73,
       "card_count": 130,
       "priced_count": 130,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2205,
-      "name": "Pikachu World Collection Promos",
-      "era": "Other / Unclassified",
-      "regular_value": 7802.34,
-      "master_estimate": 7802.34,
-      "card_count": 18,
-      "priced_count": 18,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1373,
@@ -2544,10 +1871,11 @@
       "master_estimate": 6019.4,
       "card_count": 82,
       "priced_count": 82,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 605,
@@ -2557,10 +1885,11 @@
       "master_estimate": 1997.17,
       "card_count": 129,
       "priced_count": 129,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 630,
@@ -2568,25 +1897,13 @@
       "era": "Wizards / Classic",
       "regular_value": 4231.95,
       "master_estimate": 5467.21,
-      "card_count": 62,
+      "card_count": 63,
       "priced_count": 62,
+      "coverage": 0.9841,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1418,
-      "name": "WoTC Promo",
-      "era": "Other / Unclassified",
-      "regular_value": 8580.5,
-      "master_estimate": 8580.5,
-      "card_count": 68,
-      "priced_count": 68,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 635,
@@ -2596,10 +1913,11 @@
       "master_estimate": 4774.98,
       "card_count": 64,
       "priced_count": 64,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 604,
@@ -2609,10 +1927,11 @@
       "master_estimate": 3287.64,
       "card_count": 101,
       "priced_count": 101,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1663,
@@ -2620,194 +1939,139 @@
       "era": "Wizards / Classic",
       "regular_value": 112105.79,
       "master_estimate": 118485.32,
-      "card_count": 100,
+      "card_count": 101,
       "priced_count": 100,
+      "coverage": 0.9901,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1543,
-      "name": "EX Trainer Kit 1: Latias & Latios",
-      "era": "Other / Unclassified",
-      "regular_value": 88.63,
-      "master_estimate": 88.63,
-      "card_count": 20,
-      "priced_count": 20,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 1542,
-      "name": "EX Trainer Kit 2: Plusle & Minun",
-      "era": "Other / Unclassified",
-      "regular_value": 68.74,
-      "master_estimate": 68.74,
-      "card_count": 24,
-      "priced_count": 24,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1422,
       "name": "POP Series 1",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 1328.86,
       "master_estimate": 1824.97,
       "card_count": 20,
       "priced_count": 20,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1447,
       "name": "POP Series 2",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 925.2,
       "master_estimate": 1137.44,
       "card_count": 19,
       "priced_count": 19,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1442,
       "name": "POP Series 3",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 1226.1,
       "master_estimate": 1769.92,
       "card_count": 19,
       "priced_count": 19,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1452,
       "name": "POP Series 4",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 1837.9,
       "master_estimate": 2825.52,
-      "card_count": 16,
+      "card_count": 18,
       "priced_count": 16,
+      "coverage": 0.8889,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1439,
       "name": "POP Series 5",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 1315.7,
       "master_estimate": 2280.5,
-      "card_count": 15,
+      "card_count": 18,
       "priced_count": 15,
+      "coverage": 0.8333,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1432,
       "name": "POP Series 6",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 821.71,
       "master_estimate": 1134.56,
       "card_count": 19,
       "priced_count": 19,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1414,
       "name": "POP Series 7",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 238.02,
       "master_estimate": 435.17,
-      "card_count": 17,
+      "card_count": 18,
       "priced_count": 17,
+      "coverage": 0.9444,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1450,
       "name": "POP Series 8",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 198.55,
       "master_estimate": 458.79,
-      "card_count": 18,
+      "card_count": 19,
       "priced_count": 18,
+      "coverage": 0.9474,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
       "id": 1446,
       "name": "POP Series 9",
-      "era": "Other / Unclassified",
+      "era": "Wizards / Classic",
       "regular_value": 421.28,
       "master_estimate": 488.96,
       "card_count": 19,
       "priced_count": 19,
+      "coverage": 1.0,
       "change_7d": null,
       "change_30d": null,
       "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2289,
-      "name": "Blister Exclusives",
-      "era": "Other / Unclassified",
-      "regular_value": 2391.95,
-      "master_estimate": 2391.95,
-      "card_count": 143,
-      "priced_count": 143,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2776,
-      "name": "First Partner Pack",
-      "era": "Other / Unclassified",
-      "regular_value": 671.56,
-      "master_estimate": 671.56,
-      "card_count": 33,
-      "priced_count": 33,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
-    },
-    {
-      "id": 2374,
-      "name": "Miscellaneous Cards & Products",
-      "era": "Other / Unclassified",
-      "regular_value": 53071.18,
-      "master_estimate": 53077.71,
-      "card_count": 993,
-      "priced_count": 993,
-      "change_7d": null,
-      "change_30d": null,
-      "change_90d": null,
-      "note": "Catalog-derived estimate. Master variant checklist is provisional and needs set-by-set audit."
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     }
   ]
 }
