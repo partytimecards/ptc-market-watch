@@ -40,6 +40,11 @@ def fetch(url):
         payload = json.loads(response.read())
     return payload.get("results", payload.get("data", [])) if isinstance(payload, dict) else payload
 
+def fetch_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "PTC-Market-Watch/1.0"})
+    with urllib.request.urlopen(req, timeout=45) as response:
+        return json.loads(response.read())
+
 def num(value):
     try:
         return float(value) if value is not None else None
@@ -145,7 +150,7 @@ def tcgdex_metadata(groups):
             continue
         meta = dict(match)
         try:
-            detail = fetch(TCGDEX + "/sets/" + urllib.parse.quote(str(match["id"]), safe=""))
+            detail = fetch_json(TCGDEX + "/sets/" + urllib.parse.quote(str(match["id"]), safe=""))
             meta["release_date"] = detail.get("releaseDate")
             series = detail.get("serie") or detail.get("series") or {}
             meta["series"] = series.get("name") if isinstance(series, dict) else str(series)
