@@ -1,5 +1,50 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PTC Market Watch</title><style>
-:root{color-scheme:dark;--bg:#0b111a;--panel:#152131;--line:#2a3a4e;--muted:#91a2b8;--text:#edf4fc;--green:#62d6a8}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#1b3045,transparent 40%),var(--bg);color:var(--text);font:15px/1.5 system-ui,sans-serif}.wrap{max-width:1380px;margin:auto;padding:32px 24px}.top,.head{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;gap:13px;align-items:center}.logo{background:#65d6a8;color:#07140f;border-radius:14px;padding:12px;font-weight:900}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--green);font-weight:800}.muted,.hint{color:var(--muted);font-size:12px}h1{font-size:23px;margin:0}h2{font-size:17px;margin:0 0 12px}.pill,.tab{border:1px solid var(--line);border-radius:20px;padding:7px 12px;color:var(--muted);font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}.category-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.category-table{width:100%;border-collapse:collapse}.category-table td{padding:9px 6px;border-bottom:1px solid #29384b;font-size:12px}.category-table td:last-child{text-align:right;font-variant-numeric:tabular-nums}.category-subtitle{color:var(--muted);font-size:12px;margin:4px 0 12px}.card,.panel{background:linear-gradient(145deg,#19283a,#111b29);border:1px solid var(--line);border-radius:15px;padding:18px}.label{font-size:12px;color:var(--muted)}.value{font-size:26px;font-weight:800;margin:7px 0}.panel{margin-bottom:18px}.tabs{display:flex;gap:5px}.tabs button,select,input{background:#0c1520;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px}.tabs button{cursor:pointer;color:var(--muted)}.tabs button.active{background:#2b425b;color:white}.chart{height:230px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:13px}.cols{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.tools{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}.tools input{flex:1;min-width:180px}table{width:100%;border-collapse:collapse}th,td{padding:12px 8px;border-bottom:1px solid #29384b;text-align:left;font-size:13px}th{color:var(--muted);font-size:11px}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tbody tr{cursor:pointer}tbody tr:hover{background:#ffffff08}.up{color:var(--green)}.down{color:#ff858c}.mover{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #29384b}.detail{display:none;background:#0c1724;border:1px solid var(--line);padding:14px;border-radius:10px;margin-top:12px}.detail.show{display:block}.notice{padding:12px;border:1px solid #6b5633;background:#2a2419;color:#e6cc94;border-radius:10px;font-size:12px;margin-top:18px}.foot{color:var(--muted);font-size:11px;line-height:1.7;margin-top:22px}@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.cols,.category-grid{grid-template-columns:1fr}}@media(max-width:520px){.wrap{padding:20px 12px}.pill{display:none}.value{font-size:21px}}
+:root{color-scheme:light;--bg:#eadfbe;--panel:#fff8e7;--line:#b59b70;--muted:#756a55;--text:#29374a;--green:#477b54;--red:#b94e42;--gold:#c9963e;--blue:#526d8c}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 12% 0%,rgba(255,255,255,.55),transparent 38%),repeating-linear-gradient(0deg,rgba(104,80,46,.025) 0,rgba(104,80,46,.025) 1px,transparent 1px,transparent 4px),var(--bg);color:var(--text);font:15px/1.55 "Trebuchet MS",Verdana,sans-serif}
+.wrap{max-width:1380px;margin:auto;padding:32px 24px}
+.top,.head{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;gap:15px;align-items:center}
+.logo{background:#bd5948;color:#fff7e8;border:3px solid #743d35;border-radius:5px;padding:11px 13px;font:900 19px Georgia,serif;letter-spacing:1px;box-shadow:4px 4px 0 #987c55}
+.eyebrow{font:800 11px/1.4 "Trebuchet MS",Verdana,sans-serif;letter-spacing:2px;color:#a34e3e}
+.muted,.hint{color:var(--muted);font-size:12px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:.1px}
+h1{font-size:25px;margin:1px 0 2px}
+h2{font-size:19px;margin:0 0 12px;color:#33445b}
+.pill,.tab{border:1px solid var(--line);border-radius:5px;padding:7px 12px;background:rgba(255,249,233,.76);color:var(--muted);font-size:12px;box-shadow:2px 2px 0 rgba(112,89,55,.12)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.category-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.category-table{width:100%;border-collapse:collapse}
+.category-table td{padding:9px 6px;border-bottom:1px dashed #d0bd96;font-size:12px}
+.category-table td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.category-subtitle{color:var(--muted);font-size:12px;margin:4px 0 12px}
+.card,.panel{background:linear-gradient(180deg,#fff9e9 0%,#f6ecd5 100%);border:2px solid var(--line);border-radius:8px;padding:18px;box-shadow:4px 4px 0 rgba(111,87,52,.17)}
+.label{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.4px}
+.value{font:800 27px/1.2 Georgia,"Times New Roman",serif;margin:8px 0;color:#30445b}
+.panel{margin-bottom:18px}
+.tabs{display:flex;gap:6px}
+.tabs button,select,input{background:#fffdf5;color:var(--text);border:1px solid #b9a27a;border-radius:5px;padding:9px;font:inherit}
+.tabs button{cursor:pointer;color:#685d4c;box-shadow:2px 2px 0 rgba(111,87,52,.12)}
+.tabs button.active{background:#405d7d;color:#fff8e7;border-color:#293f59}
+.chart{height:230px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:13px}
+.cols{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.tools{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+.tools input{flex:1;min-width:180px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px 8px;border-bottom:1px solid #d7c6a2;text-align:left;font-size:13px}
+th{color:#756a55;font-size:11px;letter-spacing:.7px;text-transform:uppercase}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:rgba(191,160,103,.16)}
+.up{color:var(--green);font-weight:800}
+.down{color:var(--red);font-weight:800}
+.mover{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed #d1bd95}
+.detail{display:none;background:#fffaf0;border:1px solid #b59b70;padding:14px;border-radius:6px;margin-top:12px}
+.detail.show{display:block}
+.notice{padding:12px;border:1px solid #c29b4e;background:#f7edcf;color:#70582c;border-radius:6px;font-size:12px;margin-top:18px}
+.foot{color:#786d59;font-size:11px;line-height:1.7;margin-top:22px;border-top:1px dashed #bca77f;padding-top:14px}
+@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.cols,.category-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.wrap{padding:20px 12px}.pill{display:none}.value{font-size:22px}.top{align-items:flex-start}}
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div class="logo">PTC</div><div><div class="eyebrow">PARTY TIME CARDS PRESENTS</div><h1>PTC Market Watch</h1><div class="muted">The English Pokémon TCG market, at a glance.</div></div></div><div class="pill" id="status">Waiting for first import</div></header>
 <div class="head" style="margin-top:28px"><div><h2>Market overview</h2><div class="muted">Complete-set pricing and market movement across English expansions.</div></div><div class="muted" id="updated">No snapshot yet</div></div>
