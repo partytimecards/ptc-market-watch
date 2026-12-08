@@ -94,17 +94,17 @@ def era(name):
     return "Other / Special Sets"
 
 def normalize_set_name(value):
-    value = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(value or "")).strip()
+    value = re.sub(r"^[A-Z0-9]{2,8}:\s*", "", str(value or "")).strip()
     value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 def set_name_aliases(name):
-    clean = re.sub(r"^[A-Z0-9]{2,8}:\\s*", "", str(name or "")).strip()
+    clean = re.sub(r"^[A-Z0-9]{2,8}:\s*", "", str(name or "")).strip()
     aliases = [clean]
     suffixes = (
-        r"\\s+trainer gallery$", r"\\s+galarian gallery$",
-        r"\\s+shiny vault$", r"\\s+classic collection$",
-        r"\\s+radiant collection$",
+        r"\s+trainer gallery$", r"\s+galarian gallery$",
+        r"\s+shiny vault$", r"\s+classic collection$",
+        r"\s+radiant collection$",
     )
     for suffix in suffixes:
         shortened = re.sub(suffix, "", clean, flags=re.I).strip()
@@ -158,7 +158,7 @@ def tcgdex_metadata(groups):
         time.sleep(0.04)
 
     if updated or not SET_META.exists():
-        SET_META.write_text(json.dumps(cached, indent=2) + "\\n")
+        SET_META.write_text(json.dumps(cached, indent=2) + "\n")
     return cached
 
 def standard_variants(variants):
