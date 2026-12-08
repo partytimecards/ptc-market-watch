@@ -29,6 +29,7 @@ PRODUCT_SET_EXCLUDE_PATTERNS = (
     r"\bbattle stadium\b", r"\btrainer deck\b", r"\btheme deck\b",
     r"\bstarter deck\b", r"\bbattle deck\b", r"\bworld championship decks?\b",
     r"\be-reader sample cards?\b", r"\btrading card game classic\b",
+    r"\benergies\b",
 )
 SUBSET_PATTERNS = (
     r"\btrainer gallery\b", r"\bgalarian gallery\b", r"\bshiny vault\b",
