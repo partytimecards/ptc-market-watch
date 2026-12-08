@@ -50,7 +50,6 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 .performance-stats{grid-template-columns:repeat(4,1fr);margin:22px 0 10px}
 .performance-card{min-height:112px;display:flex;flex-direction:column;justify-content:center}
 .performance-card .value{font-size:34px;margin:8px 0 4px}
-.performance-card.primary{background:linear-gradient(180deg,#fff5dc 0%,#f1e0bc 100%);border-color:#a78b58}
 .overview-note{color:var(--muted);font-size:12px;margin:0 0 20px}
 .index-head{align-items:flex-end}
 .index-return{font:600 21px Georgia,"Times New Roman",serif;text-align:right}
@@ -74,11 +73,6 @@ body{background:radial-gradient(ellipse at 8% 8%,rgba(255,255,255,.82),transpare
 h2{color:#526f82}
 .pill,.tab{border-color:#c4ad8d;background:rgba(255,251,242,.88);color:#76685b}
 .card,.panel{background:linear-gradient(145deg,rgba(255,251,243,.97),rgba(247,239,222,.96));border-color:#c1a783;box-shadow:4px 4px 0 rgba(123,100,70,.13)}
-.performance-card:nth-child(1){background:linear-gradient(145deg,#fffaf0,#edf2e7);border-color:#a9b99e}
-.performance-card:nth-child(2){background:linear-gradient(145deg,#fff9e9,#f4e8cb);border-color:#c9b078}
-.performance-card:nth-child(3){background:linear-gradient(145deg,#fff8f1,#f4e5df);border-color:#d1a397}
-.performance-card:nth-child(4){background:linear-gradient(145deg,#f8fbfa,#e5eef1);border-color:#a8bdc8}
-.performance-card.primary{background:linear-gradient(145deg,#fff9e9,#f3e4c3);border-color:#c9b078}
 .tabs button.active{background:#7899ad;color:#fffaf0;border-color:#58778a}
 .tabs button:hover{background:#e7eef0}
 th{color:#7b7165}
@@ -95,6 +89,8 @@ tbody tr:hover{background:rgba(120,153,173,.12)}
 .up{color:#668b70}.down{color:#c87968}
 .value{color:#526f82}
 .performance-card .value{color:#526f82}
+.performance-card .value.up{color:var(--green)}
+.performance-card .value.down{color:var(--red)}
 .index-return{color:#526f82}
 #chart svg polyline{stroke:#668b70}
 .category-table td{border-bottom-color:#dfceb0}
