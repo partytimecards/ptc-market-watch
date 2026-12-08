@@ -34,6 +34,8 @@ def main():
     HIST.mkdir(parents=True, exist_ok=True)
     today = datetime.now(timezone.utc).date()
     groups = fetch(BASE + "/groups")
+    groups.sort(key=lambda g: {"main": 0, "special": 1, "promos": 2}.get(
+        classify_group(g.get("name", "")), 9))
     group_meta = {}
     for group in groups:
         gid, name = group.get("groupId"), group.get("name", "")
@@ -71,33 +73,41 @@ def main():
         url = f"{MIRROR}/{day.year}/prices-{stamp}.tar.gz"
         try:
             blob = get_bytes(url)
-            totals = {}
+            prices_by_group = {}
             with tarfile.open(fileobj=io.BytesIO(blob), mode="r:gz") as archive:
                 for member in archive.getmembers():
                     parts = member.name.strip("./").split("/")
                     if len(parts) < 4 or parts[-1] != "prices" or parts[-3] != "3":
                         continue
                     gid = parts[-2]
-                    meta = group_meta.get(gid)
-                    if not meta:
+                    if gid not in group_meta:
                         continue
-                    f = archive.extractfile(member)
-                    if not f:
+                    fobj = archive.extractfile(member)
+                    if not fobj:
                         continue
-                    payload = json.loads(f.read().decode("utf-8"))
+                    payload = json.loads(fobj.read().decode("utf-8"))
                     by_product = {}
                     for row in payload.get("results", []):
                         by_product.setdefault(str(row.get("productId")), []).append(row)
-                    total = 0.0
-                    priced = 0
-                    for pid, rows in by_product.items():
-                        if pid not in meta["products"]:
-                            continue
-                        value = chosen_price(rows)
-                        if value:
-                            total += value
-                            priced += 1
-                    totals[gid] = (round(total, 2), priced)
+                    prices_by_group[gid] = by_product
+
+            totals = {}
+            seen_product_ids = set()
+            # group_meta was built in main -> special -> promos order, matching
+            # the live importer’s duplicate-product priority.
+            for gid, meta in group_meta.items():
+                total = 0.0
+                priced = 0
+                by_product = prices_by_group.get(gid, {})
+                for pid in meta["products"]:
+                    if pid in seen_product_ids:
+                        continue
+                    value = chosen_price(by_product.get(pid, []))
+                    if value:
+                        seen_product_ids.add(pid)
+                        total += value
+                        priced += 1
+                totals[gid] = (round(total, 2), priced)
             sets = []
             for gid, meta in group_meta.items():
                 total, priced = totals.get(gid, (0.0, 0))
