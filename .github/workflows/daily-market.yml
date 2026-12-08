@@ -1,6 +1,11 @@
 name: Daily Pokémon market data
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_market.py"
+      - ".github/workflows/daily-market.yml"
   schedule:
     - cron: "23 10 * * *"
 permissions:
