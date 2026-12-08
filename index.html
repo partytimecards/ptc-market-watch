@@ -41,7 +41,19 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 .value.up,.value.down{font-weight:500}
 .mover{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed #d1bd95}
 .detail{display:none;background:#fffaf0;border:1px solid #b59b70;padding:14px;border-radius:6px;margin-top:12px}
-.detail.show{display:block;scroll-margin-top:18px}.detail-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;padding:8px 12px;border:1px solid #b59b70;border-radius:6px;background:#f5e8ca;color:#624b2d;font:700 13px "Nunito",sans-serif;cursor:pointer}.detail-back:hover{background:#eddbb5}.detail .card-tools{display:flex;gap:8px;align-items:center;margin:12px 0}.detail .card-tools input{flex:1;min-width:180px}.card-price-sort{border:0;background:transparent;color:inherit;font:inherit;font-weight:800;letter-spacing:.7px;text-transform:uppercase;cursor:pointer;padding:0}.card-price-sort:hover{color:#ad6657}.card-reset{flex:0 0 auto;border:1px solid #c7ad83;border-radius:5px;background:#f2e7d2;color:#725b40;padding:8px 11px;font:800 11px "Nunito",sans-serif;cursor:pointer}.card-reset:hover{background:#ead9b9}.card-thumb{width:48px;height:66px;object-fit:contain;vertical-align:middle;margin-right:8px;border-radius:4px;background:#f1e5cb}.card-entry{white-space:nowrap}.detail table{min-width:760px}.detail td{vertical-align:middle}
+.detail.show{display:block;scroll-margin-top:18px}.detail-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;padding:8px 12px;border:1px solid #b59b70;border-radius:6px;background:#f5e8ca;color:#624b2d;font:700 13px "Nunito",sans-serif;cursor:pointer}.detail-back:hover{background:#eddbb5}.detail .card-tools{display:flex;gap:8px;align-items:center;margin:12px 0}.detail .card-tools input{flex:1;min-width:180px}.card-price-sort{border:0;background:transparent;color:inherit;font:inherit;font-weight:800;letter-spacing:.7px;text-transform:uppercase;cursor:pointer;padding:0}.card-price-sort:hover{color:#ad6657}.card-reset{flex:0 0 auto;border:1px solid #c7ad83;border-radius:5px;background:#f2e7d2;color:#725b40;padding:8px 11px;font:800 11px "Nunito",sans-serif;cursor:pointer}.card-reset:hover{background:#ead9b9}.card-thumb{width:48px;height:66px;object-fit:contain;vertical-align:middle;margin-right:8px;border-radius:4px;background:#f1e5cb}
+.card-thumb{cursor:zoom-in;transition:transform .12s ease}
+.card-thumb:hover{transform:scale(1.06)}
+.card-preview{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(35,39,40,.78)}
+.card-preview.open{display:flex}
+.card-preview-box{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:min(92vw,560px);max-height:92vh;padding:18px;background:#fff9ef;border:2px solid #c1a783;border-radius:10px;box-shadow:0 16px 55px rgba(0,0,0,.35)}
+.card-preview-image{display:block;max-width:min(78vw,430px);max-height:76vh;width:auto;height:auto;object-fit:contain;border-radius:8px}
+.card-preview-caption{text-align:center;color:#35434b;font-size:13px;font-weight:800}
+.card-preview-caption small{display:block;color:#62584d;font-weight:600;margin-top:2px}
+.card-preview-close{position:absolute;top:8px;right:8px;width:34px;height:34px;border:1px solid #b99b79;border-radius:50%;background:#fff9ef;color:#59452e;font:800 20px/1 "Nunito",sans-serif;cursor:pointer;z-index:1}
+.card-preview-close:hover{background:#eadcc3}
+@media(max-width:600px){.card-preview{padding:10px}.card-preview-box{padding:12px}.card-preview-image{max-width:86vw;max-height:78vh}}
+.card-entry{white-space:nowrap}.detail table{min-width:760px}.detail td{vertical-align:middle}
 .notice{padding:12px;border:1px solid #c29b4e;background:#f7edcf;color:#70582c;border-radius:6px;font-size:12px;margin-top:18px}
 .foot{color:#786d59;font-size:11px;line-height:1.7;margin-top:22px;border-top:1px dashed #bca77f;padding-top:14px}
 @media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.cols,.category-grid{grid-template-columns:1fr}}
@@ -259,6 +271,7 @@ th{color:#5c5145}
 <div class="detail" id="detail"></div><div style="overflow:auto"><table class="set-table"><thead><tr><th>Release</th><th>Set</th><th>Type</th><th class="num sortable" data-sort-period="7d">7D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="30d">30D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="60d">60D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="365d">1Y <span class="sort-mark"></span></th></tr></thead><tbody id="sets"><tr><td colspan="7">Loading Pokémon sets…</td></tr></tbody></table></div></section>
 <section class="panel"><h2>Era performance</h2><div class="muted">See how each Pokémon era is performing, based on its tracked sets.</div><div id="eras" class="muted" style="padding:8px 0">This will fill in as price data becomes available.</div></section>
 <section class="panel"><h2>Promos & Exclusives</h2><div class="muted">Promo cards, deck exclusives, McDonald’s cards, and other special releases live here instead of in the main set list.</div><div id="promo-list" style="margin-top:12px">Loading promos…</div><div class="detail" id="promo-detail"></div></section>
+<div class="card-preview" id="card-preview" aria-hidden="true"><div class="card-preview-box" role="dialog" aria-modal="true" aria-label="Enlarged Pokémon card"><button type="button" class="card-preview-close" id="card-preview-close" aria-label="Close enlarged card">×</button><img class="card-preview-image" id="card-preview-image" alt=""><div class="card-preview-caption" id="card-preview-caption"></div></div></div>
 <div class="foot">Where prices come from: TCGCSV, a community-maintained source of TCGplayer market prices. We track individual cards—not sealed boxes, decks, kits, or accessories. Prices can be missing or out of date, and cards with few recent sales may have less reliable prices. TCGplayer market prices can also differ from Near Mint listings or eBay sold prices. Set comparisons are estimates while some card and finish checklists are still being reviewed. This is an independent collector project and is not affiliated with Nintendo, The Pokémon Company, or TCGplayer.</div></main>
 <script>
 let data=null,showAllSets=false,setSortPeriod="30d",setSortDirection="desc";
@@ -315,8 +328,13 @@ function renderCardRows(cards,query="",sortMode="default",sortDirection="desc"){
   return (av-bv)*(sortDirection==="asc"?1:-1);
  });
  document.getElementById("card-count").textContent=visible.length+" of "+cards.length+" cards";
- document.getElementById("card-rows").innerHTML=visible.map(c=>'<tr><td class="card-entry">'+(c.image?'<img class="card-thumb" loading="lazy" src="'+esc(c.image)+'" alt="">':'')+esc(c.name)+'</td><td>'+esc(c.number)+'</td><td>'+esc(c.rarity||"—")+'</td><td class="num">'+money(c.regular_price)+'</td><td>'+esc(Object.keys(c.variants||{}).filter(k=>!k.toLowerCase().includes("1st edition")).join(", ")||"No price")+'</td></tr>').join("")||'<tr><td colspan="5">No cards match that search.</td></tr>';
+ document.getElementById("card-rows").innerHTML=visible.map(c=>'<tr><td class="card-entry">'+(c.image?'<img class="card-thumb" loading="lazy" src="'+esc(c.image)+'" data-image="'+esc(c.image)+'" data-name="'+esc(c.name)+'" data-number="'+esc(c.number)+'" data-rarity="'+esc(c.rarity||"")+'" alt="Enlarge '+esc(c.name)+'" title="Click to enlarge card">':'')+esc(c.name)+'</td><td>'+esc(c.number)+'</td><td>'+esc(c.rarity||"—")+'</td><td class="num">'+money(c.regular_price)+'</td><td>'+esc(Object.keys(c.variants||{}).filter(k=>!k.toLowerCase().includes("1st edition")).join(", ")||"No price")+'</td></tr>').join("")||'<tr><td colspan="5">No cards match that search.</td></tr>';
 }
+function openCardPreview(src,name,number,rarity){if(!src)return;const modal=document.getElementById("card-preview");document.getElementById("card-preview-image").src=src;document.getElementById("card-preview-image").alt=name||"Pokémon card";document.getElementById("card-preview-caption").innerHTML=esc(name)+(number?"<small>"+esc(number)+(rarity?" · "+esc(rarity):"")+"</small>":(rarity?"<small>"+esc(rarity)+"</small>":""));modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.getElementById("card-preview-close").focus();}
+function closeCardPreview(){const modal=document.getElementById("card-preview");modal.classList.remove("open");modal.setAttribute("aria-hidden","true");document.getElementById("card-preview-image").removeAttribute("src");}
+document.getElementById("card-preview-close").addEventListener("click",closeCardPreview);
+document.getElementById("card-preview").addEventListener("click",event=>{if(event.target.id==="card-preview")closeCardPreview();});
+document.addEventListener("keydown",event=>{if(event.key==="Escape")closeCardPreview();});
 function closeSetDetail(){const detail=document.getElementById("detail");detail.className="detail";detail.innerHTML="";document.getElementById("sets-directory").scrollIntoView({behavior:"smooth",block:"start"});}
 async function openSetDetail(x,el){
  el.className="detail show";
@@ -332,6 +350,8 @@ async function openSetDetail(x,el){
   const search=document.getElementById("card-search"),priceSort=document.getElementById("card-price-sort"),priceMark=document.getElementById("card-price-mark");
   const renderCurrentCards=()=>{renderCardRows(cards,search.value,cardSortMode,cardSortDirection);priceMark.textContent=cardSortMode==="price"?(cardSortDirection==="desc"?" ▼":" ▲"):"";};
   renderCurrentCards();
+  const cardRows=document.getElementById("card-rows");
+  cardRows.addEventListener("click",event=>{const thumb=event.target.closest("img.card-thumb");if(thumb)openCardPreview(thumb.dataset.image,thumb.dataset.name,thumb.dataset.number,thumb.dataset.rarity);});
   search.addEventListener("input",renderCurrentCards);
   priceSort.addEventListener("click",()=>{if(cardSortMode==="price")cardSortDirection=cardSortDirection==="desc"?"asc":"desc";else{cardSortMode="price";cardSortDirection="desc";}renderCurrentCards();});
   document.getElementById("card-reset").addEventListener("click",()=>{search.value="";cardSortMode="default";cardSortDirection="desc";renderCurrentCards();});
