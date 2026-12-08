@@ -86,7 +86,7 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 let data=null,range="30d";
 const money=n=>Number.isFinite(+n)?(+n).toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}):"—";
 const pct=n=>n!==null&&n!==undefined&&n!==""&&Number.isFinite(Number(n))?(Number(n)>0?"+":"")+Number(n).toFixed(1)+"%":"—";
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;',"\'":"&#39;"}[c]));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>c==="&"?"&amp;":c==="<"?"&lt;":c===">"?"&gt;":c==='"'?"&quot;":"&#39;");
 const allSets=()=>data?.pokemon_sets||[...(data?.sets||[]),...(data?.special_sets||[])];
 function moveClass(n){return n>0?"up":n<0?"down":""}
 function draw(){
@@ -170,7 +170,7 @@ document.getElementById("tabs").onclick=e=>{const b=e.target.closest("button");i
 async function loadMarket(){
  document.getElementById("status").textContent="Loading market data…";
  try{
-  const r=await fetch("./data/market.json?v=20261208-jsfix",{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);
+  const r=await fetch("./data/market.json?v=20261208-jsfix2",{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);
   const json=await r.json();if(!Array.isArray(json.sets)||!json.as_of)throw new Error("Market data file is incomplete");
   data=json;draw();
  }catch(error){
