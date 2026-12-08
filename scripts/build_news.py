@@ -1,78 +1,79 @@
 #!/usr/bin/env python3
-"""Build a small, curated three-headline Pokémon TCG news feed from public RSS feeds."""
+"""Build a compact three-headline Pokémon TCG feed from publisher news pages."""
 import json
 import re
 import urllib.request
-import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin, urlparse
 
-FEEDS = [
-    ("PokéBeach", "https://www.pokebeach.com/feed"),
-    ("PokéGuardian", "https://www.pokeguardian.com/feed"),
+SOURCES = [
+    ("PokéBeach", "https://www.pokebeach.com/category/news/tcg"),
+    ("PokéGuardian", "https://www.pokeguardian.com/"),
 ]
-INCLUDE = re.compile(r"pokemon|pok[eé]mon|\btc[g]?\b|trading card|booster|trainer|collector|grading|psa|cgc|card game", re.I)
-EXCLUDE = re.compile(r"pokemon go|pokemon unite|anime|manga|video game|pok[eé]mon sleep|pok[eé]mon masters", re.I)
 OUT = Path("data/news.json")
+TITLE_HINT = re.compile(r"pokemon|pok[eé]mon|\btc[g]?\b|card|booster|trainer|collector|grading|psa|cgc|tin|set|revealed|announced|price|market|auction|release|collection", re.I)
+SKIP = re.compile(r"^(home|about|contact|forums?|news|guides|podcast|shop|login|register|read more|view all|next|previous)$", re.I)
 
-def text_of(node, names):
-    for name in names:
-        found = node.find(name)
-        if found is not None and found.text:
-            return " ".join(found.text.split())
-    return ""
+class LinkParser(HTMLParser):
+    def __init__(self, base):
+        super().__init__(convert_charrefs=True)
+        self.base = base
+        self.current = None
+        self.links = []
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "a" and attrs.get("href"):
+            self.current = {"url": urljoin(self.base, attrs["href"]), "parts": []}
+    def handle_data(self, data):
+        if self.current is not None:
+            self.current["parts"].append(data)
+    def handle_endtag(self, tag):
+        if tag == "a" and self.current is not None:
+            title = " ".join(" ".join(self.current["parts"]).split())
+            url = self.current["url"]
+            host = urlparse(url).netloc.lower()
+            if title and len(title) >= 22 and not SKIP.match(title) and host in ("www.pokebeach.com", "pokebeach.com", "www.pokeguardian.com", "pokeguardian.com"):
+                self.links.append({"title": title, "url": url})
+            self.current = None
 
-def parse_date(value):
-    if not value:
-        return ""
-    try:
-        dt = parsedate_to_datetime(value)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt.astimezone(timezone.utc).isoformat()
-    except Exception:
-        try:
-            return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc).isoformat()
-        except Exception:
-            return ""
-
-def read_feed(source, url):
-    req = urllib.request.Request(url, headers={"User-Agent": "PTC-Market-Watch/1.0 (+https://partytimecards.github.io/ptc-market-watch/)"})
-    with urllib.request.urlopen(req, timeout=20) as response:
-        root = ET.fromstring(response.read())
-    entries = root.findall(".//item")
-    if not entries:
-        ns = {"a": "http://www.w3.org/2005/Atom"}
-        entries = root.findall(".//a:entry", ns)
+def fetch_page(source, url):
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PTC-Market-Watch/1.0; +https://partytimecards.github.io/ptc-market-watch/)"})
+    with urllib.request.urlopen(request, timeout=25) as response:
+        html = response.read().decode("utf-8", errors="replace")
+    parser = LinkParser(url)
+    parser.feed(html)
     results = []
-    for item in entries:
-        title = text_of(item, ["title", "{http://www.w3.org/2005/Atom}title"])
-        link = text_of(item, ["link"])
-        if not link:
-            atom_link = item.find("{http://www.w3.org/2005/Atom}link")
-            if atom_link is not None:
-                link = atom_link.attrib.get("href", "")
-        date = text_of(item, ["pubDate", "published", "updated", "{http://www.w3.org/2005/Atom}published", "{http://www.w3.org/2005/Atom}updated"])
-        if not title or not link or not INCLUDE.search(title) or EXCLUDE.search(title):
+    seen = set()
+    for link in parser.links:
+        title, href = link["title"], link["url"]
+        path = urlparse(href).path.rstrip("/")
+        if not path or path in ("/category/news/tcg", "/"):
             continue
+        if source == "PokéBeach" and not TITLE_HINT.search(title):
+            continue
+        if href in seen:
+            continue
+        seen.add(href)
         low = title.lower()
         category = "MARKET" if re.search(r"price|market|grading|psa|cgc|auction|value|sales", low) else "RELEASES" if re.search(r"revealed|announced|release|collection|booster|tin|set", low) else "HOBBY"
-        results.append({"title": title, "url": link, "source": source, "published": parse_date(date), "category": category})
+        results.append({"title": title, "url": href, "source": source, "published": "", "category": category})
     return results
 
 def main():
     items = []
-    for source, url in FEEDS:
+    for source, url in SOURCES:
         try:
-            items.extend(read_feed(source, url))
+            found = fetch_page(source, url)
+            print(f"{source}: found {len(found)} candidate headlines")
+            items.extend(found)
         except Exception as exc:
-            print(f"Feed unavailable ({source}): {exc}")
+            print(f"Source unavailable ({source}): {exc}")
     unique = {}
     for item in items:
         unique[item["url"]] = item
     items = list(unique.values())
-    items.sort(key=lambda x: x["published"], reverse=True)
     chosen = []
     for item in items:
         if any(x["title"].lower() == item["title"].lower() for x in chosen):
@@ -80,9 +81,11 @@ def main():
         chosen.append(item)
         if len(chosen) == 3:
             break
-    if not chosen and OUT.exists():
-        print("No feed entries retrieved; keeping the previous news file.")
-        return
+    if not chosen:
+        if OUT.exists():
+            print("No headlines retrieved; keeping the previous news file.")
+            return
+        raise RuntimeError("No headlines retrieved from either publisher.")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updated_at": datetime.now(timezone.utc).isoformat(), "headlines": chosen}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {len(chosen)} headlines to {OUT}")
