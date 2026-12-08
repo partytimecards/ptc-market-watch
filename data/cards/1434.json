@@ -1,0 +1,906 @@
+{
+  "set_id": 1434,
+  "set_name": "Neo Discovery",
+  "cards": [
+    {
+      "id": 83767,
+      "name": "Beedrill",
+      "number": "18/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83767_200w.jpg",
+      "regular_price": 39.92,
+      "variants": {
+        "1st Edition": 39.92,
+        "Unlimited": 13.21
+      }
+    },
+    {
+      "id": 84061,
+      "name": "Butterfree",
+      "number": "19/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84061_200w.jpg",
+      "regular_price": 38.12,
+      "variants": {
+        "1st Edition": 38.12,
+        "Unlimited": 4.23
+      }
+    },
+    {
+      "id": 84133,
+      "name": "Caterpie",
+      "number": "53/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84133_200w.jpg",
+      "regular_price": 7.93,
+      "variants": {
+        "1st Edition": 7.93,
+        "Unlimited": 1.79
+      }
+    },
+    {
+      "id": 84437,
+      "name": "Corsola",
+      "number": "37/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84437_200w.jpg",
+      "regular_price": 29.96,
+      "variants": {
+        "1st Edition": 29.96,
+        "Unlimited": 8.19
+      }
+    },
+    {
+      "id": 85007,
+      "name": "Dunsparce",
+      "number": "54/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85007_200w.jpg",
+      "regular_price": 3.81,
+      "variants": {
+        "1st Edition": 3.81,
+        "Unlimited": 0.63
+      }
+    },
+    {
+      "id": 85075,
+      "name": "Eevee",
+      "number": "38/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85075_200w.jpg",
+      "regular_price": 46.7,
+      "variants": {
+        "1st Edition": 46.7,
+        "Unlimited": 9.2
+      }
+    },
+    {
+      "id": 85209,
+      "name": "Energy Ark",
+      "number": "75/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85209_200w.jpg",
+      "regular_price": 0.82,
+      "variants": {
+        "1st Edition": 0.82,
+        "Unlimited": 0.38
+      }
+    },
+    {
+      "id": 85316,
+      "name": "Espeon (1)",
+      "number": "01/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85316_200w.jpg",
+      "regular_price": 152.5,
+      "variants": {
+        "1st Edition Holofoil": 152.5,
+        "Unlimited Holofoil": 445.97
+      }
+    },
+    {
+      "id": 85320,
+      "name": "Espeon (20)",
+      "number": "20/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85320_200w.jpg",
+      "regular_price": 195.0,
+      "variants": {
+        "1st Edition": 195.0,
+        "Unlimited": 32.71
+      }
+    },
+    {
+      "id": 85542,
+      "name": "Forretress (2)",
+      "number": "02/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85542_200w.jpg",
+      "regular_price": 63.19,
+      "variants": {
+        "1st Edition Holofoil": 63.19,
+        "Unlimited Holofoil": 36.3
+      }
+    },
+    {
+      "id": 85545,
+      "name": "Forretress (21)",
+      "number": "21/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85545_200w.jpg",
+      "regular_price": 13.22,
+      "variants": {
+        "1st Edition": 13.22,
+        "Unlimited": 8.47
+      }
+    },
+    {
+      "id": 85555,
+      "name": "Fossil Egg",
+      "number": "72/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85555_200w.jpg",
+      "regular_price": 1.87,
+      "variants": {
+        "1st Edition": 1.87,
+        "Unlimited": 0.46
+      }
+    },
+    {
+      "id": 86110,
+      "name": "Hitmontop (3)",
+      "number": "03/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86110_200w.jpg",
+      "regular_price": 161.45,
+      "variants": {
+        "1st Edition Holofoil": 161.45,
+        "Unlimited Holofoil": 21.3
+      }
+    },
+    {
+      "id": 86111,
+      "name": "Hitmontop (22)",
+      "number": "22/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86111_200w.jpg",
+      "regular_price": 18.47,
+      "variants": {
+        "1st Edition": 18.47,
+        "Unlimited": 6.45
+      }
+    },
+    {
+      "id": 86176,
+      "name": "Hoppip",
+      "number": "55/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86176_200w.jpg",
+      "regular_price": 2.77,
+      "variants": {
+        "1st Edition": 2.77,
+        "Unlimited": 0.56
+      }
+    },
+    {
+      "id": 86197,
+      "name": "Houndoom (4)",
+      "number": "04/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86197_200w.jpg",
+      "regular_price": 271.66,
+      "variants": {
+        "1st Edition Holofoil": 271.66,
+        "Unlimited Holofoil": 103.07
+      }
+    },
+    {
+      "id": 86204,
+      "name": "Houndoom (23)",
+      "number": "23/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86204_200w.jpg",
+      "regular_price": 43.89,
+      "variants": {
+        "1st Edition": 43.89,
+        "Unlimited": 24.62
+      }
+    },
+    {
+      "id": 86216,
+      "name": "Houndour (5)",
+      "number": "05/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86216_200w.jpg",
+      "regular_price": 435.0,
+      "variants": {
+        "1st Edition Holofoil": 435.0,
+        "Unlimited Holofoil": 101.46
+      }
+    },
+    {
+      "id": 86217,
+      "name": "Houndour (24)",
+      "number": "24/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86217_200w.jpg",
+      "regular_price": 45.72,
+      "variants": {
+        "1st Edition": 45.72,
+        "Unlimited": 17.22
+      }
+    },
+    {
+      "id": 86218,
+      "name": "Houndour (39)",
+      "number": "39/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86218_200w.jpg",
+      "regular_price": 11.9,
+      "variants": {
+        "1st Edition": 11.9,
+        "Unlimited": 2.25
+      }
+    },
+    {
+      "id": 86245,
+      "name": "Hyper Devolution Spray",
+      "number": "73/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86245_200w.jpg",
+      "regular_price": 1.93,
+      "variants": {
+        "1st Edition": 1.93,
+        "Unlimited": 0.63
+      }
+    },
+    {
+      "id": 86257,
+      "name": "Igglybuff",
+      "number": "40/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86257_200w.jpg",
+      "regular_price": 21.57,
+      "variants": {
+        "1st Edition": 21.57,
+        "Unlimited": 8.58
+      }
+    },
+    {
+      "id": 86383,
+      "name": "Kabuto",
+      "number": "56/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86383_200w.jpg",
+      "regular_price": 12.45,
+      "variants": {
+        "1st Edition": 12.45,
+        "Unlimited": 2.65
+      }
+    },
+    {
+      "id": 86389,
+      "name": "Kabutops (6)",
+      "number": "06/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86389_200w.jpg",
+      "regular_price": 172.44,
+      "variants": {
+        "1st Edition Holofoil": 172.44,
+        "Unlimited Holofoil": 100.26
+      }
+    },
+    {
+      "id": 86394,
+      "name": "Kabutops (25)",
+      "number": "25/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86394_200w.jpg",
+      "regular_price": 45.65,
+      "variants": {
+        "1st Edition": 45.65,
+        "Unlimited": 18.92
+      }
+    },
+    {
+      "id": 86408,
+      "name": "Kakuna",
+      "number": "41/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86408_200w.jpg",
+      "regular_price": 6.43,
+      "variants": {
+        "1st Edition": 6.43,
+        "Unlimited": 0.91
+      }
+    },
+    {
+      "id": 86632,
+      "name": "Larvitar",
+      "number": "57/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86632_200w.jpg",
+      "regular_price": 3.52,
+      "variants": {
+        "1st Edition": 3.52,
+        "Unlimited": 0.69
+      }
+    },
+    {
+      "id": 87064,
+      "name": "Magnemite (7)",
+      "number": "07/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87064_200w.jpg",
+      "regular_price": 41.0,
+      "variants": {
+        "1st Edition Holofoil": 41.0,
+        "Unlimited Holofoil": 33.52
+      }
+    },
+    {
+      "id": 87065,
+      "name": "Magnemite (26)",
+      "number": "26",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87065_200w.jpg",
+      "regular_price": 16.86,
+      "variants": {
+        "1st Edition": 16.86,
+        "Unlimited": 7.94
+      }
+    },
+    {
+      "id": 87192,
+      "name": "Mareep",
+      "number": "58/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87192_200w.jpg",
+      "regular_price": 4.75,
+      "variants": {
+        "1st Edition": 4.75,
+        "Unlimited": 1.43
+      }
+    },
+    {
+      "id": 87385,
+      "name": "Metapod",
+      "number": "42/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87385_200w.jpg",
+      "regular_price": 8.49,
+      "variants": {
+        "1st Edition": 8.49,
+        "Unlimited": 1.58
+      }
+    },
+    {
+      "id": 87680,
+      "name": "Natu",
+      "number": "59/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87680_200w.jpg",
+      "regular_price": 3.45,
+      "variants": {
+        "1st Edition": 3.45,
+        "Unlimited": 0.49
+      }
+    },
+    {
+      "id": 87856,
+      "name": "Omanyte",
+      "number": "60/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87856_200w.jpg",
+      "regular_price": 13.65,
+      "variants": {
+        "1st Edition": 13.65,
+        "Unlimited": 3.79
+      }
+    },
+    {
+      "id": 87866,
+      "name": "Omastar",
+      "number": "43/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87866_200w.jpg",
+      "regular_price": 4.73,
+      "variants": {
+        "1st Edition": 4.73,
+        "Unlimited": 1.27
+      }
+    },
+    {
+      "id": 88122,
+      "name": "Pineco",
+      "number": "61/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88122_200w.jpg",
+      "regular_price": 3.88,
+      "variants": {
+        "1st Edition": 3.88,
+        "Unlimited": 0.86
+      }
+    },
+    {
+      "id": 88246,
+      "name": "Politoed (8)",
+      "number": "08/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88246_200w.jpg",
+      "regular_price": 195.95,
+      "variants": {
+        "1st Edition Holofoil": 195.95,
+        "Unlimited Holofoil": 82.67
+      }
+    },
+    {
+      "id": 88249,
+      "name": "Politoed (27)",
+      "number": "27/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88249_200w.jpg",
+      "regular_price": 37.13,
+      "variants": {
+        "1st Edition": 37.13,
+        "Unlimited": 21.11
+      }
+    },
+    {
+      "id": 88254,
+      "name": "Poliwag",
+      "number": "62/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88254_200w.jpg",
+      "regular_price": 7.39,
+      "variants": {
+        "1st Edition": 7.39,
+        "Unlimited": 1.08
+      }
+    },
+    {
+      "id": 88262,
+      "name": "Poliwhirl",
+      "number": "44/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88262_200w.jpg",
+      "regular_price": 13.49,
+      "variants": {
+        "1st Edition": 13.49,
+        "Unlimited": 2.51
+      }
+    },
+    {
+      "id": 88269,
+      "name": "Poliwrath (9)",
+      "number": "09/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88269_200w.jpg",
+      "regular_price": 155.97,
+      "variants": {
+        "1st Edition Holofoil": 155.97,
+        "Unlimited Holofoil": 36.93
+      }
+    },
+    {
+      "id": 88274,
+      "name": "Poliwrath (28)",
+      "number": "28/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88274_200w.jpg",
+      "regular_price": 21.88,
+      "variants": {
+        "1st Edition": 21.88,
+        "Unlimited": 9.09
+      }
+    },
+    {
+      "id": 88445,
+      "name": "Pupitar",
+      "number": "45/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88445_200w.jpg",
+      "regular_price": 7.06,
+      "variants": {
+        "1st Edition": 7.06,
+        "Unlimited": 1.28
+      }
+    },
+    {
+      "id": 88845,
+      "name": "Ruin Wall",
+      "number": "74/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88845_200w.jpg",
+      "regular_price": 3.09,
+      "variants": {
+        "1st Edition": 3.09,
+        "Unlimited": 0.65
+      }
+    },
+    {
+      "id": 88956,
+      "name": "Scizor (10)",
+      "number": "10/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88956_200w.jpg",
+      "regular_price": 246.0,
+      "variants": {
+        "1st Edition Holofoil": 246.0,
+        "Unlimited Holofoil": 77.81
+      }
+    },
+    {
+      "id": 88958,
+      "name": "Scizor (29)",
+      "number": "29/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88958_200w.jpg",
+      "regular_price": 42.79,
+      "variants": {
+        "1st Edition": 42.79,
+        "Unlimited": 15.2
+      }
+    },
+    {
+      "id": 88994,
+      "name": "Scyther",
+      "number": "46/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88994_200w.jpg",
+      "regular_price": 12.61,
+      "variants": {
+        "1st Edition": 12.61,
+        "Unlimited": 2.11
+      }
+    },
+    {
+      "id": 89061,
+      "name": "Sentret",
+      "number": "63/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89061_200w.jpg",
+      "regular_price": 2.11,
+      "variants": {
+        "1st Edition": 2.11,
+        "Unlimited": 0.52
+      }
+    },
+    {
+      "id": 89350,
+      "name": "Smeargle (11)",
+      "number": "11/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89350_200w.jpg",
+      "regular_price": 145.62,
+      "variants": {
+        "1st Edition Holofoil": 145.62,
+        "Unlimited Holofoil": 61.1
+      }
+    },
+    {
+      "id": 89351,
+      "name": "Smeargle (30)",
+      "number": "30/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89351_200w.jpg",
+      "regular_price": 25.88,
+      "variants": {
+        "1st Edition": 25.88,
+        "Unlimited": 11.61
+      }
+    },
+    {
+      "id": 89452,
+      "name": "Spinarak",
+      "number": "64/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89452_200w.jpg",
+      "regular_price": 3.28,
+      "variants": {
+        "1st Edition": 3.28,
+        "Unlimited": 0.84
+      }
+    },
+    {
+      "id": 89855,
+      "name": "Teddiursa",
+      "number": "65/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89855_200w.jpg",
+      "regular_price": 5.51,
+      "variants": {
+        "1st Edition": 5.51,
+        "Unlimited": 1.0
+      }
+    },
+    {
+      "id": 90113,
+      "name": "Tyranitar (12)",
+      "number": "12/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90113_200w.jpg",
+      "regular_price": 400.0,
+      "variants": {
+        "1st Edition Holofoil": 400.0,
+        "Unlimited Holofoil": 189.3
+      }
+    },
+    {
+      "id": 90116,
+      "name": "Tyranitar (31)",
+      "number": "31/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90116_200w.jpg",
+      "regular_price": 98.66,
+      "variants": {
+        "1st Edition": 98.66,
+        "Unlimited": 26.07
+      }
+    },
+    {
+      "id": 90128,
+      "name": "Tyrogue",
+      "number": "66/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90128_200w.jpg",
+      "regular_price": 3.7,
+      "variants": {
+        "1st Edition": 3.7,
+        "Unlimited": 0.88
+      }
+    },
+    {
+      "id": 90137,
+      "name": "Umbreon (13)",
+      "number": "13/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90137_200w.jpg",
+      "regular_price": 399.99,
+      "variants": {
+        "1st Edition Holofoil": 399.99,
+        "Unlimited Holofoil": 817.16
+      }
+    },
+    {
+      "id": 90142,
+      "name": "Umbreon (32)",
+      "number": "32/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90142_200w.jpg",
+      "regular_price": 399.99,
+      "variants": {
+        "1st Edition": 399.99,
+        "Unlimited": 126.37
+      }
+    },
+    {
+      "id": 90196,
+      "name": "Unown [A] (14)",
+      "number": "14/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90196_200w.jpg",
+      "regular_price": 117.49,
+      "variants": {
+        "1st Edition Holofoil": 117.49,
+        "Unlimited Holofoil": 21.4
+      }
+    },
+    {
+      "id": 90197,
+      "name": "Unown [A] (33)",
+      "number": "33/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90197_200w.jpg",
+      "regular_price": 20.55,
+      "variants": {
+        "1st Edition": 20.55,
+        "Unlimited": 11.11
+      }
+    },
+    {
+      "id": 90203,
+      "name": "Unown [D]",
+      "number": "47/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90203_200w.jpg",
+      "regular_price": 4.36,
+      "variants": {
+        "1st Edition": 4.36,
+        "Unlimited": 1.62
+      }
+    },
+    {
+      "id": 90205,
+      "name": "Unown [E]",
+      "number": "67/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90205_200w.jpg",
+      "regular_price": 3.6,
+      "variants": {
+        "1st Edition": 3.6,
+        "Unlimited": 0.77
+      }
+    },
+    {
+      "id": 90207,
+      "name": "Unown [F]",
+      "number": "48/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90207_200w.jpg",
+      "regular_price": 5.04,
+      "variants": {
+        "1st Edition": 5.04,
+        "Unlimited": 2.07
+      }
+    },
+    {
+      "id": 90213,
+      "name": "Unown [I]",
+      "number": "68/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90213_200w.jpg",
+      "regular_price": 2.83,
+      "variants": {
+        "1st Edition": 2.83,
+        "Unlimited": 0.85
+      }
+    },
+    {
+      "id": 90221,
+      "name": "Unown [M]",
+      "number": "49/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90221_200w.jpg",
+      "regular_price": 6.39,
+      "variants": {
+        "1st Edition": 6.39,
+        "Unlimited": 1.64
+      }
+    },
+    {
+      "id": 90223,
+      "name": "Unown [N]",
+      "number": "50/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90223_200w.jpg",
+      "regular_price": 8.16,
+      "variants": {
+        "1st Edition": 8.16,
+        "Unlimited": 1.42
+      }
+    },
+    {
+      "id": 90225,
+      "name": "Unown [O]",
+      "number": "69/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90225_200w.jpg",
+      "regular_price": 3.06,
+      "variants": {
+        "1st Edition": 3.06,
+        "Unlimited": 0.79
+      }
+    },
+    {
+      "id": 90236,
+      "name": "Unown [U]",
+      "number": "51/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90236_200w.jpg",
+      "regular_price": 6.44,
+      "variants": {
+        "1st Edition": 6.44,
+        "Unlimited": 1.97
+      }
+    },
+    {
+      "id": 90249,
+      "name": "Ursaring (15)",
+      "number": "15/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90249_200w.jpg",
+      "regular_price": 176.98,
+      "variants": {
+        "1st Edition Holofoil": 176.98,
+        "Unlimited Holofoil": 47.11
+      }
+    },
+    {
+      "id": 90250,
+      "name": "Ursaring (34)",
+      "number": "34/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90250_200w.jpg",
+      "regular_price": 18.78,
+      "variants": {
+        "1st Edition": 18.78,
+        "Unlimited": 6.61
+      }
+    },
+    {
+      "id": 90538,
+      "name": "Weedle",
+      "number": "70/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90538_200w.jpg",
+      "regular_price": 4.42,
+      "variants": {
+        "1st Edition": 4.42,
+        "Unlimited": 0.7
+      }
+    },
+    {
+      "id": 90612,
+      "name": "Wobbuffet (16)",
+      "number": "16/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90612_200w.jpg",
+      "regular_price": 248.67,
+      "variants": {
+        "1st Edition Holofoil": 248.67,
+        "Unlimited Holofoil": 50.87
+      }
+    },
+    {
+      "id": 90614,
+      "name": "Wobbuffet (35)",
+      "number": "35/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90614_200w.jpg",
+      "regular_price": 20.49,
+      "variants": {
+        "1st Edition": 20.49,
+        "Unlimited": 6.58
+      }
+    },
+    {
+      "id": 90631,
+      "name": "Wooper",
+      "number": "71/75",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90631_200w.jpg",
+      "regular_price": 16.59,
+      "variants": {
+        "1st Edition": 16.59,
+        "Unlimited": 2.8
+      }
+    },
+    {
+      "id": 90660,
+      "name": "Xatu",
+      "number": "52/75",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90660_200w.jpg",
+      "regular_price": 3.1,
+      "variants": {
+        "1st Edition": 3.1,
+        "Unlimited": 0.95
+      }
+    },
+    {
+      "id": 90680,
+      "name": "Yanma (17)",
+      "number": "17/75",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90680_200w.jpg",
+      "regular_price": 169.99,
+      "variants": {
+        "1st Edition Holofoil": 169.99,
+        "Unlimited Holofoil": 38.53
+      }
+    },
+    {
+      "id": 90681,
+      "name": "Yanma (36)",
+      "number": "36/75",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90681_200w.jpg",
+      "regular_price": 14.04,
+      "variants": {
+        "1st Edition": 14.04,
+        "Unlimited": 7.23
+      }
+    }
+  ]
+}

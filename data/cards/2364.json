@@ -1,0 +1,127 @@
+{
+  "set_id": 2364,
+  "set_name": "McDonald's Promos 2018",
+  "cards": [
+    {
+      "id": 180449,
+      "name": "Horsea - 3/12",
+      "number": "003/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180449_200w.jpg",
+      "regular_price": 15.8,
+      "variants": {
+        "Holofoil": 15.8
+      }
+    },
+    {
+      "id": 180450,
+      "name": "Growlithe - 1/12",
+      "number": "001/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180450_200w.jpg",
+      "regular_price": 22.34,
+      "variants": {
+        "Holofoil": 22.34
+      }
+    },
+    {
+      "id": 180451,
+      "name": "Psyduck - 2/12",
+      "number": "002/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180451_200w.jpg",
+      "regular_price": 93.71,
+      "variants": {
+        "Holofoil": 93.71
+      }
+    },
+    {
+      "id": 180452,
+      "name": "Pikachu - 4/12",
+      "number": "004/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180452_200w.jpg",
+      "regular_price": 42.67,
+      "variants": {
+        "Holofoil": 42.67
+      }
+    },
+    {
+      "id": 180453,
+      "name": "Slowpoke - 5/12",
+      "number": "005/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180453_200w.jpg",
+      "regular_price": 51.73,
+      "variants": {
+        "Holofoil": 51.73
+      }
+    },
+    {
+      "id": 180454,
+      "name": "Machop - 6/12",
+      "number": "006/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180454_200w.jpg",
+      "regular_price": 11.84,
+      "variants": {
+        "Holofoil": 11.84
+      }
+    },
+    {
+      "id": 180455,
+      "name": "Cubone - 7/12",
+      "number": "007/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180455_200w.jpg",
+      "regular_price": 27.65,
+      "variants": {
+        "Holofoil": 27.65
+      }
+    },
+    {
+      "id": 180456,
+      "name": "Magnemite - 8/12",
+      "number": "008/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180456_200w.jpg",
+      "regular_price": 12.22,
+      "variants": {
+        "Holofoil": 12.22
+      }
+    },
+    {
+      "id": 180458,
+      "name": "Chansey - 10/12",
+      "number": "010/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180458_200w.jpg",
+      "regular_price": 9.63,
+      "variants": {
+        "Holofoil": 9.63
+      }
+    },
+    {
+      "id": 180459,
+      "name": "Eevee - 11/12",
+      "number": "011/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180459_200w.jpg",
+      "regular_price": 43.61,
+      "variants": {
+        "Holofoil": 43.61
+      }
+    },
+    {
+      "id": 180460,
+      "name": "Porygon - 12/12",
+      "number": "012/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180460_200w.jpg",
+      "regular_price": 13.7,
+      "variants": {
+        "Holofoil": 13.7
+      }
+    }
+  ]
+}

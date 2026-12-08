@@ -1,0 +1,220 @@
+{
+  "set_id": 1422,
+  "set_name": "POP Series 1",
+  "cards": [
+    {
+      "id": 83623,
+      "name": "Armaldo ex (Non-Holo)",
+      "number": "016/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83623_200w.jpg",
+      "regular_price": 39.94,
+      "variants": {
+        "Normal": 39.94
+      }
+    },
+    {
+      "id": 83756,
+      "name": "Beautifly",
+      "number": "006/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83756_200w.jpg",
+      "regular_price": 13.53,
+      "variants": {
+        "Normal": 13.53
+      }
+    },
+    {
+      "id": 83905,
+      "name": "Blaziken",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83905_200w.jpg",
+      "regular_price": 32.84,
+      "variants": {
+        "Normal": 32.84,
+        "Holofoil": 31.96
+      }
+    },
+    {
+      "id": 86636,
+      "name": "Larvitar",
+      "number": "011/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86636_200w.jpg",
+      "regular_price": 3.6,
+      "variants": {
+        "Normal": 3.6
+      }
+    },
+    {
+      "id": 87245,
+      "name": "Masquerain",
+      "number": "007/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87245_200w.jpg",
+      "regular_price": 6.16,
+      "variants": {
+        "Normal": 6.16
+      }
+    },
+    {
+      "id": 87336,
+      "name": "Metagross",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87336_200w.jpg",
+      "regular_price": 17.46,
+      "variants": {
+        "Normal": 17.46,
+        "Holofoil": 15.91
+      }
+    },
+    {
+      "id": 87483,
+      "name": "Minun",
+      "number": "012/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87483_200w.jpg",
+      "regular_price": 6.07,
+      "variants": {
+        "Normal": 6.07
+      }
+    },
+    {
+      "id": 87650,
+      "name": "Murkrow",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87650_200w.jpg",
+      "regular_price": 20.58,
+      "variants": {
+        "Normal": 20.58
+      }
+    },
+    {
+      "id": 88163,
+      "name": "Plusle",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88163_200w.jpg",
+      "regular_price": 5.67,
+      "variants": {
+        "Normal": 5.67
+      }
+    },
+    {
+      "id": 88448,
+      "name": "Pupitar",
+      "number": "009/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88448_200w.jpg",
+      "regular_price": 13.55,
+      "variants": {
+        "Normal": 13.55
+      }
+    },
+    {
+      "id": 88624,
+      "name": "Rayquaza",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88624_200w.jpg",
+      "regular_price": 435.42,
+      "variants": {
+        "Normal": 435.42,
+        "Holofoil": 345.35
+      }
+    },
+    {
+      "id": 88946,
+      "name": "Sceptile",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88946_200w.jpg",
+      "regular_price": 24.29,
+      "variants": {
+        "Normal": 24.29,
+        "Holofoil": 37.69
+      }
+    },
+    {
+      "id": 89647,
+      "name": "Surskit",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89647_200w.jpg",
+      "regular_price": 1.59,
+      "variants": {
+        "Normal": 1.59
+      }
+    },
+    {
+      "id": 89677,
+      "name": "Swampert",
+      "number": "005/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89677_200w.jpg",
+      "regular_price": 30.0,
+      "variants": {
+        "Normal": 30.0,
+        "Holofoil": 65.2
+      }
+    },
+    {
+      "id": 89690,
+      "name": "Swellow",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89690_200w.jpg",
+      "regular_price": 1.98,
+      "variants": {
+        "Normal": 1.98
+      }
+    },
+    {
+      "id": 89967,
+      "name": "Torkoal",
+      "number": "010/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89967_200w.jpg",
+      "regular_price": 12.97,
+      "variants": {
+        "Normal": 12.97
+      }
+    },
+    {
+      "id": 90124,
+      "name": "Tyranitar ex (Holo)",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90124_200w.jpg",
+      "regular_price": 208.18,
+      "variants": {
+        "Holofoil": 208.18
+      }
+    },
+    {
+      "id": 97806,
+      "name": "Armaldo ex (Holo)",
+      "number": "016/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97806_200w.jpg",
+      "regular_price": 150.0,
+      "variants": {
+        "Holofoil": 150.0
+      }
+    },
+    {
+      "id": 97807,
+      "name": "Tyranitar ex (Non-Holo)",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97807_200w.jpg",
+      "regular_price": 120.37,
+      "variants": {
+        "Normal": 120.37
+      }
+    }
+  ]
+}

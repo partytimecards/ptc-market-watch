@@ -1,0 +1,210 @@
+{
+  "set_id": 1442,
+  "set_name": "POP Series 3",
+  "cards": [
+    {
+      "id": 83891,
+      "name": "Blastoise",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83891_200w.jpg",
+      "regular_price": 125.0,
+      "variants": {
+        "Normal": 125.0,
+        "Holofoil": 300.0
+      }
+    },
+    {
+      "id": 84405,
+      "name": "Combusken",
+      "number": "007/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84405_200w.jpg",
+      "regular_price": 21.3,
+      "variants": {
+        "Normal": 21.3
+      }
+    },
+    {
+      "id": 84842,
+      "name": "Ditto",
+      "number": "012/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84842_200w.jpg",
+      "regular_price": 87.09,
+      "variants": {
+        "Normal": 87.09
+      }
+    },
+    {
+      "id": 84874,
+      "name": "Donphan",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84874_200w.jpg",
+      "regular_price": 22.54,
+      "variants": {
+        "Normal": 22.54
+      }
+    },
+    {
+      "id": 85083,
+      "name": "Eevee",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85083_200w.jpg",
+      "regular_price": 40.27,
+      "variants": {
+        "Normal": 40.27
+      }
+    },
+    {
+      "id": 85495,
+      "name": "Flareon",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85495_200w.jpg",
+      "regular_price": 21.61,
+      "variants": {
+        "Normal": 21.61,
+        "Holofoil": 56.66
+      }
+    },
+    {
+      "id": 85549,
+      "name": "Forretress",
+      "number": "009/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85549_200w.jpg",
+      "regular_price": 18.86,
+      "variants": {
+        "Normal": 18.86
+      }
+    },
+    {
+      "id": 86077,
+      "name": "High Pressure System",
+      "number": "010/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86077_200w.jpg",
+      "regular_price": 4.96,
+      "variants": {
+        "Normal": 4.96
+      }
+    },
+    {
+      "id": 86129,
+      "name": "Ho-Oh ex (Non-Holo)",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86129_200w.jpg",
+      "regular_price": 129.99,
+      "variants": {
+        "Normal": 129.99
+      }
+    },
+    {
+      "id": 86299,
+      "name": "Ivysaur",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86299_200w.jpg",
+      "regular_price": 14.11,
+      "variants": {
+        "Normal": 14.11
+      }
+    },
+    {
+      "id": 86342,
+      "name": "Jolteon",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86342_200w.jpg",
+      "regular_price": 65.0,
+      "variants": {
+        "Normal": 65.0,
+        "Holofoil": 43.45
+      }
+    },
+    {
+      "id": 86847,
+      "name": "Low Pressure System",
+      "number": "011/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86847_200w.jpg",
+      "regular_price": 9.03,
+      "variants": {
+        "Normal": 9.03
+      }
+    },
+    {
+      "id": 87236,
+      "name": "Marshtomp",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87236_200w.jpg",
+      "regular_price": 10.74,
+      "variants": {
+        "Normal": 10.74
+      }
+    },
+    {
+      "id": 87487,
+      "name": "Minun",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87487_200w.jpg",
+      "regular_price": 29.51,
+      "variants": {
+        "Normal": 29.51,
+        "Holofoil": 61.73
+      }
+    },
+    {
+      "id": 88024,
+      "name": "Pichu Bros.",
+      "number": "016/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88024_200w.jpg",
+      "regular_price": 117.87,
+      "variants": {
+        "Normal": 117.87
+      }
+    },
+    {
+      "id": 88167,
+      "name": "Plusle",
+      "number": "005/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88167_200w.jpg",
+      "regular_price": 34.99,
+      "variants": {
+        "Normal": 34.99,
+        "Holofoil": 43.49
+      }
+    },
+    {
+      "id": 90283,
+      "name": "Vaporeon",
+      "number": "006/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90283_200w.jpg",
+      "regular_price": 33.34,
+      "variants": {
+        "Normal": 33.34,
+        "Holofoil": 38.49
+      }
+    },
+    {
+      "id": 97809,
+      "name": "Ho-Oh ex (Holo)",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97809_200w.jpg",
+      "regular_price": 197.38,
+      "variants": {
+        "Holofoil": 197.38
+      }
+    }
+  ]
+}

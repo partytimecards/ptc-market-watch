@@ -1,0 +1,196 @@
+{
+  "set_id": 1452,
+  "set_name": "POP Series 4",
+  "cards": [
+    {
+      "id": 84298,
+      "name": "Chimecho (Delta Species)",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84298_200w.jpg",
+      "regular_price": 900.0,
+      "variants": {
+        "Normal": 900.0
+      }
+    },
+    {
+      "id": 84409,
+      "name": "Combusken",
+      "number": "006/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84409_200w.jpg",
+      "regular_price": 21.91,
+      "variants": {
+        "Normal": 21.91,
+        "Holofoil": 30.75
+      }
+    },
+    {
+      "id": 84765,
+      "name": "Deoxys (Delta Species)",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84765_200w.jpg",
+      "regular_price": 47.11,
+      "variants": {
+        "Normal": 47.11,
+        "Holofoil": 350.0
+      }
+    },
+    {
+      "id": 84774,
+      "name": "Deoxys ex",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84774_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 85524,
+      "name": "Flygon",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85524_200w.jpg",
+      "regular_price": 36.12,
+      "variants": {
+        "Normal": 36.12,
+        "Holofoil": 32.99
+      }
+    },
+    {
+      "id": 85940,
+      "name": "Grovyle",
+      "number": "007/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85940_200w.jpg",
+      "regular_price": 37.87,
+      "variants": {
+        "Normal": 37.87
+      }
+    },
+    {
+      "id": 86038,
+      "name": "Heal Energy",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86038_200w.jpg",
+      "regular_price": 11.89,
+      "variants": {
+        "Normal": 11.89
+      }
+    },
+    {
+      "id": 87401,
+      "name": "Mew",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87401_200w.jpg",
+      "regular_price": 85.0,
+      "variants": {
+        "Normal": 85.0,
+        "Holofoil": 80.0
+      }
+    },
+    {
+      "id": 87613,
+      "name": "Mudkip",
+      "number": "011/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87613_200w.jpg",
+      "regular_price": 41.22,
+      "variants": {
+        "Normal": 41.22,
+        "Holofoil": 109.38
+      }
+    },
+    {
+      "id": 88049,
+      "name": "Pidgey",
+      "number": "012/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88049_200w.jpg",
+      "regular_price": 27.79,
+      "variants": {
+        "Normal": 27.79
+      }
+    },
+    {
+      "id": 88083,
+      "name": "Pikachu",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88083_200w.jpg",
+      "regular_price": 47.25,
+      "variants": {
+        "Normal": 47.25,
+        "Holofoil": 369.63
+      }
+    },
+    {
+      "id": 88226,
+      "name": "Pokemon Fan Club",
+      "number": "009/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88226_200w.jpg",
+      "regular_price": 243.31,
+      "variants": {
+        "Normal": 243.31
+      }
+    },
+    {
+      "id": 88948,
+      "name": "Sceptile",
+      "number": "005/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88948_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 88988,
+      "name": "Scramble Energy",
+      "number": "010/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88988_200w.jpg",
+      "regular_price": 9.88,
+      "variants": {
+        "Normal": 9.88
+      }
+    },
+    {
+      "id": 89493,
+      "name": "Squirtle",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89493_200w.jpg",
+      "regular_price": 71.85,
+      "variants": {
+        "Normal": 71.85
+      }
+    },
+    {
+      "id": 90045,
+      "name": "Treecko (Delta Species)",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90045_200w.jpg",
+      "regular_price": 27.24,
+      "variants": {
+        "Normal": 27.24
+      }
+    },
+    {
+      "id": 90618,
+      "name": "Wobbuffet",
+      "number": "016/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90618_200w.jpg",
+      "regular_price": 4.26,
+      "variants": {
+        "Normal": 4.26,
+        "Holofoil": 14.87
+      }
+    }
+  ]
+}

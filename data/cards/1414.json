@@ -1,0 +1,199 @@
+{
+  "set_id": 1414,
+  "set_name": "POP Series 7",
+  "cards": [
+    {
+      "id": 83542,
+      "name": "Ampharos",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83542_200w.jpg",
+      "regular_price": 24.67,
+      "variants": {
+        "Normal": 24.67,
+        "Holofoil": 39.3
+      }
+    },
+    {
+      "id": 84050,
+      "name": "Burmy Plant Cloak",
+      "number": "011/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84050_200w.jpg",
+      "regular_price": 1.39,
+      "variants": {
+        "Normal": 1.39
+      }
+    },
+    {
+      "id": 84053,
+      "name": "Burmy Sandy Cloak",
+      "number": "012/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84053_200w.jpg",
+      "regular_price": 1.85,
+      "variants": {
+        "Normal": 1.85
+      }
+    },
+    {
+      "id": 84442,
+      "name": "Corsola",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84442_200w.jpg",
+      "regular_price": 2.48,
+      "variants": {
+        "Normal": 2.48
+      }
+    },
+    {
+      "id": 84749,
+      "name": "Delibird",
+      "number": "006/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84749_200w.jpg",
+      "regular_price": 23.69,
+      "variants": {
+        "Normal": 23.69
+      }
+    },
+    {
+      "id": 85480,
+      "name": "Flaaffy",
+      "number": "007/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85480_200w.jpg",
+      "regular_price": 36.4,
+      "variants": {
+        "Normal": 36.4
+      }
+    },
+    {
+      "id": 85605,
+      "name": "Gallade",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85605_200w.jpg",
+      "regular_price": 13.36,
+      "variants": {
+        "Normal": 13.36,
+        "Holofoil": 33.15
+      }
+    },
+    {
+      "id": 86467,
+      "name": "Kirlia",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86467_200w.jpg",
+      "regular_price": 7.63,
+      "variants": {
+        "Normal": 7.63,
+        "Holofoil": 19.99
+      }
+    },
+    {
+      "id": 86652,
+      "name": "Latias",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86652_200w.jpg",
+      "regular_price": 34.97,
+      "variants": {
+        "Normal": 34.97,
+        "Holofoil": 63.17
+      }
+    },
+    {
+      "id": 86666,
+      "name": "Latios",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86666_200w.jpg",
+      "regular_price": 31.65,
+      "variants": {
+        "Normal": 31.65,
+        "Holofoil": 33.3
+      }
+    },
+    {
+      "id": 87202,
+      "name": "Mareep",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87202_200w.jpg",
+      "regular_price": 8.3,
+      "variants": {
+        "Normal": 8.3
+      }
+    },
+    {
+      "id": 87581,
+      "name": "Mothim",
+      "number": "005/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87581_200w.jpg",
+      "regular_price": 2.2,
+      "variants": {
+        "Normal": 2.2,
+        "Holofoil": 8.24
+      }
+    },
+    {
+      "id": 88562,
+      "name": "Ralts",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88562_200w.jpg",
+      "regular_price": 6.8,
+      "variants": {
+        "Normal": 6.8
+      }
+    },
+    {
+      "id": 89067,
+      "name": "Sentret",
+      "number": "016/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89067_200w.jpg",
+      "regular_price": 4.9,
+      "variants": {
+        "Normal": 4.9
+      }
+    },
+    {
+      "id": 89462,
+      "name": "Spinda",
+      "number": "017/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89462_200w.jpg",
+      "regular_price": 4.55,
+      "variants": {
+        "Normal": 4.55
+      }
+    },
+    {
+      "id": 89505,
+      "name": "Stantler",
+      "number": "009/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89505_200w.jpg",
+      "regular_price": 15.49,
+      "variants": {
+        "Normal": 15.49
+      }
+    },
+    {
+      "id": 90643,
+      "name": "Wormadam Sandy Cloak",
+      "number": "010/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90643_200w.jpg",
+      "regular_price": 17.69,
+      "variants": {
+        "Normal": 17.69
+      }
+    }
+  ]
+}

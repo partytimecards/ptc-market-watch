@@ -1,0 +1,1161 @@
+{
+  "set_id": 1377,
+  "set_name": "EX Team Magma vs Team Aqua",
+  "cards": [
+    {
+      "id": 83450,
+      "name": "Absol",
+      "number": "96/95",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83450_200w.jpg",
+      "regular_price": 210.9,
+      "variants": {
+        "Holofoil": 210.9
+      }
+    },
+    {
+      "id": 83565,
+      "name": "Aqua Energy",
+      "number": "86/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83565_200w.jpg",
+      "regular_price": 4.89,
+      "variants": {
+        "Normal": 4.89,
+        "Reverse Holofoil": 25.55
+      }
+    },
+    {
+      "id": 83612,
+      "name": "Archie",
+      "number": "71/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83612_200w.jpg",
+      "regular_price": 4.05,
+      "variants": {
+        "Normal": 4.05,
+        "Reverse Holofoil": 6.94
+      }
+    },
+    {
+      "id": 83912,
+      "name": "Blaziken ex",
+      "number": "89/95",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83912_200w.jpg",
+      "regular_price": 1299.99,
+      "variants": {
+        "Holofoil": 1299.99
+      }
+    },
+    {
+      "id": 84028,
+      "name": "Bulbasaur",
+      "number": "39/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84028_200w.jpg",
+      "regular_price": 23.81,
+      "variants": {
+        "Normal": 23.81,
+        "Reverse Holofoil": 309.99
+      }
+    },
+    {
+      "id": 84457,
+      "name": "Cradily ex",
+      "number": "90/95",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84457_200w.jpg",
+      "regular_price": 78.74,
+      "variants": {
+        "Holofoil": 78.74
+      }
+    },
+    {
+      "id": 84530,
+      "name": "Cubone",
+      "number": "40/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84530_200w.jpg",
+      "regular_price": 20.93,
+      "variants": {
+        "Normal": 20.93,
+        "Reverse Holofoil": 124.99
+      }
+    },
+    {
+      "id": 84895,
+      "name": "Double Rainbow Energy",
+      "number": "88/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84895_200w.jpg",
+      "regular_price": 7.41,
+      "variants": {
+        "Normal": 7.41,
+        "Reverse Holofoil": 37.35
+      }
+    },
+    {
+      "id": 84985,
+      "name": "Dual Ball",
+      "number": "72/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84985_200w.jpg",
+      "regular_price": 1.36,
+      "variants": {
+        "Normal": 1.36,
+        "Reverse Holofoil": 9.11
+      }
+    },
+    {
+      "id": 85278,
+      "name": "Entei ex",
+      "number": "91/95",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85278_200w.jpg",
+      "regular_price": 499.95,
+      "variants": {
+        "Holofoil": 499.95
+      }
+    },
+    {
+      "id": 86314,
+      "name": "Jigglypuff",
+      "number": "41/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86314_200w.jpg",
+      "regular_price": 12.43,
+      "variants": {
+        "Normal": 12.43,
+        "Reverse Holofoil": 34.41
+      }
+    },
+    {
+      "id": 86324,
+      "name": "Jirachi",
+      "number": "97/95",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86324_200w.jpg",
+      "regular_price": 221.19,
+      "variants": {
+        "Holofoil": 221.19
+      }
+    },
+    {
+      "id": 87039,
+      "name": "Magma Energy",
+      "number": "87/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87039_200w.jpg",
+      "regular_price": 9.96,
+      "variants": {
+        "Normal": 9.96,
+        "Reverse Holofoil": 32.0
+      }
+    },
+    {
+      "id": 87270,
+      "name": "Maxie",
+      "number": "73/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87270_200w.jpg",
+      "regular_price": 5.59,
+      "variants": {
+        "Normal": 5.59,
+        "Reverse Holofoil": 10.55
+      }
+    },
+    {
+      "id": 87316,
+      "name": "Meowth",
+      "number": "42/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87316_200w.jpg",
+      "regular_price": 12.06,
+      "variants": {
+        "Normal": 12.06,
+        "Reverse Holofoil": 24.43
+      }
+    },
+    {
+      "id": 88077,
+      "name": "Pikachu",
+      "number": "43/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88077_200w.jpg",
+      "regular_price": 35.71,
+      "variants": {
+        "Normal": 35.71,
+        "Reverse Holofoil": 198.84
+      }
+    },
+    {
+      "id": 88436,
+      "name": "Psyduck",
+      "number": "44/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88436_200w.jpg",
+      "regular_price": 32.65,
+      "variants": {
+        "Normal": 32.65,
+        "Reverse Holofoil": 262.49
+      }
+    },
+    {
+      "id": 88506,
+      "name": "Raichu",
+      "number": "13/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88506_200w.jpg",
+      "regular_price": 17.38,
+      "variants": {
+        "Normal": 17.38,
+        "Reverse Holofoil": 80.0
+      }
+    },
+    {
+      "id": 88540,
+      "name": "Raikou ex",
+      "number": "92/95",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88540_200w.jpg",
+      "regular_price": 339.99,
+      "variants": {
+        "Holofoil": 339.99
+      }
+    },
+    {
+      "id": 88954,
+      "name": "Sceptile ex",
+      "number": "93/95",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88954_200w.jpg",
+      "regular_price": 494.99,
+      "variants": {
+        "Holofoil": 494.99
+      }
+    },
+    {
+      "id": 89326,
+      "name": "Slowpoke",
+      "number": "45/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89326_200w.jpg",
+      "regular_price": 14.92,
+      "variants": {
+        "Normal": 14.92,
+        "Reverse Holofoil": 83.66
+      }
+    },
+    {
+      "id": 89488,
+      "name": "Squirtle",
+      "number": "46/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89488_200w.jpg",
+      "regular_price": 41.28,
+      "variants": {
+        "Normal": 41.28,
+        "Reverse Holofoil": 378.75
+      }
+    },
+    {
+      "id": 89578,
+      "name": "Strength Charm",
+      "number": "74/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89578_200w.jpg",
+      "regular_price": 1.69,
+      "variants": {
+        "Normal": 1.69,
+        "Reverse Holofoil": 6.37
+      }
+    },
+    {
+      "id": 89611,
+      "name": "Suicune ex",
+      "number": "94/95",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89611_200w.jpg",
+      "regular_price": 763.0,
+      "variants": {
+        "Holofoil": 763.0
+      }
+    },
+    {
+      "id": 89682,
+      "name": "Swampert ex",
+      "number": "95/95",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89682_200w.jpg",
+      "regular_price": 545.97,
+      "variants": {
+        "Holofoil": 545.97
+      }
+    },
+    {
+      "id": 89768,
+      "name": "Team Aqua Ball",
+      "number": "75/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89768_200w.jpg",
+      "regular_price": 0.99,
+      "variants": {
+        "Normal": 0.99,
+        "Reverse Holofoil": 7.86
+      }
+    },
+    {
+      "id": 89769,
+      "name": "Team Aqua Belt",
+      "number": "76/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89769_200w.jpg",
+      "regular_price": 1.4,
+      "variants": {
+        "Normal": 1.4,
+        "Reverse Holofoil": 7.46
+      }
+    },
+    {
+      "id": 89770,
+      "name": "Team Aqua Conspirator",
+      "number": "77/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89770_200w.jpg",
+      "regular_price": 0.7,
+      "variants": {
+        "Normal": 0.7,
+        "Reverse Holofoil": 5.76
+      }
+    },
+    {
+      "id": 89771,
+      "name": "Team Aqua Hideout",
+      "number": "78/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89771_200w.jpg",
+      "regular_price": 1.08,
+      "variants": {
+        "Normal": 1.08,
+        "Reverse Holofoil": 12.74
+      }
+    },
+    {
+      "id": 89772,
+      "name": "Team Aqua Schemer",
+      "number": "69/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89772_200w.jpg",
+      "regular_price": 0.39,
+      "variants": {
+        "Normal": 0.39,
+        "Reverse Holofoil": 6.27
+      }
+    },
+    {
+      "id": 89773,
+      "name": "Team Aqua Technical Machine 01",
+      "number": "79/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89773_200w.jpg",
+      "regular_price": 1.36,
+      "variants": {
+        "Normal": 1.36,
+        "Reverse Holofoil": 6.12
+      }
+    },
+    {
+      "id": 89774,
+      "name": "Team Aqua's Cacnea - 24/95",
+      "number": "24/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89774_200w.jpg",
+      "regular_price": 3.03,
+      "variants": {
+        "Normal": 3.03,
+        "Reverse Holofoil": 14.79
+      }
+    },
+    {
+      "id": 89775,
+      "name": "Team Aqua's Cacturne",
+      "number": "1/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89775_200w.jpg",
+      "regular_price": 29.35,
+      "variants": {
+        "Holofoil": 29.35,
+        "Reverse Holofoil": 33.23
+      }
+    },
+    {
+      "id": 89776,
+      "name": "Team Aqua's Carvanha - 25/95",
+      "number": "25/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89776_200w.jpg",
+      "regular_price": 1.47,
+      "variants": {
+        "Normal": 1.47,
+        "Reverse Holofoil": 28.28
+      }
+    },
+    {
+      "id": 89777,
+      "name": "Team Aqua's Carvanha - 47/95",
+      "number": "47/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89777_200w.jpg",
+      "regular_price": 0.79,
+      "variants": {
+        "Normal": 0.79,
+        "Reverse Holofoil": 17.3
+      }
+    },
+    {
+      "id": 89778,
+      "name": "Team Aqua's Carvanha - 48/95",
+      "number": "48/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89778_200w.jpg",
+      "regular_price": 0.41,
+      "variants": {
+        "Normal": 0.41,
+        "Reverse Holofoil": 35.45
+      }
+    },
+    {
+      "id": 89779,
+      "name": "Team Aqua's Chinchou",
+      "number": "49/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89779_200w.jpg",
+      "regular_price": 0.45,
+      "variants": {
+        "Normal": 0.45,
+        "Reverse Holofoil": 5.46
+      }
+    },
+    {
+      "id": 89780,
+      "name": "Team Aqua's Corphish - 26/95",
+      "number": "26/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89780_200w.jpg",
+      "regular_price": 1.74,
+      "variants": {
+        "Normal": 1.74,
+        "Reverse Holofoil": 20.65
+      }
+    },
+    {
+      "id": 89781,
+      "name": "Team Aqua's Corphish - 50/95",
+      "number": "50/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89781_200w.jpg",
+      "regular_price": 1.24,
+      "variants": {
+        "Normal": 1.24,
+        "Reverse Holofoil": 30.5
+      }
+    },
+    {
+      "id": 89782,
+      "name": "Team Aqua's Corphish - 51/95",
+      "number": "51/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89782_200w.jpg",
+      "regular_price": 1.16,
+      "variants": {
+        "Normal": 1.16,
+        "Reverse Holofoil": 57.24
+      }
+    },
+    {
+      "id": 89783,
+      "name": "Team Aqua's Crawdaunt - 2/95",
+      "number": "2/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89783_200w.jpg",
+      "regular_price": 33.73,
+      "variants": {
+        "Holofoil": 33.73,
+        "Reverse Holofoil": 40.0
+      }
+    },
+    {
+      "id": 89784,
+      "name": "Team Aqua's Crawdaunt - 14/95",
+      "number": "14/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89784_200w.jpg",
+      "regular_price": 1.99,
+      "variants": {
+        "Normal": 1.99,
+        "Reverse Holofoil": 9.23
+      }
+    },
+    {
+      "id": 89785,
+      "name": "Team Aqua's Electrike - 27/95",
+      "number": "27/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89785_200w.jpg",
+      "regular_price": 2.07,
+      "variants": {
+        "Normal": 2.07,
+        "Reverse Holofoil": 12.54
+      }
+    },
+    {
+      "id": 89786,
+      "name": "Team Aqua's Electrike - 52/95",
+      "number": "52/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89786_200w.jpg",
+      "regular_price": 0.84,
+      "variants": {
+        "Normal": 0.84,
+        "Reverse Holofoil": 18.49
+      }
+    },
+    {
+      "id": 89787,
+      "name": "Team Aqua's Electrike - 53/95",
+      "number": "53/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89787_200w.jpg",
+      "regular_price": 0.91,
+      "variants": {
+        "Normal": 0.91,
+        "Reverse Holofoil": 15.07
+      }
+    },
+    {
+      "id": 89788,
+      "name": "Team Aqua's Kyogre",
+      "number": "3/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89788_200w.jpg",
+      "regular_price": 518.8,
+      "variants": {
+        "Holofoil": 518.8,
+        "Reverse Holofoil": 71.97
+      }
+    },
+    {
+      "id": 89789,
+      "name": "Team Aqua's Lanturn",
+      "number": "28/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89789_200w.jpg",
+      "regular_price": 1.03,
+      "variants": {
+        "Normal": 1.03,
+        "Reverse Holofoil": 25.74
+      }
+    },
+    {
+      "id": 89790,
+      "name": "Team Aqua's Manectric - 4/95",
+      "number": "4/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89790_200w.jpg",
+      "regular_price": 42.69,
+      "variants": {
+        "Holofoil": 42.69,
+        "Reverse Holofoil": 27.03
+      }
+    },
+    {
+      "id": 89791,
+      "name": "Team Aqua's Manectric - 29/95",
+      "number": "29/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89791_200w.jpg",
+      "regular_price": 3.73,
+      "variants": {
+        "Normal": 3.73,
+        "Reverse Holofoil": 19.7
+      }
+    },
+    {
+      "id": 89792,
+      "name": "Team Aqua's Mightyena - 15/95",
+      "number": "15/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89792_200w.jpg",
+      "regular_price": 3.16,
+      "variants": {
+        "Normal": 3.16,
+        "Reverse Holofoil": 40.0
+      }
+    },
+    {
+      "id": 89793,
+      "name": "Team Aqua's Mightyena - 30/95",
+      "number": "30/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89793_200w.jpg",
+      "regular_price": 1.11,
+      "variants": {
+        "Normal": 1.11,
+        "Reverse Holofoil": 16.08
+      }
+    },
+    {
+      "id": 89794,
+      "name": "Team Aqua's Poochyena - 54/95",
+      "number": "54/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89794_200w.jpg",
+      "regular_price": 0.99,
+      "variants": {
+        "Normal": 0.99,
+        "Reverse Holofoil": 20.18
+      }
+    },
+    {
+      "id": 89795,
+      "name": "Team Aqua's Poochyena - 55/95",
+      "number": "55/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89795_200w.jpg",
+      "regular_price": 1.53,
+      "variants": {
+        "Normal": 1.53,
+        "Reverse Holofoil": 17.02
+      }
+    },
+    {
+      "id": 89796,
+      "name": "Team Aqua's Sealeo - 16/95",
+      "number": "16/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89796_200w.jpg",
+      "regular_price": 1.81,
+      "variants": {
+        "Normal": 1.81,
+        "Reverse Holofoil": 24.15
+      }
+    },
+    {
+      "id": 89797,
+      "name": "Team Aqua's Sealeo - 31/95",
+      "number": "31/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89797_200w.jpg",
+      "regular_price": 0.89,
+      "variants": {
+        "Normal": 0.89,
+        "Reverse Holofoil": 26.67
+      }
+    },
+    {
+      "id": 89798,
+      "name": "Team Aqua's Seviper",
+      "number": "17/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89798_200w.jpg",
+      "regular_price": 4.81,
+      "variants": {
+        "Normal": 4.81,
+        "Reverse Holofoil": 16.78
+      }
+    },
+    {
+      "id": 89799,
+      "name": "Team Aqua's Sharpedo - 5/95",
+      "number": "5/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89799_200w.jpg",
+      "regular_price": 66.58,
+      "variants": {
+        "Holofoil": 66.58,
+        "Reverse Holofoil": 67.36
+      }
+    },
+    {
+      "id": 89800,
+      "name": "Team Aqua's Sharpedo - 18/95",
+      "number": "18/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89800_200w.jpg",
+      "regular_price": 5.51,
+      "variants": {
+        "Normal": 5.51,
+        "Reverse Holofoil": 52.94
+      }
+    },
+    {
+      "id": 89801,
+      "name": "Team Aqua's Spheal - 56/95",
+      "number": "56/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89801_200w.jpg",
+      "regular_price": 1.17,
+      "variants": {
+        "Normal": 1.17,
+        "Reverse Holofoil": 23.75
+      }
+    },
+    {
+      "id": 89802,
+      "name": "Team Aqua's Spheal - 57/95",
+      "number": "57/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89802_200w.jpg",
+      "regular_price": 2.97,
+      "variants": {
+        "Normal": 2.97,
+        "Reverse Holofoil": 42.23
+      }
+    },
+    {
+      "id": 89803,
+      "name": "Team Aqua's Walrein",
+      "number": "6/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89803_200w.jpg",
+      "regular_price": 12.08,
+      "variants": {
+        "Holofoil": 12.08,
+        "Reverse Holofoil": 18.63
+      }
+    },
+    {
+      "id": 89812,
+      "name": "Team Magma Ball",
+      "number": "80/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89812_200w.jpg",
+      "regular_price": 1.2,
+      "variants": {
+        "Normal": 1.2,
+        "Reverse Holofoil": 18.16
+      }
+    },
+    {
+      "id": 89813,
+      "name": "Team Magma Belt",
+      "number": "81/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89813_200w.jpg",
+      "regular_price": 1.75,
+      "variants": {
+        "Normal": 1.75,
+        "Reverse Holofoil": 6.47
+      }
+    },
+    {
+      "id": 89814,
+      "name": "Team Magma Conspirator",
+      "number": "82/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89814_200w.jpg",
+      "regular_price": 1.13,
+      "variants": {
+        "Normal": 1.13,
+        "Reverse Holofoil": 12.08
+      }
+    },
+    {
+      "id": 89815,
+      "name": "Team Magma Hideout",
+      "number": "83/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89815_200w.jpg",
+      "regular_price": 0.64,
+      "variants": {
+        "Normal": 0.64,
+        "Reverse Holofoil": 11.52
+      }
+    },
+    {
+      "id": 89816,
+      "name": "Team Magma Schemer",
+      "number": "70/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89816_200w.jpg",
+      "regular_price": 0.48,
+      "variants": {
+        "Normal": 0.48,
+        "Reverse Holofoil": 6.92
+      }
+    },
+    {
+      "id": 89817,
+      "name": "Team Magma Technical Machine 01",
+      "number": "84/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89817_200w.jpg",
+      "regular_price": 2.64,
+      "variants": {
+        "Normal": 2.64,
+        "Reverse Holofoil": 7.79
+      }
+    },
+    {
+      "id": 89818,
+      "name": "Team Magma's Aggron",
+      "number": "7/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89818_200w.jpg",
+      "regular_price": 39.1,
+      "variants": {
+        "Holofoil": 39.1,
+        "Reverse Holofoil": 35.0
+      }
+    },
+    {
+      "id": 89819,
+      "name": "Team Magma's Aron - 58/95",
+      "number": "58/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89819_200w.jpg",
+      "regular_price": 0.61,
+      "variants": {
+        "Normal": 0.61,
+        "Reverse Holofoil": 24.36
+      }
+    },
+    {
+      "id": 89820,
+      "name": "Team Magma's Aron - 59/95",
+      "number": "59/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89820_200w.jpg",
+      "regular_price": 1.36,
+      "variants": {
+        "Normal": 1.36,
+        "Reverse Holofoil": 20.97
+      }
+    },
+    {
+      "id": 89821,
+      "name": "Team Magma's Baltoy - 32/95",
+      "number": "32/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89821_200w.jpg",
+      "regular_price": 1.51,
+      "variants": {
+        "Normal": 1.51,
+        "Reverse Holofoil": 7.65
+      }
+    },
+    {
+      "id": 89822,
+      "name": "Team Magma's Baltoy - 60/95",
+      "number": "60/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89822_200w.jpg",
+      "regular_price": 0.45,
+      "variants": {
+        "Normal": 0.45,
+        "Reverse Holofoil": 13.11
+      }
+    },
+    {
+      "id": 89823,
+      "name": "Team Magma's Baltoy - 61/95",
+      "number": "61/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89823_200w.jpg",
+      "regular_price": 0.73,
+      "variants": {
+        "Normal": 0.73,
+        "Reverse Holofoil": 19.68
+      }
+    },
+    {
+      "id": 89824,
+      "name": "Team Magma's Camerupt",
+      "number": "19/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89824_200w.jpg",
+      "regular_price": 3.76,
+      "variants": {
+        "Normal": 3.76,
+        "Reverse Holofoil": 21.93
+      }
+    },
+    {
+      "id": 89825,
+      "name": "Team Magma's Claydol - 8/95",
+      "number": "8/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89825_200w.jpg",
+      "regular_price": 44.42,
+      "variants": {
+        "Holofoil": 44.42,
+        "Reverse Holofoil": 22.76
+      }
+    },
+    {
+      "id": 89826,
+      "name": "Team Magma's Claydol - 33/95",
+      "number": "33/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89826_200w.jpg",
+      "regular_price": 0.86,
+      "variants": {
+        "Normal": 0.86,
+        "Reverse Holofoil": 5.45
+      }
+    },
+    {
+      "id": 89827,
+      "name": "Team Magma's Groudon",
+      "number": "9/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89827_200w.jpg",
+      "regular_price": 156.68,
+      "variants": {
+        "Holofoil": 156.68,
+        "Reverse Holofoil": 118.4
+      }
+    },
+    {
+      "id": 89828,
+      "name": "Team Magma's Houndoom - 10/95",
+      "number": "10/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89828_200w.jpg",
+      "regular_price": 231.75,
+      "variants": {
+        "Holofoil": 231.75,
+        "Reverse Holofoil": 69.97
+      }
+    },
+    {
+      "id": 89829,
+      "name": "Team Magma's Houndoom - 34/95",
+      "number": "34/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89829_200w.jpg",
+      "regular_price": 3.24,
+      "variants": {
+        "Normal": 3.24,
+        "Reverse Holofoil": 55.99
+      }
+    },
+    {
+      "id": 89830,
+      "name": "Team Magma's Houndour - 35/95",
+      "number": "35/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89830_200w.jpg",
+      "regular_price": 5.57,
+      "variants": {
+        "Normal": 5.57,
+        "Reverse Holofoil": 47.6
+      }
+    },
+    {
+      "id": 89831,
+      "name": "Team Magma's Houndour - 62/95",
+      "number": "62/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89831_200w.jpg",
+      "regular_price": 1.05,
+      "variants": {
+        "Normal": 1.05,
+        "Reverse Holofoil": 38.49
+      }
+    },
+    {
+      "id": 89832,
+      "name": "Team Magma's Houndour - 63/95",
+      "number": "63/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89832_200w.jpg",
+      "regular_price": 3.59,
+      "variants": {
+        "Normal": 3.59,
+        "Reverse Holofoil": 67.5
+      }
+    },
+    {
+      "id": 89833,
+      "name": "Team Magma's Lairon - 20/95",
+      "number": "20/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89833_200w.jpg",
+      "regular_price": 2.42,
+      "variants": {
+        "Normal": 2.42,
+        "Reverse Holofoil": 23.72
+      }
+    },
+    {
+      "id": 89834,
+      "name": "Team Magma's Lairon - 36/95",
+      "number": "36/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89834_200w.jpg",
+      "regular_price": 0.84,
+      "variants": {
+        "Normal": 0.84,
+        "Reverse Holofoil": 10.55
+      }
+    },
+    {
+      "id": 89835,
+      "name": "Team Magma's Mightyena - 21/95",
+      "number": "21/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89835_200w.jpg",
+      "regular_price": 5.69,
+      "variants": {
+        "Normal": 5.69,
+        "Reverse Holofoil": 14.08
+      }
+    },
+    {
+      "id": 89836,
+      "name": "Team Magma's Mightyena - 37/95",
+      "number": "37/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89836_200w.jpg",
+      "regular_price": 5.29,
+      "variants": {
+        "Normal": 5.29,
+        "Reverse Holofoil": 30.98
+      }
+    },
+    {
+      "id": 89837,
+      "name": "Team Magma's Numel",
+      "number": "64/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89837_200w.jpg",
+      "regular_price": 1.19,
+      "variants": {
+        "Normal": 1.19,
+        "Reverse Holofoil": 13.22
+      }
+    },
+    {
+      "id": 89838,
+      "name": "Team Magma's Poochyena - 65/95",
+      "number": "65/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89838_200w.jpg",
+      "regular_price": 1.53,
+      "variants": {
+        "Normal": 1.53,
+        "Reverse Holofoil": 11.7
+      }
+    },
+    {
+      "id": 89839,
+      "name": "Team Magma's Poochyena - 66/95",
+      "number": "66/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89839_200w.jpg",
+      "regular_price": 1.48,
+      "variants": {
+        "Normal": 1.48,
+        "Reverse Holofoil": 45.0
+      }
+    },
+    {
+      "id": 89840,
+      "name": "Team Magma's Rhydon - 11/95",
+      "number": "11/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89840_200w.jpg",
+      "regular_price": 37.02,
+      "variants": {
+        "Holofoil": 37.02,
+        "Reverse Holofoil": 37.49
+      }
+    },
+    {
+      "id": 89841,
+      "name": "Team Magma's Rhydon - 22/95",
+      "number": "22/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89841_200w.jpg",
+      "regular_price": 3.67,
+      "variants": {
+        "Normal": 3.67,
+        "Reverse Holofoil": 32.52
+      }
+    },
+    {
+      "id": 89842,
+      "name": "Team Magma's Rhyhorn - 38/95",
+      "number": "38/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89842_200w.jpg",
+      "regular_price": 3.9,
+      "variants": {
+        "Normal": 3.9,
+        "Reverse Holofoil": 26.14
+      }
+    },
+    {
+      "id": 89843,
+      "name": "Team Magma's Rhyhorn - 67/95",
+      "number": "67/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89843_200w.jpg",
+      "regular_price": 0.85,
+      "variants": {
+        "Normal": 0.85,
+        "Reverse Holofoil": 29.76
+      }
+    },
+    {
+      "id": 89844,
+      "name": "Team Magma's Rhyhorn - 68/95",
+      "number": "68/95",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89844_200w.jpg",
+      "regular_price": 0.54,
+      "variants": {
+        "Normal": 0.54,
+        "Reverse Holofoil": 12.39
+      }
+    },
+    {
+      "id": 89845,
+      "name": "Team Magma's Torkoal",
+      "number": "12/95",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89845_200w.jpg",
+      "regular_price": 59.61,
+      "variants": {
+        "Holofoil": 59.61,
+        "Reverse Holofoil": 47.6
+      }
+    },
+    {
+      "id": 89846,
+      "name": "Team Magma's Zangoose",
+      "number": "23/95",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89846_200w.jpg",
+      "regular_price": 6.44,
+      "variants": {
+        "Normal": 6.44,
+        "Reverse Holofoil": 60.16
+      }
+    },
+    {
+      "id": 90478,
+      "name": "Warp Point",
+      "number": "85/95",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90478_200w.jpg",
+      "regular_price": 1.54,
+      "variants": {
+        "Normal": 1.54,
+        "Reverse Holofoil": 26.15
+      }
+    }
+  ]
+}

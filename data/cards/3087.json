@@ -1,0 +1,138 @@
+{
+  "set_id": 3087,
+  "set_name": "McDonald's Promos 2016",
+  "cards": [
+    {
+      "id": 275057,
+      "name": "Vulpix - 1/12",
+      "number": "001/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275057_200w.jpg",
+      "regular_price": 68.79,
+      "variants": {
+        "Holofoil": 68.79
+      }
+    },
+    {
+      "id": 275058,
+      "name": "Torchic - 2/12",
+      "number": "002/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275058_200w.jpg",
+      "regular_price": 6.0,
+      "variants": {
+        "Holofoil": 6.0
+      }
+    },
+    {
+      "id": 275059,
+      "name": "Fennekin - 3/12",
+      "number": "003/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275059_200w.jpg",
+      "regular_price": 27.71,
+      "variants": {
+        "Holofoil": 27.71
+      }
+    },
+    {
+      "id": 275060,
+      "name": "Magikarp - 4/12",
+      "number": "004/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275060_200w.jpg",
+      "regular_price": 149.99,
+      "variants": {
+        "Holofoil": 149.99
+      }
+    },
+    {
+      "id": 275061,
+      "name": "Totodile - 5/12",
+      "number": "005/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275061_200w.jpg",
+      "regular_price": 145.0,
+      "variants": {
+        "Holofoil": 145.0
+      }
+    },
+    {
+      "id": 275062,
+      "name": "Pikachu - 6/12",
+      "number": "006/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275062_200w.jpg",
+      "regular_price": 55.23,
+      "variants": {
+        "Holofoil": 55.23
+      }
+    },
+    {
+      "id": 275063,
+      "name": "Scraggy - 7/12",
+      "number": "007/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275063_200w.jpg",
+      "regular_price": 199.99,
+      "variants": {
+        "Holofoil": 199.99
+      }
+    },
+    {
+      "id": 275064,
+      "name": "Jigglypuff - 8/12",
+      "number": "008/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275064_200w.jpg",
+      "regular_price": 175.0,
+      "variants": {
+        "Holofoil": 175.0
+      }
+    },
+    {
+      "id": 275065,
+      "name": "Togepi - 9/12",
+      "number": "009/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275065_200w.jpg",
+      "regular_price": 100.0,
+      "variants": {
+        "Holofoil": 100.0
+      }
+    },
+    {
+      "id": 275066,
+      "name": "Dedenne - 10/12",
+      "number": "010/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275066_200w.jpg",
+      "regular_price": 101.49,
+      "variants": {
+        "Holofoil": 101.49
+      }
+    },
+    {
+      "id": 275067,
+      "name": "Meowth - 11/12",
+      "number": "011/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275067_200w.jpg",
+      "regular_price": 130.0,
+      "variants": {
+        "Holofoil": 130.0
+      }
+    },
+    {
+      "id": 275069,
+      "name": "Eevee - 12/12",
+      "number": "012/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/275069_200w.jpg",
+      "regular_price": 119.99,
+      "variants": {
+        "Holofoil": 119.99
+      }
+    }
+  ]
+}

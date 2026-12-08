@@ -1,0 +1,281 @@
+{
+  "set_id": 1465,
+  "set_name": "Legendary Treasures: Radiant Collection",
+  "cards": [
+    {
+      "id": 83665,
+      "name": "Audino",
+      "number": "RC17/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83665_200w.jpg",
+      "regular_price": 5.61,
+      "variants": {
+        "Holofoil": 5.61
+      }
+    },
+    {
+      "id": 84321,
+      "name": "Cinccino",
+      "number": "RC19/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84321_200w.jpg",
+      "regular_price": 16.82,
+      "variants": {
+        "Holofoil": 16.82
+      }
+    },
+    {
+      "id": 85094,
+      "name": "Eevee",
+      "number": "RC14/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85094_200w.jpg",
+      "regular_price": 42.73,
+      "variants": {
+        "Holofoil": 42.73
+      }
+    },
+    {
+      "id": 85174,
+      "name": "Elesa",
+      "number": "RC20/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85174_200w.jpg",
+      "regular_price": 2.48,
+      "variants": {
+        "Holofoil": 2.48
+      }
+    },
+    {
+      "id": 85194,
+      "name": "Emolga (Full Art)",
+      "number": "RC23/RC25",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85194_200w.jpg",
+      "regular_price": 84.6,
+      "variants": {
+        "Holofoil": 84.6
+      }
+    },
+    {
+      "id": 85639,
+      "name": "Gardevoir",
+      "number": "RC10/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85639_200w.jpg",
+      "regular_price": 19.19,
+      "variants": {
+        "Holofoil": 19.19
+      }
+    },
+    {
+      "id": 85963,
+      "name": "Growlithe",
+      "number": "RC4/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85963_200w.jpg",
+      "regular_price": 33.57,
+      "variants": {
+        "Holofoil": 33.57
+      }
+    },
+    {
+      "id": 86472,
+      "name": "Kirlia",
+      "number": "RC9/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86472_200w.jpg",
+      "regular_price": 6.84,
+      "variants": {
+        "Holofoil": 6.84
+      }
+    },
+    {
+      "id": 87304,
+      "name": "Meloetta EX",
+      "number": "RC11/RC25",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87304_200w.jpg",
+      "regular_price": 16.63,
+      "variants": {
+        "Holofoil": 16.63
+      }
+    },
+    {
+      "id": 87305,
+      "name": "Meloetta EX (Full Art)",
+      "number": "RC25/RC25",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87305_200w.jpg",
+      "regular_price": 35.56,
+      "variants": {
+        "Holofoil": 35.56
+      }
+    },
+    {
+      "id": 87413,
+      "name": "Mew EX (Full Art)",
+      "number": "RC24/RC25",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87413_200w.jpg",
+      "regular_price": 341.5,
+      "variants": {
+        "Holofoil": 341.5
+      }
+    },
+    {
+      "id": 87479,
+      "name": "Minccino",
+      "number": "RC18/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87479_200w.jpg",
+      "regular_price": 9.62,
+      "variants": {
+        "Holofoil": 9.62
+      }
+    },
+    {
+      "id": 88105,
+      "name": "Pikachu",
+      "number": "RC7/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88105_200w.jpg",
+      "regular_price": 119.48,
+      "variants": {
+        "Holofoil": 119.48
+      }
+    },
+    {
+      "id": 88154,
+      "name": "Piplup",
+      "number": "RC6/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88154_200w.jpg",
+      "regular_price": 17.45,
+      "variants": {
+        "Holofoil": 17.45
+      }
+    },
+    {
+      "id": 88462,
+      "name": "Purrloin",
+      "number": "RC13/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88462_200w.jpg",
+      "regular_price": 8.25,
+      "variants": {
+        "Holofoil": 8.25
+      }
+    },
+    {
+      "id": 88567,
+      "name": "Ralts",
+      "number": "RC8/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88567_200w.jpg",
+      "regular_price": 8.87,
+      "variants": {
+        "Holofoil": 8.87
+      }
+    },
+    {
+      "id": 88712,
+      "name": "Reshiram (Full Art)",
+      "number": "RC22/RC25",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88712_200w.jpg",
+      "regular_price": 205.51,
+      "variants": {
+        "Holofoil": 205.51
+      }
+    },
+    {
+      "id": 89075,
+      "name": "Serperior",
+      "number": "RC3/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89075_200w.jpg",
+      "regular_price": 5.11,
+      "variants": {
+        "Holofoil": 5.11
+      }
+    },
+    {
+      "id": 89080,
+      "name": "Servine",
+      "number": "RC2/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89080_200w.jpg",
+      "regular_price": 2.36,
+      "variants": {
+        "Holofoil": 2.36
+      }
+    },
+    {
+      "id": 89113,
+      "name": "Shaymin EX (Full Art)",
+      "number": "RC21/RC25",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89113_200w.jpg",
+      "regular_price": 48.67,
+      "variants": {
+        "Holofoil": 48.67
+      }
+    },
+    {
+      "id": 89382,
+      "name": "Snivy",
+      "number": "RC1/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89382_200w.jpg",
+      "regular_price": 2.96,
+      "variants": {
+        "Holofoil": 2.96
+      }
+    },
+    {
+      "id": 89583,
+      "name": "Stunfisk",
+      "number": "RC12/RC25",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89583_200w.jpg",
+      "regular_price": 5.8,
+      "variants": {
+        "Holofoil": 5.8
+      }
+    },
+    {
+      "id": 89862,
+      "name": "Teddiursa",
+      "number": "RC15/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89862_200w.jpg",
+      "regular_price": 6.06,
+      "variants": {
+        "Holofoil": 6.06
+      }
+    },
+    {
+      "id": 89964,
+      "name": "Torchic",
+      "number": "RC5/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89964_200w.jpg",
+      "regular_price": 10.45,
+      "variants": {
+        "Holofoil": 10.45
+      }
+    },
+    {
+      "id": 90257,
+      "name": "Ursaring",
+      "number": "RC16/RC25",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90257_200w.jpg",
+      "regular_price": 9.6,
+      "variants": {
+        "Holofoil": 9.6
+      }
+    }
+  ]
+}

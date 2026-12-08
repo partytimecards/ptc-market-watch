@@ -1,0 +1,336 @@
+{
+  "set_id": 17674,
+  "set_name": "SWSH12: Silver Tempest Trainer Gallery",
+  "cards": [
+    {
+      "id": 450295,
+      "name": "Mawile V",
+      "number": "TG17/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450295_200w.jpg",
+      "regular_price": 11.59,
+      "variants": {
+        "Holofoil": 11.59
+      }
+    },
+    {
+      "id": 451398,
+      "name": "Zeraora V",
+      "number": "TG16/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/451398_200w.jpg",
+      "regular_price": 14.13,
+      "variants": {
+        "Holofoil": 14.13
+      }
+    },
+    {
+      "id": 452015,
+      "name": "Braixen",
+      "number": "TG01/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452015_200w.jpg",
+      "regular_price": 4.53,
+      "variants": {
+        "Holofoil": 4.53
+      }
+    },
+    {
+      "id": 452016,
+      "name": "Milotic",
+      "number": "TG02/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452016_200w.jpg",
+      "regular_price": 7.2,
+      "variants": {
+        "Holofoil": 7.2
+      }
+    },
+    {
+      "id": 452017,
+      "name": "Flaaffy",
+      "number": "TG03/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452017_200w.jpg",
+      "regular_price": 4.61,
+      "variants": {
+        "Holofoil": 4.61
+      }
+    },
+    {
+      "id": 452018,
+      "name": "Jynx",
+      "number": "TG04/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452018_200w.jpg",
+      "regular_price": 2.98,
+      "variants": {
+        "Holofoil": 2.98
+      }
+    },
+    {
+      "id": 452019,
+      "name": "Gardevoir",
+      "number": "TG05/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452019_200w.jpg",
+      "regular_price": 6.04,
+      "variants": {
+        "Holofoil": 6.04
+      }
+    },
+    {
+      "id": 452020,
+      "name": "Malamar",
+      "number": "TG06/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452020_200w.jpg",
+      "regular_price": 1.23,
+      "variants": {
+        "Holofoil": 1.23
+      }
+    },
+    {
+      "id": 452021,
+      "name": "Rockruff",
+      "number": "TG07/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452021_200w.jpg",
+      "regular_price": 5.58,
+      "variants": {
+        "Holofoil": 5.58
+      }
+    },
+    {
+      "id": 452022,
+      "name": "Passimian",
+      "number": "TG08/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452022_200w.jpg",
+      "regular_price": 1.25,
+      "variants": {
+        "Holofoil": 1.25
+      }
+    },
+    {
+      "id": 452023,
+      "name": "Druddigon",
+      "number": "TG09/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452023_200w.jpg",
+      "regular_price": 3.94,
+      "variants": {
+        "Holofoil": 3.94
+      }
+    },
+    {
+      "id": 452025,
+      "name": "Smeargle",
+      "number": "TG10/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452025_200w.jpg",
+      "regular_price": 3.54,
+      "variants": {
+        "Holofoil": 3.54
+      }
+    },
+    {
+      "id": 452027,
+      "name": "Altaria",
+      "number": "TG11/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452027_200w.jpg",
+      "regular_price": 6.12,
+      "variants": {
+        "Holofoil": 6.12
+      }
+    },
+    {
+      "id": 452028,
+      "name": "Kricketune V",
+      "number": "TG12/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452028_200w.jpg",
+      "regular_price": 5.05,
+      "variants": {
+        "Holofoil": 5.05
+      }
+    },
+    {
+      "id": 452029,
+      "name": "Serperior V",
+      "number": "TG13/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452029_200w.jpg",
+      "regular_price": 20.28,
+      "variants": {
+        "Holofoil": 20.28
+      }
+    },
+    {
+      "id": 452030,
+      "name": "Blaziken V",
+      "number": "TG14/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452030_200w.jpg",
+      "regular_price": 28.55,
+      "variants": {
+        "Holofoil": 28.55
+      }
+    },
+    {
+      "id": 452031,
+      "name": "Blaziken VMAX",
+      "number": "TG15/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452031_200w.jpg",
+      "regular_price": 27.88,
+      "variants": {
+        "Holofoil": 27.88
+      }
+    },
+    {
+      "id": 452032,
+      "name": "Corviknight V",
+      "number": "TG18/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452032_200w.jpg",
+      "regular_price": 12.88,
+      "variants": {
+        "Holofoil": 12.88
+      }
+    },
+    {
+      "id": 452033,
+      "name": "Corviknight VMAX",
+      "number": "TG19/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452033_200w.jpg",
+      "regular_price": 8.89,
+      "variants": {
+        "Holofoil": 8.89
+      }
+    },
+    {
+      "id": 452034,
+      "name": "Rayquaza VMAX",
+      "number": "TG20/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452034_200w.jpg",
+      "regular_price": 137.99,
+      "variants": {
+        "Holofoil": 137.99
+      }
+    },
+    {
+      "id": 452035,
+      "name": "Duraludon VMAX",
+      "number": "TG21/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452035_200w.jpg",
+      "regular_price": 10.89,
+      "variants": {
+        "Holofoil": 10.89
+      }
+    },
+    {
+      "id": 452037,
+      "name": "Blissey V",
+      "number": "TG22/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452037_200w.jpg",
+      "regular_price": 22.21,
+      "variants": {
+        "Holofoil": 22.21
+      }
+    },
+    {
+      "id": 452039,
+      "name": "Friends in Galar",
+      "number": "TG23/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452039_200w.jpg",
+      "regular_price": 8.11,
+      "variants": {
+        "Holofoil": 8.11
+      }
+    },
+    {
+      "id": 452040,
+      "name": "Gordie",
+      "number": "TG24/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452040_200w.jpg",
+      "regular_price": 1.29,
+      "variants": {
+        "Holofoil": 1.29
+      }
+    },
+    {
+      "id": 452042,
+      "name": "Judge",
+      "number": "TG25/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452042_200w.jpg",
+      "regular_price": 9.16,
+      "variants": {
+        "Holofoil": 9.16
+      }
+    },
+    {
+      "id": 452044,
+      "name": "Professor Burnet",
+      "number": "TG26/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452044_200w.jpg",
+      "regular_price": 4.3,
+      "variants": {
+        "Holofoil": 4.3
+      }
+    },
+    {
+      "id": 452045,
+      "name": "Raihan",
+      "number": "TG27/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452045_200w.jpg",
+      "regular_price": 2.76,
+      "variants": {
+        "Holofoil": 2.76
+      }
+    },
+    {
+      "id": 452047,
+      "name": "Sordward & Shielbert",
+      "number": "TG28/TG30",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452047_200w.jpg",
+      "regular_price": 1.43,
+      "variants": {
+        "Holofoil": 1.43
+      }
+    },
+    {
+      "id": 452048,
+      "name": "Rayquaza VMAX (Secret)",
+      "number": "TG29/TG30",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452048_200w.jpg",
+      "regular_price": 28.21,
+      "variants": {
+        "Holofoil": 28.21
+      }
+    },
+    {
+      "id": 452049,
+      "name": "Duraludon VMAX (Secret)",
+      "number": "TG30/TG30",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/452049_200w.jpg",
+      "regular_price": 3.24,
+      "variants": {
+        "Holofoil": 3.24
+      }
+    }
+  ]
+}

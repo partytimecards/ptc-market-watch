@@ -1,0 +1,210 @@
+{
+  "set_id": 1447,
+  "set_name": "POP Series 2",
+  "cards": [
+    {
+      "id": 84031,
+      "name": "Bulbasaur",
+      "number": "012/17",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84031_200w.jpg",
+      "regular_price": 49.32,
+      "variants": {
+        "Normal": 49.32
+      }
+    },
+    {
+      "id": 84072,
+      "name": "Cacnea",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84072_200w.jpg",
+      "regular_price": 1.26,
+      "variants": {
+        "Normal": 1.26
+      }
+    },
+    {
+      "id": 84151,
+      "name": "Celebi ex (Non-Holo)",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84151_200w.jpg",
+      "regular_price": 136.38,
+      "variants": {
+        "Normal": 136.38
+      }
+    },
+    {
+      "id": 85271,
+      "name": "Entei",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85271_200w.jpg",
+      "regular_price": 49.0,
+      "variants": {
+        "Normal": 49.0,
+        "Holofoil": 60.39
+      }
+    },
+    {
+      "id": 86298,
+      "name": "Ivysaur",
+      "number": "007/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86298_200w.jpg",
+      "regular_price": 55.9,
+      "variants": {
+        "Normal": 55.9
+      }
+    },
+    {
+      "id": 86934,
+      "name": "Luvdisc",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86934_200w.jpg",
+      "regular_price": 3.34,
+      "variants": {
+        "Normal": 3.34
+      }
+    },
+    {
+      "id": 87586,
+      "name": "Mr. Briney's Compassion",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87586_200w.jpg",
+      "regular_price": 15.59,
+      "variants": {
+        "Normal": 15.59
+      }
+    },
+    {
+      "id": 87636,
+      "name": "Multi Technical Machine 01",
+      "number": "009/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87636_200w.jpg",
+      "regular_price": 3.77,
+      "variants": {
+        "Normal": 3.77
+      }
+    },
+    {
+      "id": 88000,
+      "name": "Phanpy",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88000_200w.jpg",
+      "regular_price": 19.36,
+      "variants": {
+        "Normal": 19.36
+      }
+    },
+    {
+      "id": 88032,
+      "name": "Pidgeot",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88032_200w.jpg",
+      "regular_price": 17.34,
+      "variants": {
+        "Normal": 17.34,
+        "Holofoil": 10.79
+      }
+    },
+    {
+      "id": 88081,
+      "name": "Pikachu",
+      "number": "016/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88081_200w.jpg",
+      "regular_price": 63.77,
+      "variants": {
+        "Normal": 63.77
+      }
+    },
+    {
+      "id": 88231,
+      "name": "Pokemon Park",
+      "number": "010/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88231_200w.jpg",
+      "regular_price": 49.66,
+      "variants": {
+        "Normal": 49.66
+      }
+    },
+    {
+      "id": 88533,
+      "name": "Raikou",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88533_200w.jpg",
+      "regular_price": 31.47,
+      "variants": {
+        "Normal": 31.47,
+        "Holofoil": 51.24
+      }
+    },
+    {
+      "id": 89602,
+      "name": "Suicune",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89602_200w.jpg",
+      "regular_price": 48.51,
+      "variants": {
+        "Normal": 48.51,
+        "Holofoil": 48.95
+      }
+    },
+    {
+      "id": 89762,
+      "name": "Tauros",
+      "number": "005/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89762_200w.jpg",
+      "regular_price": 4.8,
+      "variants": {
+        "Normal": 4.8,
+        "Holofoil": 7.03
+      }
+    },
+    {
+      "id": 90084,
+      "name": "TV Reporter",
+      "number": "011/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90084_200w.jpg",
+      "regular_price": 8.21,
+      "variants": {
+        "Normal": 8.21
+      }
+    },
+    {
+      "id": 90317,
+      "name": "Venusaur",
+      "number": "006/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90317_200w.jpg",
+      "regular_price": 27.38,
+      "variants": {
+        "Normal": 27.38,
+        "Holofoil": 33.84
+      }
+    },
+    {
+      "id": 97808,
+      "name": "Celebi ex (Holo)",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97808_200w.jpg",
+      "regular_price": 181.18,
+      "variants": {
+        "Holofoil": 181.18
+      }
+    }
+  ]
+}

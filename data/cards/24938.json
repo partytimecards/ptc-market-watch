@@ -1,0 +1,171 @@
+{
+  "set_id": 24938,
+  "set_name": "McDonald's Promos 2026",
+  "cards": [
+    {
+      "id": 730416,
+      "name": "Decidueye",
+      "number": "001/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730416_200w.jpg",
+      "regular_price": 0.33,
+      "variants": {
+        "Normal": 0.33
+      }
+    },
+    {
+      "id": 730417,
+      "name": "Chandelure",
+      "number": "002/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730417_200w.jpg",
+      "regular_price": 0.55,
+      "variants": {
+        "Holofoil": 0.55
+      }
+    },
+    {
+      "id": 730418,
+      "name": "Palafin",
+      "number": "003/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730418_200w.jpg",
+      "regular_price": 0.45,
+      "variants": {
+        "Holofoil": 0.45
+      }
+    },
+    {
+      "id": 730419,
+      "name": "Pikachu",
+      "number": "004/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730419_200w.jpg",
+      "regular_price": 3.6,
+      "variants": {
+        "Holofoil": 3.6
+      }
+    },
+    {
+      "id": 730420,
+      "name": "Mimikyu",
+      "number": "005/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730420_200w.jpg",
+      "regular_price": 5.27,
+      "variants": {
+        "Holofoil": 5.27
+      }
+    },
+    {
+      "id": 730421,
+      "name": "Lucario",
+      "number": "006/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730421_200w.jpg",
+      "regular_price": 0.8,
+      "variants": {
+        "Holofoil": 0.8
+      }
+    },
+    {
+      "id": 730422,
+      "name": "Hawlucha",
+      "number": "007/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730422_200w.jpg",
+      "regular_price": 0.57,
+      "variants": {
+        "Normal": 0.57
+      }
+    },
+    {
+      "id": 730423,
+      "name": "Tyranitar",
+      "number": "008/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730423_200w.jpg",
+      "regular_price": 1.21,
+      "variants": {
+        "Holofoil": 1.21
+      }
+    },
+    {
+      "id": 730424,
+      "name": "Absol",
+      "number": "009/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730424_200w.jpg",
+      "regular_price": 0.79,
+      "variants": {
+        "Normal": 0.79
+      }
+    },
+    {
+      "id": 730426,
+      "name": "Zoroark",
+      "number": "010/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730426_200w.jpg",
+      "regular_price": 0.47,
+      "variants": {
+        "Normal": 0.47
+      }
+    },
+    {
+      "id": 730427,
+      "name": "Metagross",
+      "number": "011/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730427_200w.jpg",
+      "regular_price": 0.48,
+      "variants": {
+        "Normal": 0.48
+      }
+    },
+    {
+      "id": 730429,
+      "name": "Jirachi",
+      "number": "012/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730429_200w.jpg",
+      "regular_price": 2.1,
+      "variants": {
+        "Holofoil": 2.1
+      }
+    },
+    {
+      "id": 730430,
+      "name": "Eevee",
+      "number": "013/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730430_200w.jpg",
+      "regular_price": 2.15,
+      "variants": {
+        "Normal": 2.15
+      }
+    },
+    {
+      "id": 730431,
+      "name": "Snorlax",
+      "number": "014/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730431_200w.jpg",
+      "regular_price": 1.57,
+      "variants": {
+        "Normal": 1.57
+      }
+    },
+    {
+      "id": 730432,
+      "name": "Wooloo",
+      "number": "015/015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/730432_200w.jpg",
+      "regular_price": 0.78,
+      "variants": {
+        "Normal": 0.78
+      }
+    }
+  ]
+}

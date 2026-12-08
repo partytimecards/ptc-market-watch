@@ -1,0 +1,412 @@
+{
+  "set_id": 1453,
+  "set_name": "HGSS Promos",
+  "cards": [
+    {
+      "id": 84368,
+      "name": "Cleffa - HGSS12",
+      "number": "HGSS12",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84368_200w.jpg",
+      "regular_price": 40.82,
+      "variants": {
+        "Holofoil": 40.82
+      }
+    },
+    {
+      "id": 85273,
+      "name": "Entei - HGSS20",
+      "number": "HGSS20",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85273_200w.jpg",
+      "regular_price": 94.21,
+      "variants": {
+        "Holofoil": 94.21
+      }
+    },
+    {
+      "id": 85421,
+      "name": "Feraligatr (Prime) - HGSS07",
+      "number": "HGSS07",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85421_200w.jpg",
+      "regular_price": 82.83,
+      "variants": {
+        "Holofoil": 82.83
+      }
+    },
+    {
+      "id": 86097,
+      "name": "Hitmonchan - HGSS24",
+      "number": "HGSS24",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86097_200w.jpg",
+      "regular_price": 20.38,
+      "variants": {
+        "Holofoil": 20.38
+      }
+    },
+    {
+      "id": 86109,
+      "name": "Hitmonlee - HGSS25",
+      "number": "HGSS25",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86109_200w.jpg",
+      "regular_price": 25.16,
+      "variants": {
+        "Holofoil": 25.16
+      }
+    },
+    {
+      "id": 86125,
+      "name": "Ho-Oh - HGSS01",
+      "number": "HGSS01",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86125_200w.jpg",
+      "regular_price": 148.65,
+      "variants": {
+        "Holofoil": 148.65
+      }
+    },
+    {
+      "id": 86174,
+      "name": "Hoothoot - HGSS05",
+      "number": "HGSS05",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86174_200w.jpg",
+      "regular_price": 16.77,
+      "variants": {
+        "Holofoil": 16.77
+      }
+    },
+    {
+      "id": 86621,
+      "name": "Lapras - HGSS14",
+      "number": "HGSS14",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86621_200w.jpg",
+      "regular_price": 31.65,
+      "variants": {
+        "Holofoil": 31.65
+      }
+    },
+    {
+      "id": 86653,
+      "name": "Latias - HGSS10 (Cosmos Holo)",
+      "number": "HGSS10",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86653_200w.jpg",
+      "regular_price": 70.77,
+      "variants": {
+        "Holofoil": 70.77
+      }
+    },
+    {
+      "id": 86667,
+      "name": "Latios - HGSS11 (Cosmos Holo)",
+      "number": "HGSS11",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86667_200w.jpg",
+      "regular_price": 129.67,
+      "variants": {
+        "Holofoil": 129.67
+      }
+    },
+    {
+      "id": 86909,
+      "name": "Lugia - HGSS02",
+      "number": "HGSS02",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86909_200w.jpg",
+      "regular_price": 485.99,
+      "variants": {
+        "Holofoil": 485.99
+      }
+    },
+    {
+      "id": 87295,
+      "name": "Meganium (Prime) - HGSS08",
+      "number": "HGSS08",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87295_200w.jpg",
+      "regular_price": 75.0,
+      "variants": {
+        "Holofoil": 75.0
+      }
+    },
+    {
+      "id": 87492,
+      "name": "Minun - HGSS17",
+      "number": "HGSS17",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87492_200w.jpg",
+      "regular_price": 103.29,
+      "variants": {
+        "Holofoil": 103.29
+      }
+    },
+    {
+      "id": 87795,
+      "name": "Noctowl - HGSS06",
+      "number": "HGSS06",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87795_200w.jpg",
+      "regular_price": 12.94,
+      "variants": {
+        "Holofoil": 12.94
+      }
+    },
+    {
+      "id": 88098,
+      "name": "Pikachu - HGSS03",
+      "number": "HGSS03",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88098_200w.jpg",
+      "regular_price": 56.18,
+      "variants": {
+        "Holofoil": 56.18
+      }
+    },
+    {
+      "id": 88172,
+      "name": "Plusle - HGSS16",
+      "number": "HGSS16",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88172_200w.jpg",
+      "regular_price": 53.24,
+      "variants": {
+        "Holofoil": 53.24
+      }
+    },
+    {
+      "id": 88313,
+      "name": "Porygon - HGSS22",
+      "number": "HGSS22",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88313_200w.jpg",
+      "regular_price": 22.6,
+      "variants": {
+        "Holofoil": 22.6
+      }
+    },
+    {
+      "id": 88328,
+      "name": "Porygon2 - HGSS23",
+      "number": "HGSS23",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88328_200w.jpg",
+      "regular_price": 21.45,
+      "variants": {
+        "Holofoil": 21.45
+      }
+    },
+    {
+      "id": 88535,
+      "name": "Raikou - HGSS19",
+      "number": "HGSS19",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88535_200w.jpg",
+      "regular_price": 57.61,
+      "variants": {
+        "Holofoil": 57.61
+      }
+    },
+    {
+      "id": 89193,
+      "name": "Shuckle - HGSS15",
+      "number": "HGSS15",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89193_200w.jpg",
+      "regular_price": 42.89,
+      "variants": {
+        "Holofoil": 42.89
+      }
+    },
+    {
+      "id": 89364,
+      "name": "Smoochum - HGSS13",
+      "number": "HGSS13",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89364_200w.jpg",
+      "regular_price": 35.64,
+      "variants": {
+        "Holofoil": 35.64
+      }
+    },
+    {
+      "id": 89605,
+      "name": "Suicune - HGSS21",
+      "number": "HGSS21",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89605_200w.jpg",
+      "regular_price": 73.54,
+      "variants": {
+        "Holofoil": 73.54
+      }
+    },
+    {
+      "id": 90052,
+      "name": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Participation]",
+      "number": "HGSS18",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90052_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 90108,
+      "name": "Typhlosion (Prime) - HGSS09",
+      "number": "HGSS09",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90108_200w.jpg",
+      "regular_price": 152.33,
+      "variants": {
+        "Holofoil": 152.33
+      }
+    },
+    {
+      "id": 90622,
+      "name": "Wobbuffet - HGSS04",
+      "number": "HGSS04",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90622_200w.jpg",
+      "regular_price": 16.65,
+      "variants": {
+        "Holofoil": 16.65
+      }
+    },
+    {
+      "id": 97699,
+      "name": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Top 32]",
+      "number": "HGSS18",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97699_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 97700,
+      "name": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Top 16]",
+      "number": "HGSS18",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97700_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 97701,
+      "name": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Quarter-Finalist]",
+      "number": "HGSS18",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97701_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 97702,
+      "name": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Semi-Finalist]",
+      "number": "HGSS18",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97702_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 97703,
+      "name": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Staff]",
+      "number": "HGSS18",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97703_200w.jpg",
+      "regular_price": 1400.0,
+      "variants": {
+        "Normal": 1400.0
+      }
+    },
+    {
+      "id": 97704,
+      "name": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Finalist]",
+      "number": "HGSS18",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97704_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 97705,
+      "name": "Latias - HGSS10 (Cracked Ice Holo)",
+      "number": "HGSS10",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97705_200w.jpg",
+      "regular_price": 461.41,
+      "variants": {
+        "Holofoil": 461.41
+      }
+    },
+    {
+      "id": 97706,
+      "name": "Latios - HGSS11 (Cracked Ice Holo)",
+      "number": "HGSS11",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/97706_200w.jpg",
+      "regular_price": 544.42,
+      "variants": {
+        "Holofoil": 544.42
+      }
+    },
+    {
+      "id": 211517,
+      "name": "Blastoise - 13/95 (Prerelease)",
+      "number": "13/95",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211517_200w.jpg",
+      "regular_price": 159.99,
+      "variants": {
+        "Holofoil": 159.99
+      }
+    },
+    {
+      "id": 211518,
+      "name": "Blastoise - 13/95 (Prerelease) [Staff]",
+      "number": "13/95",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211518_200w.jpg",
+      "regular_price": 950.0,
+      "variants": {
+        "Holofoil": 950.0
+      }
+    },
+    {
+      "id": 221177,
+      "name": "Leafeon - 17/90 (Prerelease)",
+      "number": "17/90",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/221177_200w.jpg",
+      "regular_price": 149.99,
+      "variants": {
+        "Holofoil": 149.99
+      }
+    },
+    {
+      "id": 224195,
+      "name": "Electivire - 20/102 (Prerelease)",
+      "number": "20/102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/224195_200w.jpg",
+      "regular_price": 57.62,
+      "variants": {
+        "Holofoil": 57.62
+      }
+    },
+    {
+      "id": 224196,
+      "name": "Electivire - 20/102 (Prerelease) [Staff]",
+      "number": "20/102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/224196_200w.jpg",
+      "regular_price": 164.33,
+      "variants": {
+        "Holofoil": 164.33
+      }
+    }
+  ]
+}

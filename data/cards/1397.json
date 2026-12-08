@@ -1,0 +1,2188 @@
+{
+  "set_id": 1397,
+  "set_name": "Aquapolis",
+  "cards": [
+    {
+      "id": 83487,
+      "name": "Aipom",
+      "number": "067/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83487_200w.jpg",
+      "regular_price": 8.83,
+      "variants": {
+        "Normal": 8.83,
+        "Reverse Holofoil": 70.0
+      }
+    },
+    {
+      "id": 83536,
+      "name": "Ampharos",
+      "number": "001/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83536_200w.jpg",
+      "regular_price": 30.84,
+      "variants": {
+        "Normal": 30.84,
+        "Reverse Holofoil": 99.99
+      }
+    },
+    {
+      "id": 83537,
+      "name": "Ampharos (H1)",
+      "number": "H01/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83537_200w.jpg",
+      "regular_price": 405.0,
+      "variants": {
+        "Holofoil": 405.0
+      }
+    },
+    {
+      "id": 83563,
+      "name": "Apricorn Forest",
+      "number": "118/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83563_200w.jpg",
+      "regular_price": 8.87,
+      "variants": {
+        "Normal": 8.87,
+        "Reverse Holofoil": 22.92
+      }
+    },
+    {
+      "id": 83575,
+      "name": "Arcanine",
+      "number": "002/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83575_200w.jpg",
+      "regular_price": 147.32,
+      "variants": {
+        "Normal": 147.32,
+        "Reverse Holofoil": 179.99
+      }
+    },
+    {
+      "id": 83576,
+      "name": "Arcanine (H2)",
+      "number": "H02/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83576_200w.jpg",
+      "regular_price": 385.0,
+      "variants": {
+        "Holofoil": 385.0
+      }
+    },
+    {
+      "id": 83613,
+      "name": "Ariados",
+      "number": "003/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83613_200w.jpg",
+      "regular_price": 12.94,
+      "variants": {
+        "Normal": 12.94,
+        "Reverse Holofoil": 33.52
+      }
+    },
+    {
+      "id": 83614,
+      "name": "Ariados (H3)",
+      "number": "H03/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83614_200w.jpg",
+      "regular_price": 79.48,
+      "variants": {
+        "Holofoil": 79.48
+      }
+    },
+    {
+      "id": 83680,
+      "name": "Azumarill",
+      "number": "004/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83680_200w.jpg",
+      "regular_price": 36.41,
+      "variants": {
+        "Normal": 36.41,
+        "Reverse Holofoil": 99.99
+      }
+    },
+    {
+      "id": 83681,
+      "name": "Azumarill (H4)",
+      "number": "H04/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83681_200w.jpg",
+      "regular_price": 144.99,
+      "variants": {
+        "Holofoil": 144.99
+      }
+    },
+    {
+      "id": 83796,
+      "name": "Bellossom",
+      "number": "005/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83796_200w.jpg",
+      "regular_price": 27.75,
+      "variants": {
+        "Normal": 27.75,
+        "Reverse Holofoil": 50.99
+      }
+    },
+    {
+      "id": 83797,
+      "name": "Bellossom (H5)",
+      "number": "H05/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83797_200w.jpg",
+      "regular_price": 139.99,
+      "variants": {
+        "Holofoil": 139.99
+      }
+    },
+    {
+      "id": 83804,
+      "name": "Bellsprout (45)",
+      "number": "045/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83804_200w.jpg",
+      "regular_price": 19.8,
+      "variants": {
+        "Normal": 19.8,
+        "Reverse Holofoil": 124.5
+      }
+    },
+    {
+      "id": 83806,
+      "name": "Bellsprout (68)",
+      "number": "068/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83806_200w.jpg",
+      "regular_price": 12.4,
+      "variants": {
+        "Normal": 12.4,
+        "Reverse Holofoil": 48.82
+      }
+    },
+    {
+      "id": 83919,
+      "name": "Blissey",
+      "number": "006/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83919_200w.jpg",
+      "regular_price": 15.66,
+      "variants": {
+        "Normal": 15.66,
+        "Reverse Holofoil": 49.99
+      }
+    },
+    {
+      "id": 83920,
+      "name": "Blissey (H6)",
+      "number": "H06/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83920_200w.jpg",
+      "regular_price": 138.75,
+      "variants": {
+        "Holofoil": 138.75
+      }
+    },
+    {
+      "id": 83937,
+      "name": "Boost Energy",
+      "number": "145/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83937_200w.jpg",
+      "regular_price": 7.55,
+      "variants": {
+        "Normal": 7.55,
+        "Reverse Holofoil": 10.83
+      }
+    },
+    {
+      "id": 84171,
+      "name": "Chansey",
+      "number": "069/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84171_200w.jpg",
+      "regular_price": 7.96,
+      "variants": {
+        "Normal": 7.96,
+        "Reverse Holofoil": 79.99
+      }
+    },
+    {
+      "id": 84301,
+      "name": "Chinchou (70)",
+      "number": "070/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84301_200w.jpg",
+      "regular_price": 15.1,
+      "variants": {
+        "Normal": 15.1,
+        "Reverse Holofoil": 64.99
+      }
+    },
+    {
+      "id": 84302,
+      "name": "Chinchou (71)",
+      "number": "071/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84302_200w.jpg",
+      "regular_price": 5.35,
+      "variants": {
+        "Normal": 5.35,
+        "Reverse Holofoil": 44.5
+      }
+    },
+    {
+      "id": 84518,
+      "name": "Crystal Energy",
+      "number": "146/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84518_200w.jpg",
+      "regular_price": 5.82,
+      "variants": {
+        "Normal": 5.82,
+        "Reverse Holofoil": 13.75
+      }
+    },
+    {
+      "id": 84528,
+      "name": "Cubone",
+      "number": "072/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84528_200w.jpg",
+      "regular_price": 36.09,
+      "variants": {
+        "Normal": 36.09,
+        "Reverse Holofoil": 199.99
+      }
+    },
+    {
+      "id": 84675,
+      "name": "Darkness Cube 01",
+      "number": "119/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84675_200w.jpg",
+      "regular_price": 1.7,
+      "variants": {
+        "Normal": 1.7,
+        "Reverse Holofoil": 5.72
+      }
+    },
+    {
+      "id": 84696,
+      "name": "Darkness Energy",
+      "number": "142/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84696_200w.jpg",
+      "regular_price": 10.41,
+      "variants": {
+        "Normal": 10.41,
+        "Reverse Holofoil": 11.75
+      }
+    },
+    {
+      "id": 84848,
+      "name": "Dodrio",
+      "number": "046/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84848_200w.jpg",
+      "regular_price": 15.08,
+      "variants": {
+        "Normal": 15.08,
+        "Reverse Holofoil": 59.0
+      }
+    },
+    {
+      "id": 84859,
+      "name": "Doduo",
+      "number": "073/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84859_200w.jpg",
+      "regular_price": 6.04,
+      "variants": {
+        "Normal": 6.04,
+        "Reverse Holofoil": 18.87
+      }
+    },
+    {
+      "id": 84870,
+      "name": "Donphan",
+      "number": "007/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84870_200w.jpg",
+      "regular_price": 28.23,
+      "variants": {
+        "Normal": 28.23,
+        "Reverse Holofoil": 45.79
+      }
+    },
+    {
+      "id": 84971,
+      "name": "Drowzee (74a)",
+      "number": "074a/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84971_200w.jpg",
+      "regular_price": 6.71,
+      "variants": {
+        "Normal": 6.71,
+        "Reverse Holofoil": 99.98
+      }
+    },
+    {
+      "id": 84972,
+      "name": "Drowzee (74b)",
+      "number": "074b/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84972_200w.jpg",
+      "regular_price": 8.84,
+      "variants": {
+        "Normal": 8.84,
+        "Reverse Holofoil": 135.0
+      }
+    },
+    {
+      "id": 85080,
+      "name": "Eevee",
+      "number": "075/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85080_200w.jpg",
+      "regular_price": 63.79,
+      "variants": {
+        "Normal": 63.79,
+        "Reverse Holofoil": 240.0
+      }
+    },
+    {
+      "id": 85147,
+      "name": "Electrode (H7)",
+      "number": "H07/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85147_200w.jpg",
+      "regular_price": 168.77,
+      "variants": {
+        "Holofoil": 168.77
+      }
+    },
+    {
+      "id": 85148,
+      "name": "Electrode",
+      "number": "008/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85148_200w.jpg",
+      "regular_price": 16.87,
+      "variants": {
+        "Normal": 16.87,
+        "Reverse Holofoil": 49.99
+      }
+    },
+    {
+      "id": 85167,
+      "name": "Elekid",
+      "number": "009/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85167_200w.jpg",
+      "regular_price": 29.32,
+      "variants": {
+        "Normal": 29.32,
+        "Reverse Holofoil": 80.0
+      }
+    },
+    {
+      "id": 85253,
+      "name": "Energy Switch",
+      "number": "120/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85253_200w.jpg",
+      "regular_price": 34.18,
+      "variants": {
+        "Normal": 34.18,
+        "Reverse Holofoil": 150.0
+      }
+    },
+    {
+      "id": 85267,
+      "name": "Entei (H8)",
+      "number": "H08/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85267_200w.jpg",
+      "regular_price": 285.04,
+      "variants": {
+        "Holofoil": 285.04
+      }
+    },
+    {
+      "id": 85268,
+      "name": "Entei",
+      "number": "010/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85268_200w.jpg",
+      "regular_price": 59.98,
+      "variants": {
+        "Normal": 59.98,
+        "Reverse Holofoil": 117.5
+      }
+    },
+    {
+      "id": 85317,
+      "name": "Espeon (H9)",
+      "number": "H09/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85317_200w.jpg",
+      "regular_price": 675.0,
+      "variants": {
+        "Holofoil": 675.0
+      }
+    },
+    {
+      "id": 85318,
+      "name": "Espeon",
+      "number": "011/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85318_200w.jpg",
+      "regular_price": 169.04,
+      "variants": {
+        "Normal": 169.04,
+        "Reverse Holofoil": 159.98
+      }
+    },
+    {
+      "id": 85344,
+      "name": "Exeggcute (76)",
+      "number": "076/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85344_200w.jpg",
+      "regular_price": 2.54,
+      "variants": {
+        "Normal": 2.54,
+        "Reverse Holofoil": 49.5
+      }
+    },
+    {
+      "id": 85345,
+      "name": "Exeggcute (77)",
+      "number": "077/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85345_200w.jpg",
+      "regular_price": 8.03,
+      "variants": {
+        "Normal": 8.03,
+        "Reverse Holofoil": 129.98
+      }
+    },
+    {
+      "id": 85353,
+      "name": "Exeggutor (H10)",
+      "number": "H10/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85353_200w.jpg",
+      "regular_price": 137.92,
+      "variants": {
+        "Holofoil": 137.92
+      }
+    },
+    {
+      "id": 85354,
+      "name": "Exeggutor (12)",
+      "number": "012/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85354_200w.jpg",
+      "regular_price": 9.81,
+      "variants": {
+        "Normal": 9.81,
+        "Reverse Holofoil": 89.99
+      }
+    },
+    {
+      "id": 85356,
+      "name": "Exeggutor (13)",
+      "number": "013/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85356_200w.jpg",
+      "regular_price": 38.41,
+      "variants": {
+        "Normal": 38.41,
+        "Reverse Holofoil": 211.63
+      }
+    },
+    {
+      "id": 85451,
+      "name": "Fire Cube 01",
+      "number": "122/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85451_200w.jpg",
+      "regular_price": 2.08,
+      "variants": {
+        "Normal": 2.08,
+        "Reverse Holofoil": 5.95
+      }
+    },
+    {
+      "id": 85477,
+      "name": "Flaaffy",
+      "number": "047/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85477_200w.jpg",
+      "regular_price": 16.25,
+      "variants": {
+        "Normal": 16.25,
+        "Reverse Holofoil": 34.43
+      }
+    },
+    {
+      "id": 85541,
+      "name": "Forest Guardian",
+      "number": "123/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85541_200w.jpg",
+      "regular_price": 1.33,
+      "variants": {
+        "Normal": 1.33,
+        "Reverse Holofoil": 29.32
+      }
+    },
+    {
+      "id": 85590,
+      "name": "Furret",
+      "number": "048/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85590_200w.jpg",
+      "regular_price": 72.69,
+      "variants": {
+        "Normal": 72.69,
+        "Reverse Holofoil": 324.99
+      }
+    },
+    {
+      "id": 85780,
+      "name": "Gloom",
+      "number": "049/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85780_200w.jpg",
+      "regular_price": 43.24,
+      "variants": {
+        "Normal": 43.24,
+        "Reverse Holofoil": 57.52
+      }
+    },
+    {
+      "id": 85804,
+      "name": "Goldeen",
+      "number": "078/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85804_200w.jpg",
+      "regular_price": 7.27,
+      "variants": {
+        "Normal": 7.27,
+        "Reverse Holofoil": 25.47
+      }
+    },
+    {
+      "id": 85813,
+      "name": "Golduck (50a)",
+      "number": "050a/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85813_200w.jpg",
+      "regular_price": 22.27,
+      "variants": {
+        "Normal": 22.27,
+        "Reverse Holofoil": 59.99
+      }
+    },
+    {
+      "id": 85814,
+      "name": "Golduck (50b)",
+      "number": "050b/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85814_200w.jpg",
+      "regular_price": 20.59,
+      "variants": {
+        "Normal": 20.59,
+        "Reverse Holofoil": 46.78
+      }
+    },
+    {
+      "id": 85868,
+      "name": "Grass Cube 01",
+      "number": "124/127",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85868_200w.jpg",
+      "regular_price": 2.87,
+      "variants": {
+        "Normal": 2.87,
+        "Reverse Holofoil": 7.19
+      }
+    },
+    {
+      "id": 85907,
+      "name": "Grimer",
+      "number": "079/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85907_200w.jpg",
+      "regular_price": 30.43,
+      "variants": {
+        "Normal": 30.43,
+        "Reverse Holofoil": 159.99
+      }
+    },
+    {
+      "id": 85949,
+      "name": "Growlithe (51)",
+      "number": "051/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85949_200w.jpg",
+      "regular_price": 67.02,
+      "variants": {
+        "Normal": 67.02,
+        "Reverse Holofoil": 90.0
+      }
+    },
+    {
+      "id": 85953,
+      "name": "Growlithe (80)",
+      "number": "080/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85953_200w.jpg",
+      "regular_price": 33.6,
+      "variants": {
+        "Normal": 33.6,
+        "Reverse Holofoil": 46.71
+      }
+    },
+    {
+      "id": 86040,
+      "name": "Healing Berry",
+      "number": "125/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86040_200w.jpg",
+      "regular_price": 3.16,
+      "variants": {
+        "Normal": 3.16,
+        "Reverse Holofoil": 6.11
+      }
+    },
+    {
+      "id": 86091,
+      "name": "Hitmonchan",
+      "number": "081/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86091_200w.jpg",
+      "regular_price": 26.33,
+      "variants": {
+        "Normal": 26.33,
+        "Reverse Holofoil": 32.44
+      }
+    },
+    {
+      "id": 86113,
+      "name": "Hitmontop",
+      "number": "082/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86113_200w.jpg",
+      "regular_price": 12.72,
+      "variants": {
+        "Normal": 12.72,
+        "Reverse Holofoil": 25.0
+      }
+    },
+    {
+      "id": 86178,
+      "name": "Hoppip",
+      "number": "083/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86178_200w.jpg",
+      "regular_price": 12.11,
+      "variants": {
+        "Normal": 12.11,
+        "Reverse Holofoil": 79.99
+      }
+    },
+    {
+      "id": 86186,
+      "name": "Horsea (84)",
+      "number": "084/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86186_200w.jpg",
+      "regular_price": 9.72,
+      "variants": {
+        "Normal": 9.72,
+        "Reverse Holofoil": 51.75
+      }
+    },
+    {
+      "id": 86187,
+      "name": "Horsea (85)",
+      "number": "085/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86187_200w.jpg",
+      "regular_price": 10.27,
+      "variants": {
+        "Normal": 10.27,
+        "Reverse Holofoil": 129.99
+      }
+    },
+    {
+      "id": 86199,
+      "name": "Houndoom (H11)",
+      "number": "H11/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86199_200w.jpg",
+      "regular_price": 1571.99,
+      "variants": {
+        "Holofoil": 1571.99
+      }
+    },
+    {
+      "id": 86202,
+      "name": "Houndoom (14)",
+      "number": "014/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86202_200w.jpg",
+      "regular_price": 67.44,
+      "variants": {
+        "Normal": 67.44,
+        "Reverse Holofoil": 150.0
+      }
+    },
+    {
+      "id": 86203,
+      "name": "Houndoom (15)",
+      "number": "015/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86203_200w.jpg",
+      "regular_price": 99.77,
+      "variants": {
+        "Normal": 99.77,
+        "Reverse Holofoil": 145.33
+      }
+    },
+    {
+      "id": 86221,
+      "name": "Houndour (86)",
+      "number": "086/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86221_200w.jpg",
+      "regular_price": 8.59,
+      "variants": {
+        "Normal": 8.59,
+        "Reverse Holofoil": 79.99
+      }
+    },
+    {
+      "id": 86222,
+      "name": "Houndour (87)",
+      "number": "087/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86222_200w.jpg",
+      "regular_price": 17.32,
+      "variants": {
+        "Normal": 17.32,
+        "Reverse Holofoil": 80.0
+      }
+    },
+    {
+      "id": 86248,
+      "name": "Hypno (H12)",
+      "number": "H12/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86248_200w.jpg",
+      "regular_price": 252.5,
+      "variants": {
+        "Holofoil": 252.5
+      }
+    },
+    {
+      "id": 86249,
+      "name": "Hypno",
+      "number": "016/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86249_200w.jpg",
+      "regular_price": 42.85,
+      "variants": {
+        "Normal": 42.85,
+        "Reverse Holofoil": 42.83
+      }
+    },
+    {
+      "id": 86360,
+      "name": "Juggler",
+      "number": "126/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86360_200w.jpg",
+      "regular_price": 1.41,
+      "variants": {
+        "Normal": 1.41,
+        "Reverse Holofoil": 11.2
+      }
+    },
+    {
+      "id": 86363,
+      "name": "Jumpluff (H13)",
+      "number": "H13/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86363_200w.jpg",
+      "regular_price": 167.47,
+      "variants": {
+        "Holofoil": 167.47
+      }
+    },
+    {
+      "id": 86364,
+      "name": "Jumpluff",
+      "number": "017/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86364_200w.jpg",
+      "regular_price": 31.8,
+      "variants": {
+        "Normal": 31.8,
+        "Reverse Holofoil": 39.26
+      }
+    },
+    {
+      "id": 86370,
+      "name": "Jynx",
+      "number": "018/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86370_200w.jpg",
+      "regular_price": 31.96,
+      "variants": {
+        "Normal": 31.96,
+        "Reverse Holofoil": 69.99
+      }
+    },
+    {
+      "id": 86420,
+      "name": "Kangaskhan",
+      "number": "088/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86420_200w.jpg",
+      "regular_price": 14.67,
+      "variants": {
+        "Normal": 14.67,
+        "Reverse Holofoil": 255.0
+      }
+    },
+    {
+      "id": 86441,
+      "name": "Kingdra (H14)",
+      "number": "H14/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86441_200w.jpg",
+      "regular_price": 149.99,
+      "variants": {
+        "Holofoil": 149.99
+      }
+    },
+    {
+      "id": 86443,
+      "name": "Kingdra (19)",
+      "number": "019/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86443_200w.jpg",
+      "regular_price": 18.87,
+      "variants": {
+        "Normal": 18.87,
+        "Reverse Holofoil": 119.99
+      }
+    },
+    {
+      "id": 86444,
+      "name": "Kingdra (148)",
+      "number": "148/147",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86444_200w.jpg",
+      "regular_price": 489.0,
+      "variants": {
+        "Holofoil": 489.0
+      }
+    },
+    {
+      "id": 86599,
+      "name": "Lanturn (H15)",
+      "number": "H15/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86599_200w.jpg",
+      "regular_price": 140.0,
+      "variants": {
+        "Holofoil": 140.0
+      }
+    },
+    {
+      "id": 86600,
+      "name": "Lanturn (20)",
+      "number": "020/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86600_200w.jpg",
+      "regular_price": 37.99,
+      "variants": {
+        "Normal": 37.99,
+        "Reverse Holofoil": 51.67
+      }
+    },
+    {
+      "id": 86601,
+      "name": "Lanturn (21)",
+      "number": "021/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86601_200w.jpg",
+      "regular_price": 35.0,
+      "variants": {
+        "Normal": 35.0,
+        "Reverse Holofoil": 49.99
+      }
+    },
+    {
+      "id": 86634,
+      "name": "Larvitar",
+      "number": "089/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86634_200w.jpg",
+      "regular_price": 10.13,
+      "variants": {
+        "Normal": 10.13,
+        "Reverse Holofoil": 31.96
+      }
+    },
+    {
+      "id": 86718,
+      "name": "Lickitung",
+      "number": "090/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86718_200w.jpg",
+      "regular_price": 34.93,
+      "variants": {
+        "Normal": 34.93,
+        "Reverse Holofoil": 109.08
+      }
+    },
+    {
+      "id": 86754,
+      "name": "Lightning Cube 01",
+      "number": "127/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86754_200w.jpg",
+      "regular_price": 1.73,
+      "variants": {
+        "Normal": 1.73,
+        "Reverse Holofoil": 7.0
+      }
+    },
+    {
+      "id": 86905,
+      "name": "Lugia",
+      "number": "149/147",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86905_200w.jpg",
+      "regular_price": 4500.0,
+      "variants": {
+        "Holofoil": 4500.0
+      }
+    },
+    {
+      "id": 87066,
+      "name": "Magnemite (52)",
+      "number": "052/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87066_200w.jpg",
+      "regular_price": 14.43,
+      "variants": {
+        "Normal": 14.43,
+        "Reverse Holofoil": 80.0
+      }
+    },
+    {
+      "id": 87071,
+      "name": "Magnemite (91)",
+      "number": "091/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87071_200w.jpg",
+      "regular_price": 6.34,
+      "variants": {
+        "Normal": 6.34,
+        "Reverse Holofoil": 50.25
+      }
+    },
+    {
+      "id": 87094,
+      "name": "Magneton (H16)",
+      "number": "H16/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87094_200w.jpg",
+      "regular_price": 135.0,
+      "variants": {
+        "Holofoil": 135.0
+      }
+    },
+    {
+      "id": 87097,
+      "name": "Magneton",
+      "number": "022/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87097_200w.jpg",
+      "regular_price": 26.04,
+      "variants": {
+        "Normal": 26.04,
+        "Reverse Holofoil": 16.5
+      }
+    },
+    {
+      "id": 87172,
+      "name": "Mankey",
+      "number": "092/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87172_200w.jpg",
+      "regular_price": 36.99,
+      "variants": {
+        "Normal": 36.99,
+        "Reverse Holofoil": 169.99
+      }
+    },
+    {
+      "id": 87195,
+      "name": "Mareep",
+      "number": "093/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87195_200w.jpg",
+      "regular_price": 12.07,
+      "variants": {
+        "Normal": 12.07,
+        "Reverse Holofoil": 68.83
+      }
+    },
+    {
+      "id": 87212,
+      "name": "Marill",
+      "number": "053/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87212_200w.jpg",
+      "regular_price": 36.94,
+      "variants": {
+        "Normal": 36.94,
+        "Reverse Holofoil": 40.5
+      }
+    },
+    {
+      "id": 87225,
+      "name": "Marowak",
+      "number": "054/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87225_200w.jpg",
+      "regular_price": 14.59,
+      "variants": {
+        "Normal": 14.59,
+        "Reverse Holofoil": 28.39
+      }
+    },
+    {
+      "id": 87307,
+      "name": "Memory Berry",
+      "number": "128/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87307_200w.jpg",
+      "regular_price": 2.37,
+      "variants": {
+        "Normal": 2.37,
+        "Reverse Holofoil": 8.3
+      }
+    },
+    {
+      "id": 87348,
+      "name": "Metal Cube 01",
+      "number": "129/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87348_200w.jpg",
+      "regular_price": 1.91,
+      "variants": {
+        "Normal": 1.91,
+        "Reverse Holofoil": 5.13
+      }
+    },
+    {
+      "id": 87369,
+      "name": "Metal Energy",
+      "number": "143/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87369_200w.jpg",
+      "regular_price": 8.35,
+      "variants": {
+        "Normal": 8.35,
+        "Reverse Holofoil": 11.0
+      }
+    },
+    {
+      "id": 87462,
+      "name": "Miltank",
+      "number": "094/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87462_200w.jpg",
+      "regular_price": 9.21,
+      "variants": {
+        "Normal": 9.21,
+        "Reverse Holofoil": 49.1
+      }
+    },
+    {
+      "id": 87590,
+      "name": "Mr. Mime (95a)",
+      "number": "095a/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87590_200w.jpg",
+      "regular_price": 10.45,
+      "variants": {
+        "Normal": 10.45,
+        "Reverse Holofoil": 38.45
+      }
+    },
+    {
+      "id": 87591,
+      "name": "Mr. Mime (95b)",
+      "number": "095b/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87591_200w.jpg",
+      "regular_price": 9.01,
+      "variants": {
+        "Normal": 9.01,
+        "Reverse Holofoil": 89.99
+      }
+    },
+    {
+      "id": 87619,
+      "name": "Muk (H17)",
+      "number": "H17/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87619_200w.jpg",
+      "regular_price": 269.5,
+      "variants": {
+        "Holofoil": 269.5
+      }
+    },
+    {
+      "id": 87620,
+      "name": "Muk",
+      "number": "023/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87620_200w.jpg",
+      "regular_price": 22.03,
+      "variants": {
+        "Normal": 22.03,
+        "Reverse Holofoil": 58.0
+      }
+    },
+    {
+      "id": 87692,
+      "name": "Nidoking (H18)",
+      "number": "H18/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87692_200w.jpg",
+      "regular_price": 230.98,
+      "variants": {
+        "Holofoil": 230.98
+      }
+    },
+    {
+      "id": 87693,
+      "name": "Nidoking (24)",
+      "number": "024/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87693_200w.jpg",
+      "regular_price": 17.31,
+      "variants": {
+        "Normal": 17.31,
+        "Reverse Holofoil": 42.32
+      }
+    },
+    {
+      "id": 87695,
+      "name": "Nidoking (150)",
+      "number": "150/147",
+      "rarity": "Secret Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87695_200w.jpg",
+      "regular_price": 554.97,
+      "variants": {
+        "Holofoil": 554.97
+      }
+    },
+    {
+      "id": 87725,
+      "name": "Nidoran M",
+      "number": "096/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87725_200w.jpg",
+      "regular_price": 14.2,
+      "variants": {
+        "Normal": 14.2,
+        "Reverse Holofoil": 59.0
+      }
+    },
+    {
+      "id": 87742,
+      "name": "Nidorino",
+      "number": "055/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87742_200w.jpg",
+      "regular_price": 7.36,
+      "variants": {
+        "Normal": 7.36,
+        "Reverse Holofoil": 51.57
+      }
+    },
+    {
+      "id": 87767,
+      "name": "Ninetales (H19)",
+      "number": "H19/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87767_200w.jpg",
+      "regular_price": 630.0,
+      "variants": {
+        "Holofoil": 630.0
+      }
+    },
+    {
+      "id": 87768,
+      "name": "Ninetales",
+      "number": "025/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87768_200w.jpg",
+      "regular_price": 49.44,
+      "variants": {
+        "Normal": 49.44,
+        "Reverse Holofoil": 109.99
+      }
+    },
+    {
+      "id": 87828,
+      "name": "Octillery (H20)",
+      "number": "H20/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87828_200w.jpg",
+      "regular_price": 160.99,
+      "variants": {
+        "Holofoil": 160.99
+      }
+    },
+    {
+      "id": 87829,
+      "name": "Octillery",
+      "number": "026/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87829_200w.jpg",
+      "regular_price": 13.27,
+      "variants": {
+        "Normal": 13.27,
+        "Reverse Holofoil": 52.99
+      }
+    },
+    {
+      "id": 87839,
+      "name": "Oddish",
+      "number": "097/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87839_200w.jpg",
+      "regular_price": 21.15,
+      "variants": {
+        "Normal": 21.15,
+        "Reverse Holofoil": 90.0
+      }
+    },
+    {
+      "id": 87878,
+      "name": "Onix",
+      "number": "098/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87878_200w.jpg",
+      "regular_price": 8.54,
+      "variants": {
+        "Normal": 8.54,
+        "Reverse Holofoil": 199.0
+      }
+    },
+    {
+      "id": 87949,
+      "name": "Paras",
+      "number": "099/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87949_200w.jpg",
+      "regular_price": 8.94,
+      "variants": {
+        "Normal": 8.94,
+        "Reverse Holofoil": 51.95
+      }
+    },
+    {
+      "id": 87954,
+      "name": "Parasect",
+      "number": "027/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87954_200w.jpg",
+      "regular_price": 15.13,
+      "variants": {
+        "Normal": 15.13,
+        "Reverse Holofoil": 47.86
+      }
+    },
+    {
+      "id": 87998,
+      "name": "Phanpy",
+      "number": "100/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87998_200w.jpg",
+      "regular_price": 14.99,
+      "variants": {
+        "Normal": 14.99,
+        "Reverse Holofoil": 59.98
+      }
+    },
+    {
+      "id": 88134,
+      "name": "Pinsir",
+      "number": "101/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88134_200w.jpg",
+      "regular_price": 7.88,
+      "variants": {
+        "Normal": 7.88,
+        "Reverse Holofoil": 49.13
+      }
+    },
+    {
+      "id": 88225,
+      "name": "Pokemon Fan Club",
+      "number": "130/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88225_200w.jpg",
+      "regular_price": 10.19,
+      "variants": {
+        "Normal": 10.19,
+        "Reverse Holofoil": 49.99
+      }
+    },
+    {
+      "id": 88230,
+      "name": "Pokemon Park",
+      "number": "131/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88230_200w.jpg",
+      "regular_price": 35.18,
+      "variants": {
+        "Normal": 35.18,
+        "Reverse Holofoil": 85.65
+      }
+    },
+    {
+      "id": 88283,
+      "name": "Ponyta",
+      "number": "102/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88283_200w.jpg",
+      "regular_price": 10.53,
+      "variants": {
+        "Normal": 10.53,
+        "Reverse Holofoil": 48.26
+      }
+    },
+    {
+      "id": 88306,
+      "name": "Porygon (103a)",
+      "number": "103a/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88306_200w.jpg",
+      "regular_price": 7.51,
+      "variants": {
+        "Normal": 7.51,
+        "Reverse Holofoil": 125.0
+      }
+    },
+    {
+      "id": 88307,
+      "name": "Porygon (103b)",
+      "number": "103b/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88307_200w.jpg",
+      "regular_price": 11.79,
+      "variants": {
+        "Normal": 11.79,
+        "Reverse Holofoil": 112.48
+      }
+    },
+    {
+      "id": 88323,
+      "name": "Porygon2",
+      "number": "028/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88323_200w.jpg",
+      "regular_price": 18.86,
+      "variants": {
+        "Normal": 18.86,
+        "Reverse Holofoil": 99.95
+      }
+    },
+    {
+      "id": 88354,
+      "name": "Power Plant",
+      "number": "139/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88354_200w.jpg",
+      "regular_price": 3.99,
+      "variants": {
+        "Normal": 3.99,
+        "Reverse Holofoil": 9.01
+      }
+    },
+    {
+      "id": 88359,
+      "name": "Primeape",
+      "number": "029/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88359_200w.jpg",
+      "regular_price": 89.92,
+      "variants": {
+        "Normal": 89.92,
+        "Reverse Holofoil": 200.0
+      }
+    },
+    {
+      "id": 88412,
+      "name": "Psychic Cube 01",
+      "number": "132/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88412_200w.jpg",
+      "regular_price": 3.18,
+      "variants": {
+        "Normal": 3.18,
+        "Reverse Holofoil": 4.68
+      }
+    },
+    {
+      "id": 88435,
+      "name": "Psyduck",
+      "number": "104/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88435_200w.jpg",
+      "regular_price": 216.7,
+      "variants": {
+        "Normal": 216.7,
+        "Reverse Holofoil": 700.0
+      }
+    },
+    {
+      "id": 88446,
+      "name": "Pupitar",
+      "number": "056/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88446_200w.jpg",
+      "regular_price": 12.07,
+      "variants": {
+        "Normal": 12.07,
+        "Reverse Holofoil": 34.25
+      }
+    },
+    {
+      "id": 88467,
+      "name": "Quagsire",
+      "number": "030/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88467_200w.jpg",
+      "regular_price": 123.27,
+      "variants": {
+        "Normal": 123.27
+      }
+    },
+    {
+      "id": 88552,
+      "name": "Rainbow Energy",
+      "number": "144/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88552_200w.jpg",
+      "regular_price": 13.19,
+      "variants": {
+        "Normal": 13.19,
+        "Reverse Holofoil": 50.26
+      }
+    },
+    {
+      "id": 88577,
+      "name": "Rapidash",
+      "number": "031/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88577_200w.jpg",
+      "regular_price": 26.35,
+      "variants": {
+        "Normal": 26.35,
+        "Reverse Holofoil": 89.0
+      }
+    },
+    {
+      "id": 88694,
+      "name": "Remoraid",
+      "number": "105/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88694_200w.jpg",
+      "regular_price": 5.33,
+      "variants": {
+        "Normal": 5.33,
+        "Reverse Holofoil": 49.5
+      }
+    },
+    {
+      "id": 88957,
+      "name": "Scizor (H21)",
+      "number": "H21/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88957_200w.jpg",
+      "regular_price": 188.99,
+      "variants": {
+        "Holofoil": 188.99
+      }
+    },
+    {
+      "id": 88959,
+      "name": "Scizor",
+      "number": "032/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88959_200w.jpg",
+      "regular_price": 77.72,
+      "variants": {
+        "Normal": 77.72,
+        "Reverse Holofoil": 180.0
+      }
+    },
+    {
+      "id": 88996,
+      "name": "Scyther (57)",
+      "number": "057/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88996_200w.jpg",
+      "regular_price": 37.64,
+      "variants": {
+        "Normal": 37.64,
+        "Reverse Holofoil": 42.04
+      }
+    },
+    {
+      "id": 88997,
+      "name": "Scyther (106)",
+      "number": "106/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88997_200w.jpg",
+      "regular_price": 18.59,
+      "variants": {
+        "Normal": 18.59,
+        "Reverse Holofoil": 229.99
+      }
+    },
+    {
+      "id": 89010,
+      "name": "Seadra",
+      "number": "058/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89010_200w.jpg",
+      "regular_price": 6.51,
+      "variants": {
+        "Normal": 6.51,
+        "Reverse Holofoil": 53.5
+      }
+    },
+    {
+      "id": 89024,
+      "name": "Seaking",
+      "number": "059/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89024_200w.jpg",
+      "regular_price": 27.23,
+      "variants": {
+        "Normal": 27.23,
+        "Reverse Holofoil": 82.79
+      }
+    },
+    {
+      "id": 89056,
+      "name": "Seer",
+      "number": "133/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89056_200w.jpg",
+      "regular_price": 4.03,
+      "variants": {
+        "Normal": 4.03,
+        "Reverse Holofoil": 18.42
+      }
+    },
+    {
+      "id": 89063,
+      "name": "Sentret",
+      "number": "107/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89063_200w.jpg",
+      "regular_price": 9.27,
+      "variants": {
+        "Normal": 9.27,
+        "Reverse Holofoil": 58.33
+      }
+    },
+    {
+      "id": 89254,
+      "name": "Skiploom",
+      "number": "060/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89254_200w.jpg",
+      "regular_price": 34.53,
+      "variants": {
+        "Normal": 34.53,
+        "Reverse Holofoil": 65.42
+      }
+    },
+    {
+      "id": 89302,
+      "name": "Slowbro",
+      "number": "033/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89302_200w.jpg",
+      "regular_price": 143.33,
+      "variants": {
+        "Normal": 143.33,
+        "Reverse Holofoil": 259.88
+      }
+    },
+    {
+      "id": 89312,
+      "name": "Slowking (H22)",
+      "number": "H22/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89312_200w.jpg",
+      "regular_price": 599.99,
+      "variants": {
+        "Holofoil": 599.99
+      }
+    },
+    {
+      "id": 89313,
+      "name": "Slowking",
+      "number": "034/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89313_200w.jpg",
+      "regular_price": 49.37,
+      "variants": {
+        "Normal": 49.37,
+        "Reverse Holofoil": 143.49
+      }
+    },
+    {
+      "id": 89325,
+      "name": "Slowpoke",
+      "number": "108/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89325_200w.jpg",
+      "regular_price": 36.97,
+      "variants": {
+        "Normal": 36.97,
+        "Reverse Holofoil": 449.99
+      }
+    },
+    {
+      "id": 89352,
+      "name": "Smeargle",
+      "number": "109/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89352_200w.jpg",
+      "regular_price": 14.13,
+      "variants": {
+        "Normal": 14.13,
+        "Reverse Holofoil": 105.03
+      }
+    },
+    {
+      "id": 89360,
+      "name": "Smoochum",
+      "number": "061/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89360_200w.jpg",
+      "regular_price": 24.65,
+      "variants": {
+        "Normal": 24.65,
+        "Reverse Holofoil": 70.0
+      }
+    },
+    {
+      "id": 89368,
+      "name": "Sneasel",
+      "number": "110/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89368_200w.jpg",
+      "regular_price": 7.03,
+      "variants": {
+        "Normal": 7.03,
+        "Reverse Holofoil": 54.99
+      }
+    },
+    {
+      "id": 89451,
+      "name": "Spinarak (62)",
+      "number": "062/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89451_200w.jpg",
+      "regular_price": 12.96,
+      "variants": {
+        "Normal": 12.96,
+        "Reverse Holofoil": 52.49
+      }
+    },
+    {
+      "id": 89454,
+      "name": "Spinarak (111)",
+      "number": "111/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89454_200w.jpg",
+      "regular_price": 2.94,
+      "variants": {
+        "Normal": 2.94,
+        "Reverse Holofoil": 38.99
+      }
+    },
+    {
+      "id": 89557,
+      "name": "Steelix (H23)",
+      "number": "H23/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89557_200w.jpg",
+      "regular_price": 379.95,
+      "variants": {
+        "Holofoil": 379.95
+      }
+    },
+    {
+      "id": 89560,
+      "name": "Steelix",
+      "number": "035/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89560_200w.jpg",
+      "regular_price": 74.47,
+      "variants": {
+        "Normal": 74.47,
+        "Reverse Holofoil": 97.28
+      }
+    },
+    {
+      "id": 89589,
+      "name": "Sudowoodo (H24)",
+      "number": "H24/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89589_200w.jpg",
+      "regular_price": 167.99,
+      "variants": {
+        "Holofoil": 167.99
+      }
+    },
+    {
+      "id": 89591,
+      "name": "Sudowoodo",
+      "number": "036/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89591_200w.jpg",
+      "regular_price": 62.62,
+      "variants": {
+        "Normal": 62.62,
+        "Reverse Holofoil": 69.99
+      }
+    },
+    {
+      "id": 89598,
+      "name": "Suicune (H25)",
+      "number": "H25/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89598_200w.jpg",
+      "regular_price": 539.99,
+      "variants": {
+        "Holofoil": 539.99
+      }
+    },
+    {
+      "id": 89600,
+      "name": "Suicune",
+      "number": "037/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89600_200w.jpg",
+      "regular_price": 67.09,
+      "variants": {
+        "Normal": 67.09,
+        "Reverse Holofoil": 124.95
+      }
+    },
+    {
+      "id": 89627,
+      "name": "Super Energy Removal 2",
+      "number": "134/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89627_200w.jpg",
+      "regular_price": 2.28,
+      "variants": {
+        "Normal": 2.28,
+        "Reverse Holofoil": 14.5
+      }
+    },
+    {
+      "id": 89741,
+      "name": "Tangela",
+      "number": "112/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89741_200w.jpg",
+      "regular_price": 22.84,
+      "variants": {
+        "Normal": 22.84,
+        "Reverse Holofoil": 50.0
+      }
+    },
+    {
+      "id": 89865,
+      "name": "Tentacool",
+      "number": "113/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89865_200w.jpg",
+      "regular_price": 3.59,
+      "variants": {
+        "Normal": 3.59,
+        "Reverse Holofoil": 65.0
+      }
+    },
+    {
+      "id": 89871,
+      "name": "Tentacruel (H26)",
+      "number": "H26/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89871_200w.jpg",
+      "regular_price": 173.9,
+      "variants": {
+        "Holofoil": 173.9
+      }
+    },
+    {
+      "id": 89872,
+      "name": "Tentacruel",
+      "number": "038/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89872_200w.jpg",
+      "regular_price": 20.86,
+      "variants": {
+        "Normal": 20.86,
+        "Reverse Holofoil": 58.74
+      }
+    },
+    {
+      "id": 89919,
+      "name": "Time Shard",
+      "number": "135/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89919_200w.jpg",
+      "regular_price": 1.96,
+      "variants": {
+        "Normal": 1.96,
+        "Reverse Holofoil": 13.59
+      }
+    },
+    {
+      "id": 89931,
+      "name": "Togepi",
+      "number": "114/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89931_200w.jpg",
+      "regular_price": 23.81,
+      "variants": {
+        "Normal": 23.81,
+        "Reverse Holofoil": 90.0
+      }
+    },
+    {
+      "id": 89940,
+      "name": "Togetic (H27)",
+      "number": "H27/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89940_200w.jpg",
+      "regular_price": 183.56,
+      "variants": {
+        "Holofoil": 183.56
+      }
+    },
+    {
+      "id": 89941,
+      "name": "Togetic",
+      "number": "039/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89941_200w.jpg",
+      "regular_price": 55.48,
+      "variants": {
+        "Normal": 55.48,
+        "Reverse Holofoil": 132.24
+      }
+    },
+    {
+      "id": 90006,
+      "name": "Town Volunteers",
+      "number": "136/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90006_200w.jpg",
+      "regular_price": 14.46,
+      "variants": {
+        "Normal": 14.46,
+        "Reverse Holofoil": 70.49
+      }
+    },
+    {
+      "id": 90030,
+      "name": "Traveling Salesman",
+      "number": "137/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90030_200w.jpg",
+      "regular_price": 3.74,
+      "variants": {
+        "Normal": 3.74,
+        "Reverse Holofoil": 27.32
+      }
+    },
+    {
+      "id": 90114,
+      "name": "Tyranitar (H28)",
+      "number": "H28/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90114_200w.jpg",
+      "regular_price": 194.18,
+      "variants": {
+        "Holofoil": 194.18
+      }
+    },
+    {
+      "id": 90117,
+      "name": "Tyranitar",
+      "number": "040/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90117_200w.jpg",
+      "regular_price": 194.21,
+      "variants": {
+        "Normal": 194.21,
+        "Reverse Holofoil": 91.99
+      }
+    },
+    {
+      "id": 90127,
+      "name": "Tyrogue",
+      "number": "063/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90127_200w.jpg",
+      "regular_price": 33.04,
+      "variants": {
+        "Normal": 33.04,
+        "Reverse Holofoil": 149.99
+      }
+    },
+    {
+      "id": 90139,
+      "name": "Umbreon (H29)",
+      "number": "H29/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90139_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 90143,
+      "name": "Umbreon",
+      "number": "041/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90143_200w.jpg",
+      "regular_price": 279.99,
+      "variants": {
+        "Normal": 279.99,
+        "Reverse Holofoil": 269.99
+      }
+    },
+    {
+      "id": 90158,
+      "name": "Undersea Ruins",
+      "number": "138/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90158_200w.jpg",
+      "regular_price": 6.66,
+      "variants": {
+        "Normal": 6.66,
+        "Reverse Holofoil": 14.98
+      }
+    },
+    {
+      "id": 90360,
+      "name": "Victreebel (H30)",
+      "number": "H30/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90360_200w.jpg",
+      "regular_price": 175.0,
+      "variants": {
+        "Holofoil": 175.0
+      }
+    },
+    {
+      "id": 90361,
+      "name": "Victreebel",
+      "number": "042/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90361_200w.jpg",
+      "regular_price": 17.15,
+      "variants": {
+        "Normal": 17.15,
+        "Reverse Holofoil": 40.0
+      }
+    },
+    {
+      "id": 90377,
+      "name": "Vileplume (H31)",
+      "number": "H31/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90377_200w.jpg",
+      "regular_price": 151.11,
+      "variants": {
+        "Holofoil": 151.11
+      }
+    },
+    {
+      "id": 90378,
+      "name": "Vileplume",
+      "number": "043/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90378_200w.jpg",
+      "regular_price": 27.65,
+      "variants": {
+        "Normal": 27.65,
+        "Reverse Holofoil": 55.33
+      }
+    },
+    {
+      "id": 90407,
+      "name": "Voltorb (64)",
+      "number": "064/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90407_200w.jpg",
+      "regular_price": 11.35,
+      "variants": {
+        "Normal": 11.35,
+        "Reverse Holofoil": 23.5
+      }
+    },
+    {
+      "id": 90412,
+      "name": "Voltorb (115)",
+      "number": "115/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90412_200w.jpg",
+      "regular_price": 5.43,
+      "variants": {
+        "Normal": 5.43,
+        "Reverse Holofoil": 22.68
+      }
+    },
+    {
+      "id": 90435,
+      "name": "Vulpix",
+      "number": "116/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90435_200w.jpg",
+      "regular_price": 13.48,
+      "variants": {
+        "Normal": 13.48,
+        "Reverse Holofoil": 99.99
+      }
+    },
+    {
+      "id": 90472,
+      "name": "Warp Energy",
+      "number": "147/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90472_200w.jpg",
+      "regular_price": 8.63,
+      "variants": {
+        "Normal": 8.63,
+        "Reverse Holofoil": 25.1
+      }
+    },
+    {
+      "id": 90500,
+      "name": "Water Cube 01",
+      "number": "140/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90500_200w.jpg",
+      "regular_price": 1.95,
+      "variants": {
+        "Normal": 1.95,
+        "Reverse Holofoil": 5.06
+      }
+    },
+    {
+      "id": 90530,
+      "name": "Weakness Guard",
+      "number": "141/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90530_200w.jpg",
+      "regular_price": 63.45,
+      "variants": {
+        "Normal": 63.45,
+        "Reverse Holofoil": 90.0
+      }
+    },
+    {
+      "id": 90551,
+      "name": "Weepinbell",
+      "number": "065/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90551_200w.jpg",
+      "regular_price": 19.64,
+      "variants": {
+        "Normal": 19.64,
+        "Reverse Holofoil": 48.95
+      }
+    },
+    {
+      "id": 90630,
+      "name": "Wooper (66)",
+      "number": "066/147",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90630_200w.jpg",
+      "regular_price": 91.38,
+      "variants": {
+        "Normal": 91.38,
+        "Reverse Holofoil": 129.99
+      }
+    },
+    {
+      "id": 90633,
+      "name": "Wooper (117)",
+      "number": "117/147",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90633_200w.jpg",
+      "regular_price": 67.84,
+      "variants": {
+        "Normal": 67.84,
+        "Reverse Holofoil": 299.99
+      }
+    },
+    {
+      "id": 90715,
+      "name": "Zapdos (H32)",
+      "number": "H32/H32",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90715_200w.jpg",
+      "regular_price": 349.99,
+      "variants": {
+        "Holofoil": 349.99
+      }
+    },
+    {
+      "id": 90716,
+      "name": "Zapdos",
+      "number": "044/147",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90716_200w.jpg",
+      "regular_price": 70.69,
+      "variants": {
+        "Normal": 70.69,
+        "Reverse Holofoil": 109.6
+      }
+    }
+  ]
+}

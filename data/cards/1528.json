@@ -1,0 +1,3505 @@
+{
+  "set_id": 1528,
+  "set_name": "Jumbo Cards",
+  "cards": [
+    {
+      "id": 91614,
+      "name": "Charizard EX - XY17 (XY Black Star Promos)",
+      "number": "XY17",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/91614_200w.jpg",
+      "regular_price": 16.0,
+      "variants": {
+        "Holofoil": 16.0
+      }
+    },
+    {
+      "id": 106207,
+      "name": "M Absol EX - XY63",
+      "number": "XY63",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/106207_200w.jpg",
+      "regular_price": 12.23,
+      "variants": {
+        "Holofoil": 12.23
+      }
+    },
+    {
+      "id": 131863,
+      "name": "Dragonite EX - 74/111",
+      "number": "074/111",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/131863_200w.jpg",
+      "regular_price": 14.38,
+      "variants": {
+        "Holofoil": 14.38
+      }
+    },
+    {
+      "id": 131864,
+      "name": "Snorlax GX - SM05",
+      "number": "SM05",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/131864_200w.jpg",
+      "regular_price": 12.95,
+      "variants": {
+        "Normal": 12.95
+      }
+    },
+    {
+      "id": 131866,
+      "name": "Lycanroc GX - SM14",
+      "number": "SM14",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/131866_200w.jpg",
+      "regular_price": 5.1,
+      "variants": {
+        "Holofoil": 5.1
+      }
+    },
+    {
+      "id": 131868,
+      "name": "Kingdra EX - 73/124",
+      "number": "073/124",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/131868_200w.jpg",
+      "regular_price": 8.81,
+      "variants": {
+        "Holofoil": 8.81
+      }
+    },
+    {
+      "id": 131869,
+      "name": "Arcanine BREAK - XY180 (XY Black Star Promos)",
+      "number": "XY180",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/131869_200w.jpg",
+      "regular_price": 27.25,
+      "variants": {
+        "Holofoil": 27.25
+      }
+    },
+    {
+      "id": 131871,
+      "name": "Scizor EX - 76/122",
+      "number": "076/122",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/131871_200w.jpg",
+      "regular_price": 8.54,
+      "variants": {
+        "Holofoil": 8.54
+      }
+    },
+    {
+      "id": 132241,
+      "name": "Bewear GX - SM34 (Black Star Promos)",
+      "number": "SM34",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/132241_200w.jpg",
+      "regular_price": 6.53,
+      "variants": {
+        "Holofoil": 6.53
+      }
+    },
+    {
+      "id": 141631,
+      "name": "Tsareena GX - SM56",
+      "number": "SM56",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/141631_200w.jpg",
+      "regular_price": 6.59,
+      "variants": {
+        "Holofoil": 6.59
+      }
+    },
+    {
+      "id": 141939,
+      "name": "Ash-Greninja EX - XY133 (XY Black Star Promos)",
+      "number": "XY133",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/141939_200w.jpg",
+      "regular_price": 12.36,
+      "variants": {
+        "Holofoil": 12.36
+      }
+    },
+    {
+      "id": 147230,
+      "name": "Aurorus EX - XY102 (XY Black Star Promos)",
+      "number": "XY102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/147230_200w.jpg",
+      "regular_price": 17.95,
+      "variants": {
+        "Holofoil": 17.95
+      }
+    },
+    {
+      "id": 147231,
+      "name": "Empoleon BREAK - XY134 (XY Black Star Promos)",
+      "number": "XY134",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/147231_200w.jpg",
+      "regular_price": 11.18,
+      "variants": {
+        "Holofoil": 11.18
+      }
+    },
+    {
+      "id": 147232,
+      "name": "Rayquaza EX - XY66",
+      "number": "XY66",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/147232_200w.jpg",
+      "regular_price": 23.25,
+      "variants": {
+        "Holofoil": 23.25
+      }
+    },
+    {
+      "id": 147233,
+      "name": "M Mawile EX - XY104",
+      "number": "XY104",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/147233_200w.jpg",
+      "regular_price": 18.3,
+      "variants": {
+        "Holofoil": 18.3
+      }
+    },
+    {
+      "id": 147234,
+      "name": "Ho-Oh BREAK - XY154 (XY Black Star Promo)",
+      "number": "XY154",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/147234_200w.jpg",
+      "regular_price": 18.09,
+      "variants": {
+        "Holofoil": 18.09
+      }
+    },
+    {
+      "id": 147235,
+      "name": "M Aerodactyl EX - XY98",
+      "number": "XY98",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/147235_200w.jpg",
+      "regular_price": 10.36,
+      "variants": {
+        "Holofoil": 10.36
+      }
+    },
+    {
+      "id": 147236,
+      "name": "M Beedrill EX - XY158",
+      "number": "XY158",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/147236_200w.jpg",
+      "regular_price": 11.14,
+      "variants": {
+        "Holofoil": 11.14
+      }
+    },
+    {
+      "id": 148152,
+      "name": "Charizard GX - SM60 (SM Black Star Promos)",
+      "number": "SM60",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/148152_200w.jpg",
+      "regular_price": 25.99,
+      "variants": {
+        "Holofoil": 25.99
+      }
+    },
+    {
+      "id": 148409,
+      "name": "Primarina GX - SM39",
+      "number": "SM39",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/148409_200w.jpg",
+      "regular_price": 10.56,
+      "variants": {
+        "Holofoil": 10.56
+      }
+    },
+    {
+      "id": 148410,
+      "name": "M Garchomp EX - XY168",
+      "number": "XY168",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/148410_200w.jpg",
+      "regular_price": 34.51,
+      "variants": {
+        "Holofoil": 34.51
+      }
+    },
+    {
+      "id": 149387,
+      "name": "Zoroark GX - SM84",
+      "number": "SM84",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/149387_200w.jpg",
+      "regular_price": 7.29,
+      "variants": {
+        "Holofoil": 7.29
+      }
+    },
+    {
+      "id": 149388,
+      "name": "Pheromosa GX - SM66",
+      "number": "SM66",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/149388_200w.jpg",
+      "regular_price": 4.79,
+      "variants": {
+        "Holofoil": 4.79
+      }
+    },
+    {
+      "id": 149389,
+      "name": "Buzzwole GX - SM69 (SM Black Star Promos)",
+      "number": "SM69",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/149389_200w.jpg",
+      "regular_price": 9.18,
+      "variants": {
+        "Holofoil": 9.18
+      }
+    },
+    {
+      "id": 152605,
+      "name": "Silvally GX - SM91",
+      "number": "SM91",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152605_200w.jpg",
+      "regular_price": 6.8,
+      "variants": {
+        "Holofoil": 6.8
+      }
+    },
+    {
+      "id": 152931,
+      "name": "Espeon GX - SM35 (SM Black Star Promos)",
+      "number": "SM35",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152931_200w.jpg",
+      "regular_price": 25.04,
+      "variants": {
+        "Holofoil": 25.04
+      }
+    },
+    {
+      "id": 152932,
+      "name": "Umbreon GX - SM36",
+      "number": "SM36",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152932_200w.jpg",
+      "regular_price": 24.39,
+      "variants": {
+        "Holofoil": 24.39
+      }
+    },
+    {
+      "id": 152933,
+      "name": "Decidueye GX - SM37 (SM Black Star Promo)",
+      "number": "SM37",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152933_200w.jpg",
+      "regular_price": 4.86,
+      "variants": {
+        "Holofoil": 4.86
+      }
+    },
+    {
+      "id": 152934,
+      "name": "Flygon EX - XY61 (XY Black Star Promo)",
+      "number": "XY61",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152934_200w.jpg",
+      "regular_price": 11.8,
+      "variants": {
+        "Holofoil": 11.8
+      }
+    },
+    {
+      "id": 152939,
+      "name": "M Lucario EX - 55a/111",
+      "number": "055a/111",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152939_200w.jpg",
+      "regular_price": 16.92,
+      "variants": {
+        "Holofoil": 16.92
+      }
+    },
+    {
+      "id": 152944,
+      "name": "Charizard EX - 11/106",
+      "number": "011/106",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152944_200w.jpg",
+      "regular_price": 14.38,
+      "variants": {
+        "Holofoil": 14.38
+      }
+    },
+    {
+      "id": 152945,
+      "name": "Kangaskhan EX - 78/106",
+      "number": "078/106",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152945_200w.jpg",
+      "regular_price": 4.06,
+      "variants": {
+        "Holofoil": 4.06
+      }
+    },
+    {
+      "id": 152946,
+      "name": "M Tyranitar EX - 43/98",
+      "number": "043/098",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/152946_200w.jpg",
+      "regular_price": 19.23,
+      "variants": {
+        "Holofoil": 19.23
+      }
+    },
+    {
+      "id": 153074,
+      "name": "Hoopa EX - 36/98 (Ancient Origins)",
+      "number": "036/098",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/153074_200w.jpg",
+      "regular_price": 19.99,
+      "variants": {
+        "Holofoil": 19.99
+      }
+    },
+    {
+      "id": 153453,
+      "name": "Kommo-o GX - SM71 (SM Black Star Promo)",
+      "number": "SM71",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/153453_200w.jpg",
+      "regular_price": 9.99,
+      "variants": {
+        "Holofoil": 9.99
+      }
+    },
+    {
+      "id": 155588,
+      "name": "Raichu GX - SM90",
+      "number": "SM90",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/155588_200w.jpg",
+      "regular_price": 7.1,
+      "variants": {
+        "Holofoil": 7.1
+      }
+    },
+    {
+      "id": 155600,
+      "name": "Guzzlord GX - 63a/111",
+      "number": "063a/111",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/155600_200w.jpg",
+      "regular_price": 11.55,
+      "variants": {
+        "Holofoil": 11.55
+      }
+    },
+    {
+      "id": 156258,
+      "name": "Alolan Raichu - SM65",
+      "number": "SM65",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/156258_200w.jpg",
+      "regular_price": 12.15,
+      "variants": {
+        "Holofoil": 12.15
+      }
+    },
+    {
+      "id": 162043,
+      "name": "Lucario GX - SM100",
+      "number": "SM100",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/162043_200w.jpg",
+      "regular_price": 11.97,
+      "variants": {
+        "Holofoil": 11.97
+      }
+    },
+    {
+      "id": 169938,
+      "name": "Darkrai GX - 88a/147",
+      "number": "088a/147",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169938_200w.jpg",
+      "regular_price": 6.83,
+      "variants": {
+        "Holofoil": 6.83
+      }
+    },
+    {
+      "id": 169940,
+      "name": "Gengar EX - 34/119",
+      "number": "034/119",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169940_200w.jpg",
+      "regular_price": 24.67,
+      "variants": {
+        "Holofoil": 24.67
+      }
+    },
+    {
+      "id": 169944,
+      "name": "Ho-Oh GX - SM80 (SM Black Star Promo)",
+      "number": "SM80",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169944_200w.jpg",
+      "regular_price": 22.34,
+      "variants": {
+        "Holofoil": 22.34
+      }
+    },
+    {
+      "id": 169945,
+      "name": "Incineroar GX - SM38 (SM Black Star Promo)",
+      "number": "SM38",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169945_200w.jpg",
+      "regular_price": 12.36,
+      "variants": {
+        "Holofoil": 12.36
+      }
+    },
+    {
+      "id": 169946,
+      "name": "Lunala GX - 66/149",
+      "number": "066/149",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169946_200w.jpg",
+      "regular_price": 3.57,
+      "variants": {
+        "Holofoil": 3.57
+      }
+    },
+    {
+      "id": 169947,
+      "name": "M Camerupt EX - XY198",
+      "number": "XY198",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169947_200w.jpg",
+      "regular_price": 8.97,
+      "variants": {
+        "Holofoil": 8.97
+      }
+    },
+    {
+      "id": 169948,
+      "name": "M Sharpedo EX - XY200",
+      "number": "XY200",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169948_200w.jpg",
+      "regular_price": 12.76,
+      "variants": {
+        "Holofoil": 12.76
+      }
+    },
+    {
+      "id": 169949,
+      "name": "Marshadow GX - 80/147",
+      "number": "080/147",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169949_200w.jpg",
+      "regular_price": 4.65,
+      "variants": {
+        "Holofoil": 4.65
+      }
+    },
+    {
+      "id": 169950,
+      "name": "Mewtwo EX - XY183",
+      "number": "XY183",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169950_200w.jpg",
+      "regular_price": 10.32,
+      "variants": {
+        "Holofoil": 10.32
+      }
+    },
+    {
+      "id": 169951,
+      "name": "Solgaleo GX - 89/149",
+      "number": "089/149",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169951_200w.jpg",
+      "regular_price": 5.19,
+      "variants": {
+        "Holofoil": 5.19
+      }
+    },
+    {
+      "id": 169954,
+      "name": "Tapu Koko GX - 47/145",
+      "number": "047/145",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169954_200w.jpg",
+      "regular_price": 4.42,
+      "variants": {
+        "Holofoil": 4.42
+      }
+    },
+    {
+      "id": 169955,
+      "name": "Tapu Koko GX - SM50",
+      "number": "SM50",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/169955_200w.jpg",
+      "regular_price": 4.61,
+      "variants": {
+        "Holofoil": 4.61
+      }
+    },
+    {
+      "id": 173081,
+      "name": "Tyrantrum EX - XY70",
+      "number": "XY70",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/173081_200w.jpg",
+      "regular_price": 18.17,
+      "variants": {
+        "Holofoil": 18.17
+      }
+    },
+    {
+      "id": 173082,
+      "name": "Garchomp EX - XY09 (XY Black Star Promo)",
+      "number": "XY09",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/173082_200w.jpg",
+      "regular_price": 7.01,
+      "variants": {
+        "Holofoil": 7.01
+      }
+    },
+    {
+      "id": 174495,
+      "name": "Zygarde GX - SM122",
+      "number": "SM122",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/174495_200w.jpg",
+      "regular_price": 16.07,
+      "variants": {
+        "Holofoil": 16.07
+      }
+    },
+    {
+      "id": 177709,
+      "name": "Lunala GX - SM103",
+      "number": "SM103",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/177709_200w.jpg",
+      "regular_price": 19.97,
+      "variants": {
+        "Holofoil": 19.97
+      }
+    },
+    {
+      "id": 177901,
+      "name": "Solgaleo GX - SM104",
+      "number": "SM104",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/177901_200w.jpg",
+      "regular_price": 19.92,
+      "variants": {
+        "Holofoil": 19.92
+      }
+    },
+    {
+      "id": 179079,
+      "name": "Charizard - 4/102 (CoroCoro Promo)",
+      "number": "004/102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/179079_200w.jpg",
+      "regular_price": 350.0,
+      "variants": {
+        "Holofoil": 350.0
+      }
+    },
+    {
+      "id": 179368,
+      "name": "Tapu Lele GX - 60a/145",
+      "number": "060a/145",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/179368_200w.jpg",
+      "regular_price": 9.43,
+      "variants": {
+        "Holofoil": 9.43
+      }
+    },
+    {
+      "id": 180262,
+      "name": "Dark Ivysaur - 6 (Best of Game 6 Promo)",
+      "number": "006",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180262_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 180263,
+      "name": "Hitmonchan - 2 (Best of Game 2 Promo)",
+      "number": "002",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180263_200w.jpg",
+      "regular_price": 35.0,
+      "variants": {
+        "Normal": 35.0
+      }
+    },
+    {
+      "id": 180264,
+      "name": "Rocket's Sneasel - 5",
+      "number": "005",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180264_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 180715,
+      "name": "Alakazam - 1/12 (Box Topper)",
+      "number": "001/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180715_200w.jpg",
+      "regular_price": 160.0,
+      "variants": {
+        "Reverse Holofoil": 160.0
+      }
+    },
+    {
+      "id": 180716,
+      "name": "Scizor - 7/12",
+      "number": "007/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180716_200w.jpg",
+      "regular_price": 300.0,
+      "variants": {
+        "Reverse Holofoil": 300.0
+      }
+    },
+    {
+      "id": 180717,
+      "name": "Zoroark BW - BW19",
+      "number": "BW19",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180717_200w.jpg",
+      "regular_price": 14.58,
+      "variants": {
+        "Holofoil": 14.58
+      }
+    },
+    {
+      "id": 180718,
+      "name": "______'s Oshawott",
+      "number": "N/A",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/180718_200w.jpg",
+      "regular_price": 54.95,
+      "variants": {
+        "Holofoil": 54.95
+      }
+    },
+    {
+      "id": 181804,
+      "name": "Magikarp & Wailord GX - SM166",
+      "number": "SM166",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/181804_200w.jpg",
+      "regular_price": 49.9,
+      "variants": {
+        "Normal": 49.9
+      }
+    },
+    {
+      "id": 183564,
+      "name": "Flareon GX - SM171 (SM Black Star Promo)",
+      "number": "SM171",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183564_200w.jpg",
+      "regular_price": 24.99,
+      "variants": {
+        "Holofoil": 24.99
+      }
+    },
+    {
+      "id": 183565,
+      "name": "Jolteon GX - SM173 (SM Black Star Promo)",
+      "number": "SM173",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183565_200w.jpg",
+      "regular_price": 16.42,
+      "variants": {
+        "Holofoil": 16.42
+      }
+    },
+    {
+      "id": 183568,
+      "name": "Vaporeon GX - SM172",
+      "number": "SM172",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183568_200w.jpg",
+      "regular_price": 19.09,
+      "variants": {
+        "Holofoil": 19.09
+      }
+    },
+    {
+      "id": 185249,
+      "name": "Melmetal GX - SM178",
+      "number": "SM178",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/185249_200w.jpg",
+      "regular_price": 14.1,
+      "variants": {
+        "Holofoil": 14.1
+      }
+    },
+    {
+      "id": 185251,
+      "name": "Greninja GX - SM197 (SM Black Star Promo)",
+      "number": "SM197",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/185251_200w.jpg",
+      "regular_price": 11.13,
+      "variants": {
+        "Holofoil": 11.13
+      }
+    },
+    {
+      "id": 185252,
+      "name": "Charizard GX - SM195 (SM Black Star Promo)",
+      "number": "SM195",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/185252_200w.jpg",
+      "regular_price": 17.34,
+      "variants": {
+        "Holofoil": 17.34
+      }
+    },
+    {
+      "id": 185988,
+      "name": "Alolan Marowak GX - SM187",
+      "number": "SM187",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/185988_200w.jpg",
+      "regular_price": 30.62,
+      "variants": {
+        "Holofoil": 30.62
+      }
+    },
+    {
+      "id": 191353,
+      "name": "White Kyurem GX - SM141",
+      "number": "SM141",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/191353_200w.jpg",
+      "regular_price": 6.49,
+      "variants": {
+        "Holofoil": 6.49
+      }
+    },
+    {
+      "id": 191545,
+      "name": "Gallade EX - XY45 (XY Black Star Promo)",
+      "number": "XY45",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/191545_200w.jpg",
+      "regular_price": 6.73,
+      "variants": {
+        "Holofoil": 6.73
+      }
+    },
+    {
+      "id": 191605,
+      "name": "Tapu Fini GX - 39a/147",
+      "number": "039a/147",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/191605_200w.jpg",
+      "regular_price": 5.9,
+      "variants": {
+        "Holofoil": 5.9
+      }
+    },
+    {
+      "id": 191618,
+      "name": "Dawn Wings Necrozma GX - 63/156 (Ultra Prism)",
+      "number": "063/156",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/191618_200w.jpg",
+      "regular_price": 4.0,
+      "variants": {
+        "Holofoil": 4.0
+      }
+    },
+    {
+      "id": 191625,
+      "name": "Mewtwo GX - SM196",
+      "number": "SM196",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/191625_200w.jpg",
+      "regular_price": 17.1,
+      "variants": {
+        "Holofoil": 17.1
+      }
+    },
+    {
+      "id": 192085,
+      "name": "Kangaskhan GX - SM188 (SM Black Star Promo)",
+      "number": "SM188",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/192085_200w.jpg",
+      "regular_price": 6.61,
+      "variants": {
+        "Holofoil": 6.61
+      }
+    },
+    {
+      "id": 193278,
+      "name": "Blastoise GX - SM189 (Black Star Promos)",
+      "number": "SM189",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/193278_200w.jpg",
+      "regular_price": 10.34,
+      "variants": {
+        "Holofoil": 10.34
+      }
+    },
+    {
+      "id": 196348,
+      "name": "Reshiram & Charizard GX - SM201",
+      "number": "SM201",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/196348_200w.jpg",
+      "regular_price": 19.07,
+      "variants": {
+        "Holofoil": 19.07
+      }
+    },
+    {
+      "id": 198532,
+      "name": "Porygon-Z GX - SM216 (SM Black Star Promo)",
+      "number": "SM216",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/198532_200w.jpg",
+      "regular_price": 10.49,
+      "variants": {
+        "Holofoil": 10.49
+      }
+    },
+    {
+      "id": 198533,
+      "name": "Trevenant & Dusknoir GX - SM217",
+      "number": "SM217",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/198533_200w.jpg",
+      "regular_price": 12.5,
+      "variants": {
+        "Holofoil": 12.5
+      }
+    },
+    {
+      "id": 198772,
+      "name": "Pikachu EX - XY174",
+      "number": "XY174",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/198772_200w.jpg",
+      "regular_price": 38.04,
+      "variants": {
+        "Holofoil": 38.04
+      }
+    },
+    {
+      "id": 198773,
+      "name": "Mewtwo EX - 61/162",
+      "number": "061/162",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/198773_200w.jpg",
+      "regular_price": 21.0,
+      "variants": {
+        "Holofoil": 21.0
+      }
+    },
+    {
+      "id": 200274,
+      "name": "Pikachu GX - SM232",
+      "number": "SM232",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/200274_200w.jpg",
+      "regular_price": 8.14,
+      "variants": {
+        "Holofoil": 8.14
+      }
+    },
+    {
+      "id": 203914,
+      "name": "Zacian V - 138/202",
+      "number": "138/202",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/203914_200w.jpg",
+      "regular_price": 4.8,
+      "variants": {
+        "Holofoil": 4.8
+      }
+    },
+    {
+      "id": 203916,
+      "name": "Zamazenta V - 139/202",
+      "number": "139/202",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/203916_200w.jpg",
+      "regular_price": 4.48,
+      "variants": {
+        "Holofoil": 4.48
+      }
+    },
+    {
+      "id": 205164,
+      "name": "Charizard & Braixen GX - SM230 (SM Black Star Promo)",
+      "number": "SM230",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/205164_200w.jpg",
+      "regular_price": 20.64,
+      "variants": {
+        "Holofoil": 20.64
+      }
+    },
+    {
+      "id": 205166,
+      "name": "Charizard GX - SM211 (SM Black Star Promo)",
+      "number": "SM211",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/205166_200w.jpg",
+      "regular_price": 9.92,
+      "variants": {
+        "Holofoil": 9.92
+      }
+    },
+    {
+      "id": 205167,
+      "name": "Gyarados GX - SM212 (SM Black Star Promo)",
+      "number": "SM212",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/205167_200w.jpg",
+      "regular_price": 6.13,
+      "variants": {
+        "Holofoil": 6.13
+      }
+    },
+    {
+      "id": 205168,
+      "name": "Raichu GX - SM213",
+      "number": "SM213",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/205168_200w.jpg",
+      "regular_price": 7.38,
+      "variants": {
+        "Holofoil": 7.38
+      }
+    },
+    {
+      "id": 205467,
+      "name": "Meowth VMAX - SWSH005",
+      "number": "SWSH005",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/205467_200w.jpg",
+      "regular_price": 8.13,
+      "variants": {
+        "Holofoil": 8.13
+      }
+    },
+    {
+      "id": 206426,
+      "name": "Toxtricity V - SWSH017",
+      "number": "SWSH017",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/206426_200w.jpg",
+      "regular_price": 5.5,
+      "variants": {
+        "Holofoil": 5.5
+      }
+    },
+    {
+      "id": 207497,
+      "name": "Alolan Sandslash GX - SM236",
+      "number": "SM236",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/207497_200w.jpg",
+      "regular_price": 17.83,
+      "variants": {
+        "Holofoil": 17.83
+      }
+    },
+    {
+      "id": 209656,
+      "name": "Incineroar GX - 27/149",
+      "number": "027/149",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/209656_200w.jpg",
+      "regular_price": 104.98,
+      "variants": {
+        "Holofoil": 104.98
+      }
+    },
+    {
+      "id": 210765,
+      "name": "Dusk Mane Necrozma GX - 90/156",
+      "number": "090/156",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210765_200w.jpg",
+      "regular_price": 6.0,
+      "variants": {
+        "Holofoil": 6.0
+      }
+    },
+    {
+      "id": 210841,
+      "name": "Charizard - S1/S4 (Box Topper)",
+      "number": "S1/S4",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210841_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 210842,
+      "name": "Dark Blastoise - S2/S4 (Box Topper)",
+      "number": "S2/S4",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210842_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 210843,
+      "name": "Dark Raichu - S3/S4 (Box Topper)",
+      "number": "S3/S4",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210843_200w.jpg",
+      "regular_price": 500.0,
+      "variants": {
+        "Reverse Holofoil": 500.0
+      }
+    },
+    {
+      "id": 210844,
+      "name": "Mewtwo - S4/S4 (Box Topper)",
+      "number": "S4/S4",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210844_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 210845,
+      "name": "Feraligatr - 2/12 (Box Topper)",
+      "number": "002/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210845_200w.jpg",
+      "regular_price": 99.99,
+      "variants": {
+        "Reverse Holofoil": 99.99
+      }
+    },
+    {
+      "id": 210846,
+      "name": "Tyranitar - 3/12",
+      "number": "003/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210846_200w.jpg",
+      "regular_price": 204.99,
+      "variants": {
+        "Reverse Holofoil": 204.99
+      }
+    },
+    {
+      "id": 210847,
+      "name": "Venusaur - 4/12",
+      "number": "004/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210847_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 210848,
+      "name": "Entei - 5/12 (Box Topper)",
+      "number": "005/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210848_200w.jpg",
+      "regular_price": 349.18,
+      "variants": {
+        "Reverse Holofoil": 349.18
+      }
+    },
+    {
+      "id": 210849,
+      "name": "Espeon - 6/12 (Box Topper)",
+      "number": "006/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210849_200w.jpg",
+      "regular_price": 400.0,
+      "variants": {
+        "Reverse Holofoil": 400.0
+      }
+    },
+    {
+      "id": 210850,
+      "name": "Suicune - 7/12",
+      "number": "007/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210850_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 210851,
+      "name": "Charizard - 9/12 (Box Topper)",
+      "number": "009/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210851_200w.jpg",
+      "regular_price": 8550.0,
+      "variants": {
+        "Reverse Holofoil": 8550.0
+      }
+    },
+    {
+      "id": 210852,
+      "name": "Crobat - 10/12 (Box Topper)",
+      "number": "010/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210852_200w.jpg",
+      "regular_price": 192.99,
+      "variants": {
+        "Reverse Holofoil": 192.99
+      }
+    },
+    {
+      "id": 210853,
+      "name": "Ho-oh - 11/12 (Box Topper)",
+      "number": "011/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210853_200w.jpg",
+      "regular_price": 850.0,
+      "variants": {
+        "Reverse Holofoil": 850.0
+      }
+    },
+    {
+      "id": 210854,
+      "name": "Kabutops - 12/12 (Box Topper)",
+      "number": "012/012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/210854_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211415,
+      "name": "Arceus - DP50 (DP Black Star Promos)",
+      "number": "DP50",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211415_200w.jpg",
+      "regular_price": 61.19,
+      "variants": {
+        "Holofoil": 61.19
+      }
+    },
+    {
+      "id": 211416,
+      "name": "M Blaziken EX - XY86",
+      "number": "XY86",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211416_200w.jpg",
+      "regular_price": 25.97,
+      "variants": {
+        "Holofoil": 25.97
+      }
+    },
+    {
+      "id": 211418,
+      "name": "______'s Snivy",
+      "number": "N/A",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211418_200w.jpg",
+      "regular_price": 50.74,
+      "variants": {
+        "Reverse Holofoil": 50.74
+      }
+    },
+    {
+      "id": 211419,
+      "name": "______'s Tepig",
+      "number": "N/A",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211419_200w.jpg",
+      "regular_price": 47.9,
+      "variants": {
+        "Reverse Holofoil": 47.9
+      }
+    },
+    {
+      "id": 211420,
+      "name": "M Charizard EX - 13/106 (Form Y)",
+      "number": "013/106",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211420_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211421,
+      "name": "M Charizard EX - 69/106 (Form X)",
+      "number": "069/106",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211421_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211422,
+      "name": "Charizard EX - XY121 (XY Black Star Promos)",
+      "number": "XY121",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211422_200w.jpg",
+      "regular_price": 839.62,
+      "variants": {
+        "Holofoil": 839.62
+      }
+    },
+    {
+      "id": 211423,
+      "name": "Combusken - 009 (Nintendo Black Star Promo)",
+      "number": "009",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211423_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211424,
+      "name": "Dark Venusaur - 7 (Best of Game 7 Promo)",
+      "number": "007",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211424_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211425,
+      "name": "Darkrai - BW73 (BW Black Star Promos)",
+      "number": "BW73",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211425_200w.jpg",
+      "regular_price": 29.7,
+      "variants": {
+        "Holofoil": 29.7
+      }
+    },
+    {
+      "id": 211427,
+      "name": "Darkrai - DP24 (DP Black Star Promos)",
+      "number": "DP24",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211427_200w.jpg",
+      "regular_price": 45.0,
+      "variants": {
+        "Holofoil": 45.0
+      }
+    },
+    {
+      "id": 211428,
+      "name": "Deoxys EX - 53/116 (Plasma Freeze)",
+      "number": "053/116",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211428_200w.jpg",
+      "regular_price": 31.5,
+      "variants": {
+        "Holofoil": 31.5
+      }
+    },
+    {
+      "id": 211429,
+      "name": "Dialga - DP26 (DP Black Star Promo)",
+      "number": "DP26",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211429_200w.jpg",
+      "regular_price": 13.95,
+      "variants": {
+        "Holofoil": 13.95
+      }
+    },
+    {
+      "id": 211430,
+      "name": "M Diancie EX - XY44",
+      "number": "XY44",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211430_200w.jpg",
+      "regular_price": 14.97,
+      "variants": {
+        "Holofoil": 14.97
+      }
+    },
+    {
+      "id": 211433,
+      "name": "Eevee GX - SM174 (SM Black Star Promo)",
+      "number": "SM174",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211433_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211437,
+      "name": "Eevee GX - SM175 (SM Black Star Promo)",
+      "number": "SM175",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211437_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211439,
+      "name": "Eevee GX - SM176 (SM Black Star Promo)",
+      "number": "SM176",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211439_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211445,
+      "name": "Electabuzz - 1 (Best of Game 1 Promo)",
+      "number": "001",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211445_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211446,
+      "name": "Groudon - XY52 (XY Black Star Promo)",
+      "number": "XY52",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211446_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211448,
+      "name": "Darkrai & Cresselia Legend - 99/102 & 100/102 (Single Oversized Promo)",
+      "number": "099/102 & 100/102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211448_200w.jpg",
+      "regular_price": 99.86,
+      "variants": {
+        "Holofoil": 99.86
+      }
+    },
+    {
+      "id": 211449,
+      "name": "Palkia & Dialga Legends - 101/102 + 102/102 (Single Oversized Promo)",
+      "number": "101/102 + 102/102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211449_200w.jpg",
+      "regular_price": 299.99,
+      "variants": {
+        "Holofoil": 299.99
+      }
+    },
+    {
+      "id": 211450,
+      "name": "M Gyarados EX - 27/122",
+      "number": "027/122",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211450_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211453,
+      "name": "Umbreon & Darkrai GX - SM241",
+      "number": "SM241",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211453_200w.jpg",
+      "regular_price": 87.04,
+      "variants": {
+        "Holofoil": 87.04
+      }
+    },
+    {
+      "id": 211454,
+      "name": "Espeon & Deoxys GX Oversized - SM240 (SM Black Star Promo)",
+      "number": "SM240",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211454_200w.jpg",
+      "regular_price": 31.28,
+      "variants": {
+        "Holofoil": 31.28
+      }
+    },
+    {
+      "id": 211457,
+      "name": "Keldeo EX - 49/99",
+      "number": "049/099",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211457_200w.jpg",
+      "regular_price": 16.95,
+      "variants": {
+        "Holofoil": 16.95
+      }
+    },
+    {
+      "id": 211458,
+      "name": "Krookodile EX - XY25",
+      "number": "XY25",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211458_200w.jpg",
+      "regular_price": 9.97,
+      "variants": {
+        "Holofoil": 9.97
+      }
+    },
+    {
+      "id": 211459,
+      "name": "Kyogre - XY51",
+      "number": "XY51",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211459_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211461,
+      "name": "M Metagross EX - XY35",
+      "number": "XY35",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211461_200w.jpg",
+      "regular_price": 17.9,
+      "variants": {
+        "Holofoil": 17.9
+      }
+    },
+    {
+      "id": 211463,
+      "name": "Pikachu EX - XY124",
+      "number": "XY124",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211463_200w.jpg",
+      "regular_price": 89.99,
+      "variants": {
+        "Holofoil": 89.99
+      }
+    },
+    {
+      "id": 211464,
+      "name": "Rayquaza EX - XY69",
+      "number": "XY69",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211464_200w.jpg",
+      "regular_price": 6.74,
+      "variants": {
+        "Holofoil": 6.74
+      }
+    },
+    {
+      "id": 211466,
+      "name": "M Swampert EX - XY87",
+      "number": "XY87",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211466_200w.jpg",
+      "regular_price": 34.14,
+      "variants": {
+        "Holofoil": 34.14
+      }
+    },
+    {
+      "id": 211470,
+      "name": "Silvally GX - 90/111",
+      "number": "090/111",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211470_200w.jpg",
+      "regular_price": 5.84,
+      "variants": {
+        "Holofoil": 5.84
+      }
+    },
+    {
+      "id": 211485,
+      "name": "Ultra Necrozma GX - SM126",
+      "number": "SM126",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211485_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211486,
+      "name": "M Salamence EX - XY171",
+      "number": "XY171",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211486_200w.jpg",
+      "regular_price": 49.95,
+      "variants": {
+        "Holofoil": 49.95
+      }
+    },
+    {
+      "id": 211487,
+      "name": "Venusaur EX - XY123",
+      "number": "XY123",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211487_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211488,
+      "name": "Xerneas - XY05",
+      "number": "XY05",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211488_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211489,
+      "name": "Yveltal - XY06",
+      "number": "XY06",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211489_200w.jpg",
+      "regular_price": 59.99,
+      "variants": {
+        "Holofoil": 59.99
+      }
+    },
+    {
+      "id": 211491,
+      "name": "Volcanion - 26/114",
+      "number": "026/114",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211491_200w.jpg",
+      "regular_price": 70.0,
+      "variants": {
+        "Holofoil": 70.0
+      }
+    },
+    {
+      "id": 211495,
+      "name": "Zygarde EX - 54a/124",
+      "number": "054a/124",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211495_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211496,
+      "name": "Salamence GX - SM139 (SM Black Star Promo)",
+      "number": "SM139",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211496_200w.jpg",
+      "regular_price": 18.21,
+      "variants": {
+        "Holofoil": 18.21
+      }
+    },
+    {
+      "id": 211497,
+      "name": "Metal Energy - 94/109 (EX Ruby & Sapphire)",
+      "number": "94/109",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211497_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211498,
+      "name": "Oran Berry - 85/109",
+      "number": "085/109",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211498_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211499,
+      "name": "Multi Energy - 93/100",
+      "number": "093/100",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211499_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211500,
+      "name": "Pikachu - 58/102",
+      "number": "058/102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211500_200w.jpg",
+      "regular_price": 34.49,
+      "variants": {
+        "Normal": 34.49
+      }
+    },
+    {
+      "id": 211501,
+      "name": "Mewtwo EX - 54/99",
+      "number": "054/099",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211501_200w.jpg",
+      "regular_price": 29.45,
+      "variants": {
+        "Holofoil": 29.45
+      }
+    },
+    {
+      "id": 211502,
+      "name": "M Mewtwo EX - 63/162",
+      "number": "063/162",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211502_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211503,
+      "name": "M Mewtwo EX - 64/162",
+      "number": "064/162",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211503_200w.jpg",
+      "regular_price": 199.99,
+      "variants": {
+        "Holofoil": 199.99
+      }
+    },
+    {
+      "id": 211504,
+      "name": "Palkia - DP27",
+      "number": "DP27",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211504_200w.jpg",
+      "regular_price": 17.0,
+      "variants": {
+        "Holofoil": 17.0
+      }
+    },
+    {
+      "id": 211505,
+      "name": "Regigigas - DP40",
+      "number": "DP40",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211505_200w.jpg",
+      "regular_price": 99.99,
+      "variants": {
+        "Holofoil": 99.99
+      }
+    },
+    {
+      "id": 211506,
+      "name": "Rocket's Hitmonchan - 11/132",
+      "number": "011/132",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211506_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211507,
+      "name": "Rocket's Mewtwo - 14/132",
+      "number": "014/132",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211507_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211508,
+      "name": "Rocket's Scizor - 4",
+      "number": "004",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211508_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 211509,
+      "name": "M Rayquaza EX - 98/98",
+      "number": "098/098",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211509_200w.jpg",
+      "regular_price": 53.48,
+      "variants": {
+        "Holofoil": 53.48
+      }
+    },
+    {
+      "id": 211510,
+      "name": "Primal Groudon EX - 97/98",
+      "number": "097/098",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211510_200w.jpg",
+      "regular_price": 120.0,
+      "variants": {
+        "Holofoil": 120.0
+      }
+    },
+    {
+      "id": 211511,
+      "name": "Primal Kyogre EX - 96/98",
+      "number": "096/098",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211511_200w.jpg",
+      "regular_price": 100.0,
+      "variants": {
+        "Holofoil": 100.0
+      }
+    },
+    {
+      "id": 211512,
+      "name": "Primal Groudon EX - 86/160",
+      "number": "086/160",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211512_200w.jpg",
+      "regular_price": 34.93,
+      "variants": {
+        "Holofoil": 34.93
+      }
+    },
+    {
+      "id": 211513,
+      "name": "Primal Kyogre EX - 55/160",
+      "number": "055/160",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/211513_200w.jpg",
+      "regular_price": 52.04,
+      "variants": {
+        "Holofoil": 52.04
+      }
+    },
+    {
+      "id": 212823,
+      "name": "Rayquaza GX - 177a/168",
+      "number": "177a/168",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/212823_200w.jpg",
+      "regular_price": 36.72,
+      "variants": {
+        "Holofoil": 36.72
+      }
+    },
+    {
+      "id": 214229,
+      "name": "Copperajah V - SWSH030",
+      "number": "SWSH030",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/214229_200w.jpg",
+      "regular_price": 3.5,
+      "variants": {
+        "Holofoil": 3.5
+      }
+    },
+    {
+      "id": 214236,
+      "name": "Polteageist V - SWSH021",
+      "number": "SWSH021",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/214236_200w.jpg",
+      "regular_price": 5.09,
+      "variants": {
+        "Holofoil": 5.09
+      }
+    },
+    {
+      "id": 220274,
+      "name": "Galarian Sirfetch'd V - SWSH043",
+      "number": "SWSH043",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/220274_200w.jpg",
+      "regular_price": 2.47,
+      "variants": {
+        "Holofoil": 2.47
+      }
+    },
+    {
+      "id": 220282,
+      "name": "Eternatus VMAX - SWSH045",
+      "number": "SWSH045",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/220282_200w.jpg",
+      "regular_price": 5.85,
+      "variants": {
+        "Holofoil": 5.85
+      }
+    },
+    {
+      "id": 220753,
+      "name": "Inteleon V - SWSH016",
+      "number": "SWSH016",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/220753_200w.jpg",
+      "regular_price": 4.2,
+      "variants": {
+        "Holofoil": 4.2
+      }
+    },
+    {
+      "id": 220754,
+      "name": "Rillaboom V - SWSH014",
+      "number": "SWSH014",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/220754_200w.jpg",
+      "regular_price": 7.04,
+      "variants": {
+        "Holofoil": 7.04
+      }
+    },
+    {
+      "id": 220755,
+      "name": "Cinderace V - SWSH015",
+      "number": "SWSH015",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/220755_200w.jpg",
+      "regular_price": 8.06,
+      "variants": {
+        "Holofoil": 8.06
+      }
+    },
+    {
+      "id": 223753,
+      "name": "Dubwool V - SWSH049",
+      "number": "SWSH049",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/223753_200w.jpg",
+      "regular_price": 0.93,
+      "variants": {
+        "Holofoil": 0.93
+      }
+    },
+    {
+      "id": 223756,
+      "name": "Hatterene V - SWSH055",
+      "number": "SWSH055",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/223756_200w.jpg",
+      "regular_price": 1.56,
+      "variants": {
+        "Holofoil": 1.56
+      }
+    },
+    {
+      "id": 227026,
+      "name": "Orbeetle V - SWSH078",
+      "number": "SWSH078",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/227026_200w.jpg",
+      "regular_price": 1.64,
+      "variants": {
+        "Holofoil": 1.64
+      }
+    },
+    {
+      "id": 227624,
+      "name": "Dragonite EX - 72/108",
+      "number": "072/108",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/227624_200w.jpg",
+      "regular_price": 10.75,
+      "variants": {
+        "Holofoil": 10.75
+      }
+    },
+    {
+      "id": 227625,
+      "name": "Mewtwo EX - 52/108",
+      "number": "052/108",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/227625_200w.jpg",
+      "regular_price": 9.02,
+      "variants": {
+        "Holofoil": 9.02
+      }
+    },
+    {
+      "id": 228981,
+      "name": "Alakazam V - SWSH083",
+      "number": "SWSH083",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/228981_200w.jpg",
+      "regular_price": 2.94,
+      "variants": {
+        "Holofoil": 2.94
+      }
+    },
+    {
+      "id": 229436,
+      "name": "Grimmsnarl V - SWSH057",
+      "number": "SWSH057",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/229436_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 232443,
+      "name": "Pikachu V - SWSH061",
+      "number": "SWSH061",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232443_200w.jpg",
+      "regular_price": 4.1,
+      "variants": {
+        "Holofoil": 4.1
+      }
+    },
+    {
+      "id": 232609,
+      "name": "Dragapult VMAX - SWSH097",
+      "number": "SWSH097",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232609_200w.jpg",
+      "regular_price": 3.52,
+      "variants": {
+        "Holofoil": 3.52
+      }
+    },
+    {
+      "id": 232614,
+      "name": "Crobat VMAX - SWSH099",
+      "number": "SWSH099",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232614_200w.jpg",
+      "regular_price": 3.91,
+      "variants": {
+        "Holofoil": 3.91
+      }
+    },
+    {
+      "id": 234375,
+      "name": "Venusaur VMAX - SWSH102",
+      "number": "SWSH102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234375_200w.jpg",
+      "regular_price": 8.07,
+      "variants": {
+        "Holofoil": 8.07
+      }
+    },
+    {
+      "id": 234376,
+      "name": "Blastoise VMAX - SWSH103",
+      "number": "SWSH103",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234376_200w.jpg",
+      "regular_price": 9.38,
+      "variants": {
+        "Holofoil": 9.38
+      }
+    },
+    {
+      "id": 234377,
+      "name": "Single Strike Urshifu V - SWSH106",
+      "number": "SWSH106",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234377_200w.jpg",
+      "regular_price": 2.26,
+      "variants": {
+        "Holofoil": 2.26
+      }
+    },
+    {
+      "id": 234378,
+      "name": "Rapid Strike Urshifu V - SWSH107",
+      "number": "SWSH107",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/234378_200w.jpg",
+      "regular_price": 2.13,
+      "variants": {
+        "Holofoil": 2.13
+      }
+    },
+    {
+      "id": 236055,
+      "name": "Galarian Rapidash V - SWSH111",
+      "number": "SWSH111",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/236055_200w.jpg",
+      "regular_price": 3.89,
+      "variants": {
+        "Holofoil": 3.89
+      }
+    },
+    {
+      "id": 243659,
+      "name": "Boltund V - SWSH085",
+      "number": "SWSH085",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/243659_200w.jpg",
+      "regular_price": 1.82,
+      "variants": {
+        "Holofoil": 1.82
+      }
+    },
+    {
+      "id": 245869,
+      "name": "Shadow Rider Calyrex V - SWSH131",
+      "number": "SWSH131",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/245869_200w.jpg",
+      "regular_price": 2.56,
+      "variants": {
+        "Holofoil": 2.56
+      }
+    },
+    {
+      "id": 245870,
+      "name": "Ice Rider Calyrex V - SWSH130",
+      "number": "SWSH130",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/245870_200w.jpg",
+      "regular_price": 2.51,
+      "variants": {
+        "Holofoil": 2.51
+      }
+    },
+    {
+      "id": 251104,
+      "name": "Lance's Charizard V - SWSH133",
+      "number": "SWSH133",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/251104_200w.jpg",
+      "regular_price": 4.76,
+      "variants": {
+        "Holofoil": 4.76
+      }
+    },
+    {
+      "id": 251105,
+      "name": "Dark Sylveon V - SWSH134",
+      "number": "SWSH134",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/251105_200w.jpg",
+      "regular_price": 4.64,
+      "variants": {
+        "Holofoil": 4.64
+      }
+    },
+    {
+      "id": 251622,
+      "name": "Cramorant V - SWSH086",
+      "number": "SWSH086",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/251622_200w.jpg",
+      "regular_price": 2.32,
+      "variants": {
+        "Holofoil": 2.32
+      }
+    },
+    {
+      "id": 251623,
+      "name": "Eldegoss V - SWSH084",
+      "number": "SWSH084",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/251623_200w.jpg",
+      "regular_price": 1.56,
+      "variants": {
+        "Normal": 1.56
+      }
+    },
+    {
+      "id": 252817,
+      "name": "Dragapult (Prime) - SWSH132",
+      "number": "SWSH132",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/252817_200w.jpg",
+      "regular_price": 4.29,
+      "variants": {
+        "Holofoil": 4.29
+      }
+    },
+    {
+      "id": 253395,
+      "name": "Reshiram & Charizard GX - SM247",
+      "number": "SM247",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/253395_200w.jpg",
+      "regular_price": 10.54,
+      "variants": {
+        "Holofoil": 10.54
+      }
+    },
+    {
+      "id": 253398,
+      "name": "Pikachu & Zekrom GX - SM248",
+      "number": "SM248",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/253398_200w.jpg",
+      "regular_price": 10.46,
+      "variants": {
+        "Holofoil": 10.46
+      }
+    },
+    {
+      "id": 253399,
+      "name": "Snorlax VMAX - 142/202",
+      "number": "142/202",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/253399_200w.jpg",
+      "regular_price": 18.48,
+      "variants": {
+        "Holofoil": 18.48
+      }
+    },
+    {
+      "id": 253420,
+      "name": "Hoopa V - SWSH176",
+      "number": "SWSH176",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/253420_200w.jpg",
+      "regular_price": 2.05,
+      "variants": {
+        "Holofoil": 2.05
+      }
+    },
+    {
+      "id": 253421,
+      "name": "Dragonite V - SWSH154",
+      "number": "SWSH154",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/253421_200w.jpg",
+      "regular_price": 5.94,
+      "variants": {
+        "Holofoil": 5.94
+      }
+    },
+    {
+      "id": 257241,
+      "name": "Single Strike Urshifu VMAX - 086/163",
+      "number": "086/163",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/257241_200w.jpg",
+      "regular_price": 3.69,
+      "variants": {
+        "Holofoil": 3.69
+      }
+    },
+    {
+      "id": 257242,
+      "name": "Rapid Strike Urshifu VMAX - 088/163",
+      "number": "088/163",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/257242_200w.jpg",
+      "regular_price": 4.37,
+      "variants": {
+        "Holofoil": 4.37
+      }
+    },
+    {
+      "id": 257708,
+      "name": "Vaporeon VMAX - SWSH182",
+      "number": "SWSH182",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/257708_200w.jpg",
+      "regular_price": 18.99,
+      "variants": {
+        "Holofoil": 18.99
+      }
+    },
+    {
+      "id": 257709,
+      "name": "Flareon VMAX - SWSH180",
+      "number": "SWSH180",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/257709_200w.jpg",
+      "regular_price": 15.97,
+      "variants": {
+        "Holofoil": 15.97
+      }
+    },
+    {
+      "id": 257710,
+      "name": "Jolteon VMAX - SWSH184",
+      "number": "SWSH184",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/257710_200w.jpg",
+      "regular_price": 18.14,
+      "variants": {
+        "Holofoil": 18.14
+      }
+    },
+    {
+      "id": 257780,
+      "name": "Pikachu - 58/102 (25th Anniversary)",
+      "number": "58/102",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/257780_200w.jpg",
+      "regular_price": 7.7,
+      "variants": {
+        "Normal": 7.7
+      }
+    },
+    {
+      "id": 260712,
+      "name": "Pikachu V - SWSH198",
+      "number": "SWSH198",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/260712_200w.jpg",
+      "regular_price": 3.43,
+      "variants": {
+        "Holofoil": 3.43
+      }
+    },
+    {
+      "id": 260877,
+      "name": "Light Toxtricity - SWSH137",
+      "number": "SWSH137",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/260877_200w.jpg",
+      "regular_price": 13.4,
+      "variants": {
+        "Normal": 13.4
+      }
+    },
+    {
+      "id": 260878,
+      "name": "Mimikyu (Delta Species) - SWSH136",
+      "number": "SWSH136",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/260878_200w.jpg",
+      "regular_price": 31.84,
+      "variants": {
+        "Holofoil": 31.84
+      }
+    },
+    {
+      "id": 260879,
+      "name": "Hydreigon C - SWSH138",
+      "number": "SWSH138",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/260879_200w.jpg",
+      "regular_price": 6.65,
+      "variants": {
+        "Normal": 6.65
+      }
+    },
+    {
+      "id": 263260,
+      "name": "Leafeon VSTAR - SWSH195",
+      "number": "SWSH195",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/263260_200w.jpg",
+      "regular_price": 8.39,
+      "variants": {
+        "Holofoil": 8.39
+      }
+    },
+    {
+      "id": 263261,
+      "name": "Glaceon VSTAR - SWSH197",
+      "number": "SWSH197",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/263261_200w.jpg",
+      "regular_price": 6.69,
+      "variants": {
+        "Holofoil": 6.69
+      }
+    },
+    {
+      "id": 264312,
+      "name": "Snorlax V - 141/202",
+      "number": "141/202",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/264312_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 268305,
+      "name": "Lucario VSTAR - SWSH214",
+      "number": "SWSH214",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/268305_200w.jpg",
+      "regular_price": 3.12,
+      "variants": {
+        "Holofoil": 3.12
+      }
+    },
+    {
+      "id": 274414,
+      "name": "Hisuian Decidueye VSTAR - 084/189",
+      "number": "084/189",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/274414_200w.jpg",
+      "regular_price": 19.99,
+      "variants": {
+        "Holofoil": 19.99
+      }
+    },
+    {
+      "id": 276050,
+      "name": "Kleavor VSTAR - SWSH249",
+      "number": "SWSH249",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/276050_200w.jpg",
+      "regular_price": 1.59,
+      "variants": {
+        "Holofoil": 1.59
+      }
+    },
+    {
+      "id": 276051,
+      "name": "Boltund V - SWSH219",
+      "number": "SWSH219",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/276051_200w.jpg",
+      "regular_price": 1.44,
+      "variants": {
+        "Holofoil": 1.44
+      }
+    },
+    {
+      "id": 277679,
+      "name": "Dragonite GX - SM156",
+      "number": "SM156",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/277679_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 279028,
+      "name": "Alolan Exeggutor V - SWSH225",
+      "number": "SWSH225",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/279028_200w.jpg",
+      "regular_price": 1.22,
+      "variants": {
+        "Holofoil": 1.22
+      }
+    },
+    {
+      "id": 284277,
+      "name": "Arceus VSTAR - 123/172",
+      "number": "123/172",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284277_200w.jpg",
+      "regular_price": 14.62,
+      "variants": {
+        "Holofoil": 14.62
+      }
+    },
+    {
+      "id": 284285,
+      "name": "Lucario V - 146/264",
+      "number": "146/264",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284285_200w.jpg",
+      "regular_price": 3.12,
+      "variants": {
+        "Holofoil": 3.12
+      }
+    },
+    {
+      "id": 284499,
+      "name": "Infernape V - SWSH252",
+      "number": "SWS252",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/284499_200w.jpg",
+      "regular_price": 2.37,
+      "variants": {
+        "Holofoil": 2.37
+      }
+    },
+    {
+      "id": 449513,
+      "name": "Origin Forme Dialga VSTAR - SWSH256",
+      "number": "SWSH256",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/449513_200w.jpg",
+      "regular_price": 3.9,
+      "variants": {
+        "Holofoil": 3.9
+      }
+    },
+    {
+      "id": 449514,
+      "name": "Origin Forme Palkia VSTAR - SWSH254",
+      "number": "SWSH254",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/449514_200w.jpg",
+      "regular_price": 2.7,
+      "variants": {
+        "Holofoil": 2.7
+      }
+    },
+    {
+      "id": 449517,
+      "name": "Virizion V - SWSH295",
+      "number": "SWSH295",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/449517_200w.jpg",
+      "regular_price": 1.45,
+      "variants": {
+        "Holofoil": 1.45
+      }
+    },
+    {
+      "id": 449524,
+      "name": "Zeraora VSTAR - SWSH265",
+      "number": "SWSH265",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/449524_200w.jpg",
+      "regular_price": 4.64,
+      "variants": {
+        "Holofoil": 4.64
+      }
+    },
+    {
+      "id": 449525,
+      "name": "Deoxys VSTAR - SWSH268",
+      "number": "SWSH268",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/449525_200w.jpg",
+      "regular_price": 5.81,
+      "variants": {
+        "Holofoil": 5.81
+      }
+    },
+    {
+      "id": 449528,
+      "name": "Hisuian Zoroark VSTAR - SWSH298",
+      "number": "SWSH298",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/449528_200w.jpg",
+      "regular_price": 2.51,
+      "variants": {
+        "Holofoil": 2.51
+      }
+    },
+    {
+      "id": 450093,
+      "name": "Mew V - 069/189",
+      "number": "069/189",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450093_200w.jpg",
+      "regular_price": 59.33,
+      "variants": {
+        "Holofoil": 59.33
+      }
+    },
+    {
+      "id": 450094,
+      "name": "Kyurem V - 048/196",
+      "number": "048/196",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450094_200w.jpg",
+      "regular_price": 9.94,
+      "variants": {
+        "Holofoil": 9.94
+      }
+    },
+    {
+      "id": 450108,
+      "name": "Darkrai VSTAR - 099/189",
+      "number": "099/189",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450108_200w.jpg",
+      "regular_price": 3.28,
+      "variants": {
+        "Holofoil": 3.28
+      }
+    },
+    {
+      "id": 450109,
+      "name": "Shaymin VSTAR - 014/172",
+      "number": "014/172",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450109_200w.jpg",
+      "regular_price": 3.08,
+      "variants": {
+        "Holofoil": 3.08
+      }
+    },
+    {
+      "id": 450111,
+      "name": "Rayquaza VMAX - 111/203",
+      "number": "111/203",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450111_200w.jpg",
+      "regular_price": 14.75,
+      "variants": {
+        "Holofoil": 14.75
+      }
+    },
+    {
+      "id": 450112,
+      "name": "Duraludon VMAX - 123/203",
+      "number": "123/203",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/450112_200w.jpg",
+      "regular_price": 3.7,
+      "variants": {
+        "Holofoil": 3.7
+      }
+    },
+    {
+      "id": 451116,
+      "name": "Hisuian Electrode V - SWSH294",
+      "number": "SWSH294",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/451116_200w.jpg",
+      "regular_price": 1.74,
+      "variants": {
+        "Holofoil": 1.74
+      }
+    },
+    {
+      "id": 475409,
+      "name": "Eternatus V - 116/189",
+      "number": "116/189",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/475409_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 475654,
+      "name": "Koraidon ex",
+      "number": "125/198",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/475654_200w.jpg",
+      "regular_price": 4.07,
+      "variants": {
+        "Holofoil": 4.07
+      }
+    },
+    {
+      "id": 475655,
+      "name": "Miraidon ex",
+      "number": "081/198",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/475655_200w.jpg",
+      "regular_price": 7.03,
+      "variants": {
+        "Holofoil": 7.03
+      }
+    },
+    {
+      "id": 477069,
+      "name": "Morpeko V-Union (SWSH287-290)",
+      "number": "SWSH290",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/477069_200w.jpg",
+      "regular_price": 4.34,
+      "variants": {
+        "Holofoil": 4.34
+      }
+    },
+    {
+      "id": 478425,
+      "name": "Pikachu VMAX - SWSH286",
+      "number": "SWSH286",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/478425_200w.jpg",
+      "regular_price": 5.69,
+      "variants": {
+        "Holofoil": 5.69
+      }
+    },
+    {
+      "id": 479879,
+      "name": "Regieleki V - SWSH280",
+      "number": "SWSH280",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/479879_200w.jpg",
+      "regular_price": 0.96,
+      "variants": {
+        "Holofoil": 0.96
+      }
+    },
+    {
+      "id": 479880,
+      "name": "Regidrago V - SWSH281",
+      "number": "SWSH281",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/479880_200w.jpg",
+      "regular_price": 1.12,
+      "variants": {
+        "Holofoil": 1.12
+      }
+    },
+    {
+      "id": 484447,
+      "name": "Charizard VSTAR",
+      "number": "018/172",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/484447_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 484449,
+      "name": "Lugia VSTAR",
+      "number": "139/195",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/484449_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 487439,
+      "name": "Mimikyu ex",
+      "number": "004",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/487439_200w.jpg",
+      "regular_price": 5.96,
+      "variants": {
+        "Holofoil": 5.96
+      }
+    },
+    {
+      "id": 491634,
+      "name": "Pikachu V - 043/185 (Vivid Voltage Stamped)",
+      "number": "043/185",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/491634_200w.jpg",
+      "regular_price": 21.43,
+      "variants": {
+        "Holofoil": 21.43
+      }
+    },
+    {
+      "id": 497721,
+      "name": "Cyclizar ex",
+      "number": "018",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/497721_200w.jpg",
+      "regular_price": 1.11,
+      "variants": {
+        "Holofoil": 1.11
+      }
+    },
+    {
+      "id": 506006,
+      "name": "Lugia V - SWSH301",
+      "number": "SWSH301",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/506006_200w.jpg",
+      "regular_price": 4.87,
+      "variants": {
+        "Holofoil": 4.87
+      }
+    },
+    {
+      "id": 520722,
+      "name": "Zapdos ex - 049",
+      "number": "049",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/520722_200w.jpg",
+      "regular_price": 1.79,
+      "variants": {
+        "Holofoil": 1.79
+      }
+    },
+    {
+      "id": 529857,
+      "name": "Roaring Moon ex - 067",
+      "number": "067",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/529857_200w.jpg",
+      "regular_price": 2.3,
+      "variants": {
+        "Holofoil": 2.3
+      }
+    },
+    {
+      "id": 531864,
+      "name": "Iron Valiant ex - 068",
+      "number": "068",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/531864_200w.jpg",
+      "regular_price": 1.77,
+      "variants": {
+        "Holofoil": 1.77
+      }
+    },
+    {
+      "id": 537592,
+      "name": "Lucario V - 078/189",
+      "number": "078/189",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/537592_200w.jpg",
+      "regular_price": 0.93,
+      "variants": {
+        "Holofoil": 0.93
+      }
+    },
+    {
+      "id": 537976,
+      "name": "Skeledirge ex - 081",
+      "number": "081",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/537976_200w.jpg",
+      "regular_price": 2.13,
+      "variants": {
+        "Holofoil": 2.13
+      }
+    },
+    {
+      "id": 537977,
+      "name": "Quaquaval ex - 084",
+      "number": "084",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/537977_200w.jpg",
+      "regular_price": 2.35,
+      "variants": {
+        "Holofoil": 2.35
+      }
+    },
+    {
+      "id": 537979,
+      "name": "Meowscarada ex - 078",
+      "number": "078",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/537979_200w.jpg",
+      "regular_price": 3.66,
+      "variants": {
+        "Holofoil": 3.66
+      }
+    },
+    {
+      "id": 542981,
+      "name": "Blastoise EX - XY122",
+      "number": "XY122",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/542981_200w.jpg",
+      "regular_price": 900.0,
+      "variants": {
+        "Holofoil": 900.0
+      }
+    },
+    {
+      "id": 543638,
+      "name": "Mabosstiff ex - Jumbo Card",
+      "number": "086",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/543638_200w.jpg",
+      "regular_price": 2.03,
+      "variants": {
+        "Holofoil": 2.03
+      }
+    },
+    {
+      "id": 545663,
+      "name": "Lugia ex - 017/034",
+      "number": "017/034",
+      "rarity": "Classic Collection",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/545663_200w.jpg",
+      "regular_price": 2.07,
+      "variants": {
+        "Holofoil": 2.07
+      }
+    },
+    {
+      "id": 548540,
+      "name": "Grafaiai ex - 100 (SV: Scarlet & Violet Promo Cards)",
+      "number": "100",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/548540_200w.jpg",
+      "regular_price": 1.87,
+      "variants": {
+        "Holofoil": 1.87
+      }
+    },
+    {
+      "id": 560085,
+      "name": "Palafin ex - 126",
+      "number": "126",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/560085_200w.jpg",
+      "regular_price": 1.57,
+      "variants": {
+        "Holofoil": 1.57
+      }
+    },
+    {
+      "id": 560469,
+      "name": "Rayquaza - XY64",
+      "number": "XY64",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/560469_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 564282,
+      "name": "Garchomp ex - 038/182",
+      "number": "038/182",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/564282_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 564283,
+      "name": "Iron Crown ex - 081/162",
+      "number": "081/162",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/564283_200w.jpg",
+      "regular_price": 9.96,
+      "variants": {
+        "Holofoil": 9.96
+      }
+    },
+    {
+      "id": 564284,
+      "name": "Raging Bolt ex - 123/162",
+      "number": "123/162",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/564284_200w.jpg",
+      "regular_price": 9.31,
+      "variants": {
+        "Holofoil": 9.31
+      }
+    },
+    {
+      "id": 564470,
+      "name": "Banette ex - 088/198",
+      "number": "088/198",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/564470_200w.jpg",
+      "regular_price": 2.91,
+      "variants": {
+        "Holofoil": 2.91
+      }
+    },
+    {
+      "id": 576949,
+      "name": "Rayquaza V 100/159",
+      "number": "100/159",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/576949_200w.jpg",
+      "regular_price": 2.27,
+      "variants": {
+        "Normal": 2.27
+      }
+    },
+    {
+      "id": 580786,
+      "name": "Oinkologne ex - 158/198",
+      "number": "158/198",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/580786_200w.jpg",
+      "regular_price": 3.6,
+      "variants": {
+        "Holofoil": 3.6
+      }
+    },
+    {
+      "id": 581987,
+      "name": "Charizard ex - 125/197",
+      "number": "125/197",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/581987_200w.jpg",
+      "regular_price": 41.99,
+      "variants": {
+        "Normal": 41.99
+      }
+    },
+    {
+      "id": 584511,
+      "name": "Jirachi V - 299",
+      "number": "SWSH299",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/584511_200w.jpg",
+      "regular_price": 3.38,
+      "variants": {
+        "Normal": 3.38
+      }
+    },
+    {
+      "id": 587370,
+      "name": "Chien-Pao ex - 061/193",
+      "number": "061/193",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/587370_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 594779,
+      "name": "Terapagos ex - 128/142",
+      "number": "128/142",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/594779_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 595474,
+      "name": "Bloodmoon Ursaluna ex - 177",
+      "number": "141/167",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/595474_200w.jpg",
+      "regular_price": 1.68,
+      "variants": {
+        "Holofoil": 1.68
+      }
+    },
+    {
+      "id": 596423,
+      "name": "Houndstone ex - 162",
+      "number": "162",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/596423_200w.jpg",
+      "regular_price": 1.31,
+      "variants": {
+        "Holofoil": 1.31
+      }
+    },
+    {
+      "id": 599671,
+      "name": "Decidueye GX - 12/149 (Decidueye GX Challenge Box)",
+      "number": "12/149",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/599671_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 599965,
+      "name": "Luxray ex - 068/167 (Meddling Sparks Premium Collection)",
+      "number": "068/167",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/599965_200w.jpg",
+      "regular_price": 3.66,
+      "variants": {
+        "Holofoil": 3.66
+      }
+    },
+    {
+      "id": 602875,
+      "name": "Decidueye ex - 015/197",
+      "number": "015/197",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/602875_200w.jpg",
+      "regular_price": 14.99,
+      "variants": {
+        "Holofoil": 14.99
+      }
+    },
+    {
+      "id": 605497,
+      "name": "Zacian V - 095/159",
+      "number": "095/159",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/605497_200w.jpg",
+      "regular_price": 1.4,
+      "variants": {
+        "Holofoil": 1.4
+      }
+    },
+    {
+      "id": 618764,
+      "name": "Blastoise ex - 009/165",
+      "number": "009/165",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/618764_200w.jpg",
+      "regular_price": 2.43,
+      "variants": {
+        "Holofoil": 2.43
+      }
+    },
+    {
+      "id": 618848,
+      "name": "Zygarde EX - 54/124",
+      "number": "054/124",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/618848_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 625633,
+      "name": "Hop's Zacian ex - SVP193",
+      "number": "SVP193",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/625633_200w.jpg",
+      "regular_price": 0.88,
+      "variants": {
+        "Holofoil": 0.88
+      }
+    },
+    {
+      "id": 639951,
+      "name": "Team Rocket's Mewtwo ex",
+      "number": "205",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/639951_200w.jpg",
+      "regular_price": 4.34,
+      "variants": {
+        "Holofoil": 4.34
+      }
+    },
+    {
+      "id": 641615,
+      "name": "Charizard ex -196",
+      "number": "196",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/641615_200w.jpg",
+      "regular_price": 4.26,
+      "variants": {
+        "Normal": 4.26
+      }
+    },
+    {
+      "id": 648459,
+      "name": "Hearthflame Mask Ogerpon ex (Twilight Masquerade Stamp)",
+      "number": "040/167",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/648459_200w.jpg",
+      "regular_price": 1.91,
+      "variants": {
+        "Holofoil": 1.91
+      }
+    },
+    {
+      "id": 648584,
+      "name": "Venusaur ex",
+      "number": "001/142",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/648584_200w.jpg",
+      "regular_price": 4.26,
+      "variants": {
+        "Holofoil": 4.26
+      }
+    },
+    {
+      "id": 651982,
+      "name": "Blaziken ex",
+      "number": "024/159",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/651982_200w.jpg",
+      "regular_price": 7.57,
+      "variants": {
+        "Holofoil": 7.57
+      }
+    },
+    {
+      "id": 652029,
+      "name": "Charizard ex - 054/091",
+      "number": "054/091",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/652029_200w.jpg",
+      "regular_price": 5.74,
+      "variants": {
+        "Holofoil": 5.74
+      }
+    },
+    {
+      "id": 654780,
+      "name": "Lucario ex (Prismatic Evolutions Stamp)",
+      "number": "051/131",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654780_200w.jpg",
+      "regular_price": 1.48,
+      "variants": {
+        "Holofoil": 1.48
+      }
+    },
+    {
+      "id": 657847,
+      "name": "Mega Latias ex - 011",
+      "number": "011",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657847_200w.jpg",
+      "regular_price": 1.09,
+      "variants": {
+        "Holofoil": 1.09
+      }
+    },
+    {
+      "id": 657883,
+      "name": "Lugia ex (Prismatic Evolutions Stamped)",
+      "number": "082/131",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657883_200w.jpg",
+      "regular_price": 5.97,
+      "variants": {
+        "Holofoil": 5.97
+      }
+    },
+    {
+      "id": 660078,
+      "name": "Mimikyu ex (Journey Together Stamped)",
+      "number": "069/159",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/660078_200w.jpg",
+      "regular_price": 4.89,
+      "variants": {
+        "Holofoil": 4.89
+      }
+    },
+    {
+      "id": 662000,
+      "name": "Salamence ex - 114/159",
+      "number": "114/159",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/662000_200w.jpg",
+      "regular_price": 1.92,
+      "variants": {
+        "Holofoil": 1.92
+      }
+    },
+    {
+      "id": 663178,
+      "name": "Mega Lucario ex - 012",
+      "number": "012",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/663178_200w.jpg",
+      "regular_price": 3.03,
+      "variants": {
+        "Holofoil": 3.03
+      }
+    },
+    {
+      "id": 663406,
+      "name": "Snorlax ex (Prismatic Evolution Stamped)",
+      "number": "076/131",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/663406_200w.jpg",
+      "regular_price": 3.48,
+      "variants": {
+        "Holofoil": 3.48
+      }
+    },
+    {
+      "id": 664057,
+      "name": "Greninja ex (Stellar Crown Stamped)",
+      "number": "041/142",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664057_200w.jpg",
+      "regular_price": 1.91,
+      "variants": {
+        "Holofoil": 1.91
+      }
+    },
+    {
+      "id": 664089,
+      "name": "Incineroar ex - 034/162",
+      "number": "034/162",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664089_200w.jpg",
+      "regular_price": 3.71,
+      "variants": {
+        "Holofoil": 3.71
+      }
+    },
+    {
+      "id": 664137,
+      "name": "Reshiram ex (Journey Together Stamped)",
+      "number": "030/159",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664137_200w.jpg",
+      "regular_price": 1.64,
+      "variants": {
+        "Holofoil": 1.64
+      }
+    },
+    {
+      "id": 664142,
+      "name": "Black Kyurem ex (Surging Sparks Stamped)",
+      "number": "048/191",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664142_200w.jpg",
+      "regular_price": 1.14,
+      "variants": {
+        "Holofoil": 1.14
+      }
+    },
+    {
+      "id": 664146,
+      "name": "Melmetal ex (Stellar Crown Stamped)",
+      "number": "105/142",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664146_200w.jpg",
+      "regular_price": 0.81,
+      "variants": {
+        "Holofoil": 0.81
+      }
+    },
+    {
+      "id": 664148,
+      "name": "Archaludon ex (Surging Sparks Stamped)",
+      "number": "130/191",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664148_200w.jpg",
+      "regular_price": 1.09,
+      "variants": {
+        "Holofoil": 1.09
+      }
+    },
+    {
+      "id": 664901,
+      "name": "Dragapult ex - 073/131",
+      "number": "073/131",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664901_200w.jpg",
+      "regular_price": 4.68,
+      "variants": {
+        "Holofoil": 4.68
+      }
+    },
+    {
+      "id": 666593,
+      "name": "Great Tusk ex - 072 (Paldean Fates Stamped)",
+      "number": "072",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/666593_200w.jpg",
+      "regular_price": 1.81,
+      "variants": {
+        "Holofoil": 1.81
+      }
+    },
+    {
+      "id": 668464,
+      "name": "Mega Venusaur ex - 013",
+      "number": "013",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/668464_200w.jpg",
+      "regular_price": 1.85,
+      "variants": {
+        "Holofoil": 1.85
+      }
+    },
+    {
+      "id": 668511,
+      "name": "Mega Kangaskhan ex - 025",
+      "number": "025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/668511_200w.jpg",
+      "regular_price": 1.29,
+      "variants": {
+        "Holofoil": 1.29
+      }
+    },
+    {
+      "id": 668961,
+      "name": "Kyurem ex (Black Bolt)",
+      "number": "028/086",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/668961_200w.jpg",
+      "regular_price": 0.73,
+      "variants": {
+        "Holofoil": 0.73
+      }
+    },
+    {
+      "id": 692115,
+      "name": "Mega Meganium ex",
+      "number": "034",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/692115_200w.jpg",
+      "regular_price": 1.11,
+      "variants": {
+        "Holofoil": 1.11
+      }
+    },
+    {
+      "id": 692116,
+      "name": "Mega Emboar ex",
+      "number": "035",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/692116_200w.jpg",
+      "regular_price": 0.72,
+      "variants": {
+        "Holofoil": 0.72
+      }
+    },
+    {
+      "id": 692117,
+      "name": "Mega Feraligatr ex",
+      "number": "036",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/692117_200w.jpg",
+      "regular_price": 1.04,
+      "variants": {
+        "Holofoil": 1.04
+      }
+    },
+    {
+      "id": 694604,
+      "name": "Mega Zygarde ex",
+      "number": "047/088",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/694604_200w.jpg",
+      "regular_price": 1.18,
+      "variants": {
+        "Holofoil": 1.18
+      }
+    },
+    {
+      "id": 696460,
+      "name": "Mega Zygarde ex - 071",
+      "number": "071",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/696460_200w.jpg",
+      "regular_price": 1.02,
+      "variants": {
+        "Holofoil": 1.02
+      }
+    },
+    {
+      "id": 704880,
+      "name": "Mega Greninja ex - 081",
+      "number": "022/086",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/704880_200w.jpg",
+      "regular_price": 2.05,
+      "variants": {
+        "Holofoil": 2.05
+      }
+    },
+    {
+      "id": 707205,
+      "name": "Yveltal EX - 79/146",
+      "number": "79/146",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707205_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 707206,
+      "name": "Xerneas EX",
+      "number": "97/146",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707206_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 707208,
+      "name": "Aegislash ex",
+      "number": "135/182",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707208_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 707209,
+      "name": "Lycanroc ex",
+      "number": "117/193",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707209_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 707213,
+      "name": "Grovyle - 004 (e-League) [Winner]",
+      "number": "004",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707213_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 707229,
+      "name": "Marshtomp - 011 (e-League) [Winner]",
+      "number": "011",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707229_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 707231,
+      "name": "Primarina GX",
+      "number": "42/149",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707231_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 707232,
+      "name": "Toxtricity V",
+      "number": "070/192",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707232_200w.jpg",
+      "regular_price": 0.49,
+      "variants": {
+        "Holofoil": 0.49
+      }
+    },
+    {
+      "id": 710794,
+      "name": "Mega Hawlucha ex - 116/217",
+      "number": "116/217",
+      "rarity": "Double Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/710794_200w.jpg",
+      "regular_price": 3.78,
+      "variants": {
+        "Holofoil": 3.78
+      }
+    },
+    {
+      "id": 713269,
+      "name": "Greninja ex - 099 (30th Celebration)",
+      "number": "099",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713269_200w.jpg",
+      "regular_price": 2.09,
+      "variants": {
+        "Holofoil": 2.09
+      }
+    },
+    {
+      "id": 713270,
+      "name": "Sylveon ex - 100 (30th Celebration)",
+      "number": "100",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713270_200w.jpg",
+      "regular_price": 2.37,
+      "variants": {
+        "Normal": 2.37
+      }
+    },
+    {
+      "id": 733753,
+      "name": "Mew - 105 (30th Celebration)",
+      "number": "105",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/733753_200w.jpg",
+      "regular_price": 6.14,
+      "variants": {
+        "Holofoil": 6.14
+      }
+    },
+    {
+      "id": 733754,
+      "name": "Mewtwo - 104 (30th Celebration)",
+      "number": "104",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/733754_200w.jpg",
+      "regular_price": 6.69,
+      "variants": {
+        "Holofoil": 6.69
+      }
+    }
+  ]
+}

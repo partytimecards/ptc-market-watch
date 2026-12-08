@@ -1,0 +1,51 @@
+{
+  "set_id": 2214,
+  "set_name": "Kids WB Promos",
+  "cards": [
+    {
+      "id": 162268,
+      "name": "Treecko - 1/5",
+      "number": "001/005",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/162268_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 162269,
+      "name": "Wurmple - 2/5",
+      "number": "002/005",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/162269_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 162270,
+      "name": "Torchic - 3/5",
+      "number": "003/005",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/162270_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 162271,
+      "name": "Mudkip - 4/5",
+      "number": "004/005",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/162271_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 162272,
+      "name": "Pikachu - 5/5",
+      "number": "005/005",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/162272_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "set_id": 2782,
+  "set_name": "McDonald's 25th Anniversary Promos",
+  "cards": [
+    {
+      "id": 232316,
+      "name": "Bulbasaur - 1/25",
+      "number": "001/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232316_200w.jpg",
+      "regular_price": 1.08,
+      "variants": {
+        "Normal": 1.08,
+        "Holofoil": 6.59
+      }
+    },
+    {
+      "id": 232317,
+      "name": "Chikorita - 2/25",
+      "number": "002/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232317_200w.jpg",
+      "regular_price": 0.51,
+      "variants": {
+        "Holofoil": 1.7,
+        "Normal": 0.51
+      }
+    },
+    {
+      "id": 232318,
+      "name": "Treecko - 3/25",
+      "number": "003/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232318_200w.jpg",
+      "regular_price": 0.38,
+      "variants": {
+        "Normal": 0.38,
+        "Holofoil": 3.58
+      }
+    },
+    {
+      "id": 232319,
+      "name": "Turtwig - 4/25",
+      "number": "004/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232319_200w.jpg",
+      "regular_price": 0.43,
+      "variants": {
+        "Normal": 0.43,
+        "Holofoil": 1.68
+      }
+    },
+    {
+      "id": 232320,
+      "name": "Snivy - 5/25",
+      "number": "005/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232320_200w.jpg",
+      "regular_price": 0.35,
+      "variants": {
+        "Normal": 0.35,
+        "Holofoil": 1.29
+      }
+    },
+    {
+      "id": 232321,
+      "name": "Chespin - 6/25",
+      "number": "006/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232321_200w.jpg",
+      "regular_price": 0.38,
+      "variants": {
+        "Normal": 0.38,
+        "Holofoil": 1.16
+      }
+    },
+    {
+      "id": 232322,
+      "name": "Rowlet - 7/25",
+      "number": "007/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232322_200w.jpg",
+      "regular_price": 0.37,
+      "variants": {
+        "Holofoil": 1.44,
+        "Normal": 0.37
+      }
+    },
+    {
+      "id": 232323,
+      "name": "Grookey - 8/25",
+      "number": "008/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232323_200w.jpg",
+      "regular_price": 0.35,
+      "variants": {
+        "Holofoil": 1.18,
+        "Normal": 0.35
+      }
+    },
+    {
+      "id": 232324,
+      "name": "Charmander - 9/25",
+      "number": "009/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232324_200w.jpg",
+      "regular_price": 0.79,
+      "variants": {
+        "Holofoil": 4.8,
+        "Normal": 0.79
+      }
+    },
+    {
+      "id": 232325,
+      "name": "Cyndaquil - 10/25",
+      "number": "010/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232325_200w.jpg",
+      "regular_price": 0.57,
+      "variants": {
+        "Holofoil": 2.07,
+        "Normal": 0.57
+      }
+    },
+    {
+      "id": 232326,
+      "name": "Torchic - 11/25",
+      "number": "011/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232326_200w.jpg",
+      "regular_price": 0.47,
+      "variants": {
+        "Holofoil": 1.97,
+        "Normal": 0.47
+      }
+    },
+    {
+      "id": 232327,
+      "name": "Chimchar - 12/25",
+      "number": "012/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232327_200w.jpg",
+      "regular_price": 0.45,
+      "variants": {
+        "Holofoil": 1.51,
+        "Normal": 0.45
+      }
+    },
+    {
+      "id": 232328,
+      "name": "Tepig - 13/25",
+      "number": "013/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232328_200w.jpg",
+      "regular_price": 0.33,
+      "variants": {
+        "Normal": 0.33,
+        "Holofoil": 1.3
+      }
+    },
+    {
+      "id": 232329,
+      "name": "Fennekin - 14/25",
+      "number": "014/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232329_200w.jpg",
+      "regular_price": 0.33,
+      "variants": {
+        "Holofoil": 1.3,
+        "Normal": 0.33
+      }
+    },
+    {
+      "id": 232330,
+      "name": "Scorbunny - 16/25",
+      "number": "016/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232330_200w.jpg",
+      "regular_price": 0.39,
+      "variants": {
+        "Normal": 0.39,
+        "Holofoil": 1.55
+      }
+    },
+    {
+      "id": 232331,
+      "name": "Squirtle - 17/25",
+      "number": "017/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232331_200w.jpg",
+      "regular_price": 1.44,
+      "variants": {
+        "Holofoil": 7.99,
+        "Normal": 1.44
+      }
+    },
+    {
+      "id": 232332,
+      "name": "Totodile - 18/25",
+      "number": "018/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232332_200w.jpg",
+      "regular_price": 0.65,
+      "variants": {
+        "Normal": 0.65,
+        "Holofoil": 3.97
+      }
+    },
+    {
+      "id": 232333,
+      "name": "Mudkip - 19/25",
+      "number": "019/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232333_200w.jpg",
+      "regular_price": 0.73,
+      "variants": {
+        "Holofoil": 11.3,
+        "Normal": 0.73
+      }
+    },
+    {
+      "id": 232334,
+      "name": "Piplup - 20/25",
+      "number": "020/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232334_200w.jpg",
+      "regular_price": 0.89,
+      "variants": {
+        "Normal": 0.89,
+        "Holofoil": 6.9
+      }
+    },
+    {
+      "id": 232335,
+      "name": "Oshawott - 21/25",
+      "number": "021/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232335_200w.jpg",
+      "regular_price": 0.53,
+      "variants": {
+        "Normal": 0.53,
+        "Holofoil": 2.05
+      }
+    },
+    {
+      "id": 232336,
+      "name": "Froakie - 22/25",
+      "number": "022/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232336_200w.jpg",
+      "regular_price": 0.51,
+      "variants": {
+        "Normal": 0.51,
+        "Holofoil": 1.67
+      }
+    },
+    {
+      "id": 232337,
+      "name": "Popplio - 23/25",
+      "number": "023/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232337_200w.jpg",
+      "regular_price": 0.4,
+      "variants": {
+        "Normal": 0.4,
+        "Holofoil": 2.4
+      }
+    },
+    {
+      "id": 232338,
+      "name": "Sobble - 24/25",
+      "number": "024/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232338_200w.jpg",
+      "regular_price": 0.39,
+      "variants": {
+        "Holofoil": 3.43,
+        "Normal": 0.39
+      }
+    },
+    {
+      "id": 232339,
+      "name": "Pikachu - 25/25",
+      "number": "025/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232339_200w.jpg",
+      "regular_price": 3.02,
+      "variants": {
+        "Normal": 3.02,
+        "Holofoil": 23.5
+      }
+    },
+    {
+      "id": 232341,
+      "name": "Litten - 15/25",
+      "number": "015/025",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/232341_200w.jpg",
+      "regular_price": 0.35,
+      "variants": {
+        "Holofoil": 1.06,
+        "Normal": 0.35
+      }
+    }
+  ]
+}

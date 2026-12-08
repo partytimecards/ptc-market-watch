@@ -1,0 +1,195 @@
+{
+  "set_id": 1439,
+  "set_name": "POP Series 5",
+  "cards": [
+    {
+      "id": 83840,
+      "name": "Bill's Maintenance",
+      "number": "006/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83840_200w.jpg",
+      "regular_price": 17.18,
+      "variants": {
+        "Normal": 17.18
+      }
+    },
+    {
+      "id": 83941,
+      "name": "Boost Energy",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83941_200w.jpg",
+      "regular_price": 6.64,
+      "variants": {
+        "Normal": 6.64
+      }
+    },
+    {
+      "id": 84221,
+      "name": "Charmander (Delta Species)",
+      "number": "010/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84221_200w.jpg",
+      "regular_price": 46.8,
+      "variants": {
+        "Normal": 46.8
+      }
+    },
+    {
+      "id": 84237,
+      "name": "Charmeleon (Delta Species)",
+      "number": "005/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84237_200w.jpg",
+      "regular_price": 89.99,
+      "variants": {
+        "Normal": 89.99
+      }
+    },
+    {
+      "id": 84756,
+      "name": "Delta Rainbow Energy",
+      "number": "009/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84756_200w.jpg",
+      "regular_price": 17.56,
+      "variants": {
+        "Normal": 17.56
+      }
+    },
+    {
+      "id": 84894,
+      "name": "Double Rainbow Energy",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84894_200w.jpg",
+      "regular_price": 44.99,
+      "variants": {
+        "Normal": 44.99
+      }
+    },
+    {
+      "id": 85329,
+      "name": "Espeon Star",
+      "number": "016/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85329_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 86123,
+      "name": "Ho-Oh",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86123_200w.jpg",
+      "regular_price": 40.83,
+      "variants": {
+        "Normal": 40.83,
+        "Holofoil": 79.08
+      }
+    },
+    {
+      "id": 86907,
+      "name": "Lugia",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86907_200w.jpg",
+      "regular_price": 394.75,
+      "variants": {
+        "Normal": 394.75,
+        "Holofoil": 115.0
+      }
+    },
+    {
+      "id": 87330,
+      "name": "Meowth (Delta Species)",
+      "number": "011/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87330_200w.jpg",
+      "regular_price": 23.42,
+      "variants": {
+        "Normal": 23.42
+      }
+    },
+    {
+      "id": 87407,
+      "name": "Mew (Delta Species)",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87407_200w.jpg",
+      "regular_price": 430.56,
+      "variants": {
+        "Normal": 430.56,
+        "Holofoil": 585.97
+      }
+    },
+    {
+      "id": 87981,
+      "name": "Pelipper (Delta Species)",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87981_200w.jpg",
+      "regular_price": 4.82,
+      "variants": {
+        "Normal": 4.82,
+        "Holofoil": 13.19
+      }
+    },
+    {
+      "id": 88085,
+      "name": "Pikachu",
+      "number": "012/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88085_200w.jpg",
+      "regular_price": 92.53,
+      "variants": {
+        "Normal": 92.53,
+        "Holofoil": 155.0
+      }
+    },
+    {
+      "id": 88110,
+      "name": "Pikachu (Delta Species)",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88110_200w.jpg",
+      "regular_price": 73.84,
+      "variants": {
+        "Normal": 73.84
+      }
+    },
+    {
+      "id": 88592,
+      "name": "Rare Candy",
+      "number": "007/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88592_200w.jpg",
+      "regular_price": 25.66,
+      "variants": {
+        "Normal": 25.66
+      }
+    },
+    {
+      "id": 90153,
+      "name": "Umbreon Star",
+      "number": "017/017",
+      "rarity": "Ultra Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90153_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 90709,
+      "name": "Zangoose (Delta Species)",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90709_200w.jpg",
+      "regular_price": 6.13,
+      "variants": {
+        "Normal": 6.13,
+        "Holofoil": 16.56
+      }
+    }
+  ]
+}

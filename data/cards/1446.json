@@ -1,0 +1,209 @@
+{
+  "set_id": 1446,
+  "set_name": "POP Series 9",
+  "cards": [
+    {
+      "id": 84020,
+      "name": "Buizel",
+      "number": "006/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84020_200w.jpg",
+      "regular_price": 7.9,
+      "variants": {
+        "Normal": 7.9
+      }
+    },
+    {
+      "id": 84042,
+      "name": "Buneary",
+      "number": "012/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84042_200w.jpg",
+      "regular_price": 0.9,
+      "variants": {
+        "Normal": 0.9
+      }
+    },
+    {
+      "id": 84289,
+      "name": "Chimchar",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84289_200w.jpg",
+      "regular_price": 1.48,
+      "variants": {
+        "Normal": 1.48
+      }
+    },
+    {
+      "id": 84476,
+      "name": "Croagunk",
+      "number": "007/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84476_200w.jpg",
+      "regular_price": 5.19,
+      "variants": {
+        "Normal": 5.19
+      }
+    },
+    {
+      "id": 85598,
+      "name": "Gabite",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85598_200w.jpg",
+      "regular_price": 3.48,
+      "variants": {
+        "Normal": 3.48
+      }
+    },
+    {
+      "id": 85622,
+      "name": "Garchomp",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85622_200w.jpg",
+      "regular_price": 45.45,
+      "variants": {
+        "Normal": 45.45
+      }
+    },
+    {
+      "id": 85700,
+      "name": "Gible",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85700_200w.jpg",
+      "regular_price": 0.67,
+      "variants": {
+        "Normal": 0.67
+      }
+    },
+    {
+      "id": 86825,
+      "name": "Lopunny",
+      "number": "009/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86825_200w.jpg",
+      "regular_price": 2.59,
+      "variants": {
+        "Normal": 2.59,
+        "Holofoil": 6.78
+      }
+    },
+    {
+      "id": 87147,
+      "name": "Manaphy",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87147_200w.jpg",
+      "regular_price": 5.13,
+      "variants": {
+        "Normal": 5.13,
+        "Holofoil": 9.69
+      }
+    },
+    {
+      "id": 87902,
+      "name": "Pachirisu",
+      "number": "010/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87902_200w.jpg",
+      "regular_price": 7.7,
+      "variants": {
+        "Normal": 7.7
+      }
+    },
+    {
+      "id": 88020,
+      "name": "Pichu",
+      "number": "011/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88020_200w.jpg",
+      "regular_price": 22.46,
+      "variants": {
+        "Normal": 22.46
+      }
+    },
+    {
+      "id": 88092,
+      "name": "Pikachu",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88092_200w.jpg",
+      "regular_price": 26.08,
+      "variants": {
+        "Normal": 26.08
+      }
+    },
+    {
+      "id": 88150,
+      "name": "Piplup",
+      "number": "016/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88150_200w.jpg",
+      "regular_price": 10.42,
+      "variants": {
+        "Normal": 10.42
+      }
+    },
+    {
+      "id": 88514,
+      "name": "Raichu",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88514_200w.jpg",
+      "regular_price": 19.07,
+      "variants": {
+        "Normal": 19.07,
+        "Reverse Holofoil": 28.17
+      }
+    },
+    {
+      "id": 88664,
+      "name": "Regigigas",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88664_200w.jpg",
+      "regular_price": 5.07,
+      "variants": {
+        "Normal": 5.07,
+        "Holofoil": 11.57
+      }
+    },
+    {
+      "id": 88837,
+      "name": "Rotom",
+      "number": "005/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88837_200w.jpg",
+      "regular_price": 5.1,
+      "variants": {
+        "Normal": 5.1,
+        "Holofoil": 11.47
+      }
+    },
+    {
+      "id": 90078,
+      "name": "Turtwig",
+      "number": "017/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90078_200w.jpg",
+      "regular_price": 2.6,
+      "variants": {
+        "Normal": 2.6
+      }
+    },
+    {
+      "id": 701479,
+      "name": "Pikachu (Pokemon Day 2009)",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/701479_200w.jpg",
+      "regular_price": 199.99,
+      "variants": {
+        "Normal": 199.99
+      }
+    }
+  ]
+}

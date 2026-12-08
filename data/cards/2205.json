@@ -1,0 +1,211 @@
+{
+  "set_id": 2205,
+  "set_name": "Pikachu World Collection Promos",
+  "cards": [
+    {
+      "id": 159115,
+      "name": "______'s Pikachu",
+      "number": "24",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/159115_200w.jpg",
+      "regular_price": 320.0,
+      "variants": {
+        "Normal": 320.0
+      }
+    },
+    {
+      "id": 161747,
+      "name": "Pikachu (Baby)",
+      "number": "27",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161747_200w.jpg",
+      "regular_price": 89.97,
+      "variants": {
+        "Normal": 89.97
+      }
+    },
+    {
+      "id": 161748,
+      "name": "Pikachu (Base Set)",
+      "number": "58",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161748_200w.jpg",
+      "regular_price": 49.0,
+      "variants": {
+        "Normal": 49.0
+      }
+    },
+    {
+      "id": 161749,
+      "name": "Pikachu (Flying)",
+      "number": "25",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161749_200w.jpg",
+      "regular_price": 51.87,
+      "variants": {
+        "Normal": 51.87
+      }
+    },
+    {
+      "id": 161750,
+      "name": "Pikachu (Ivy)",
+      "number": "1",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161750_200w.jpg",
+      "regular_price": 57.65,
+      "variants": {
+        "Normal": 57.65
+      }
+    },
+    {
+      "id": 161751,
+      "name": "Pikachu (Jungle)",
+      "number": "60",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161751_200w.jpg",
+      "regular_price": 92.13,
+      "variants": {
+        "Normal": 92.13
+      }
+    },
+    {
+      "id": 161752,
+      "name": "Pikachu (Movie)",
+      "number": "4",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161752_200w.jpg",
+      "regular_price": 58.01,
+      "variants": {
+        "Normal": 58.01
+      }
+    },
+    {
+      "id": 161753,
+      "name": "Pikachu (Snap)",
+      "number": "4",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161753_200w.jpg",
+      "regular_price": 93.33,
+      "variants": {
+        "Normal": 93.33
+      }
+    },
+    {
+      "id": 161754,
+      "name": "Pikachu (Surfing)",
+      "number": "28",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161754_200w.jpg",
+      "regular_price": 82.91,
+      "variants": {
+        "Normal": 82.91
+      }
+    },
+    {
+      "id": 215153,
+      "name": "Pikachu (English)",
+      "number": "PW 1",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215153_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    },
+    {
+      "id": 215154,
+      "name": "Pikachu (Italian)",
+      "number": "PW 2",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215154_200w.jpg",
+      "regular_price": 137.5,
+      "variants": {
+        "Holofoil": 137.5
+      }
+    },
+    {
+      "id": 215155,
+      "name": "Pikachu (Korean)",
+      "number": "PW 3",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215155_200w.jpg",
+      "regular_price": 74.99,
+      "variants": {
+        "Holofoil": 74.99
+      }
+    },
+    {
+      "id": 215156,
+      "name": "Pikachu (Spanish)",
+      "number": "PW 4",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215156_200w.jpg",
+      "regular_price": 100.0,
+      "variants": {
+        "Holofoil": 100.0
+      }
+    },
+    {
+      "id": 215157,
+      "name": "Pikachu (Japanese)",
+      "number": "PW 5",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215157_200w.jpg",
+      "regular_price": 120.0,
+      "variants": {
+        "Holofoil": 120.0
+      }
+    },
+    {
+      "id": 215158,
+      "name": "Pikachu (German)",
+      "number": "PW 6",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215158_200w.jpg",
+      "regular_price": 94.99,
+      "variants": {
+        "Holofoil": 94.99
+      }
+    },
+    {
+      "id": 215159,
+      "name": "Pikachu (French)",
+      "number": "PW 7",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215159_200w.jpg",
+      "regular_price": 125.0,
+      "variants": {
+        "Holofoil": 125.0
+      }
+    },
+    {
+      "id": 215160,
+      "name": "Pikachu (Polish)",
+      "number": "PW 8",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215160_200w.jpg",
+      "regular_price": 100.0,
+      "variants": {
+        "Holofoil": 100.0
+      }
+    },
+    {
+      "id": 215161,
+      "name": "Pikachu (Portuguese)",
+      "number": "PW 9",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215161_200w.jpg",
+      "regular_price": 154.99,
+      "variants": {
+        "Holofoil": 154.99
+      }
+    },
+    {
+      "id": 215163,
+      "name": "Pikachu (Japanese) (Green)",
+      "number": "PW 5",
+      "rarity": "Promo",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215163_200w.jpg",
+      "regular_price": null,
+      "variants": {}
+    }
+  ]
+}

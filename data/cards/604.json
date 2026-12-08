@@ -1,0 +1,1106 @@
+{
+  "set_id": 604,
+  "set_name": "Base Set",
+  "cards": [
+    {
+      "id": 42346,
+      "name": "Alakazam",
+      "number": "001/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42346_200w.jpg",
+      "regular_price": 75.26,
+      "variants": {
+        "Holofoil": 75.26
+      }
+    },
+    {
+      "id": 42347,
+      "name": "Mewtwo",
+      "number": "010/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
+      "regular_price": 78.9,
+      "variants": {
+        "Holofoil": 78.9
+      }
+    },
+    {
+      "id": 42348,
+      "name": "Lightning Energy",
+      "number": "100/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42348_200w.jpg",
+      "regular_price": 0.53,
+      "variants": {
+        "Normal": 0.53
+      }
+    },
+    {
+      "id": 42349,
+      "name": "Psychic Energy",
+      "number": "101/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42349_200w.jpg",
+      "regular_price": 0.58,
+      "variants": {
+        "Normal": 0.58
+      }
+    },
+    {
+      "id": 42350,
+      "name": "Water Energy",
+      "number": "102/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42350_200w.jpg",
+      "regular_price": 0.39,
+      "variants": {
+        "Normal": 0.39
+      }
+    },
+    {
+      "id": 42351,
+      "name": "Nidoking",
+      "number": "011/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42351_200w.jpg",
+      "regular_price": 42.42,
+      "variants": {
+        "Holofoil": 42.42
+      }
+    },
+    {
+      "id": 42352,
+      "name": "Ninetales",
+      "number": "012/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
+      "regular_price": 39.92,
+      "variants": {
+        "Holofoil": 39.92
+      }
+    },
+    {
+      "id": 42353,
+      "name": "Poliwrath",
+      "number": "013/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
+      "regular_price": 33.42,
+      "variants": {
+        "Holofoil": 33.42
+      }
+    },
+    {
+      "id": 42354,
+      "name": "Raichu",
+      "number": "014/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42354_200w.jpg",
+      "regular_price": 70.91,
+      "variants": {
+        "Holofoil": 70.91
+      }
+    },
+    {
+      "id": 42355,
+      "name": "Venusaur",
+      "number": "015/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42355_200w.jpg",
+      "regular_price": 136.49,
+      "variants": {
+        "Holofoil": 136.49
+      }
+    },
+    {
+      "id": 42356,
+      "name": "Zapdos",
+      "number": "016/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42356_200w.jpg",
+      "regular_price": 56.0,
+      "variants": {
+        "Holofoil": 56.0
+      }
+    },
+    {
+      "id": 42357,
+      "name": "Beedrill",
+      "number": "017/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
+      "regular_price": 5.38,
+      "variants": {
+        "Normal": 5.38
+      }
+    },
+    {
+      "id": 42358,
+      "name": "Dragonair",
+      "number": "018/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
+      "regular_price": 17.92,
+      "variants": {
+        "Normal": 17.92
+      }
+    },
+    {
+      "id": 42359,
+      "name": "Dugtrio",
+      "number": "019/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
+      "regular_price": 10.53,
+      "variants": {
+        "Normal": 10.53
+      }
+    },
+    {
+      "id": 42360,
+      "name": "Blastoise",
+      "number": "002/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
+      "regular_price": 233.07,
+      "variants": {
+        "Holofoil": 233.07
+      }
+    },
+    {
+      "id": 42361,
+      "name": "Electabuzz",
+      "number": "020/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
+      "regular_price": 8.56,
+      "variants": {
+        "Normal": 8.56
+      }
+    },
+    {
+      "id": 42362,
+      "name": "Electrode",
+      "number": "021/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42362_200w.jpg",
+      "regular_price": 10.27,
+      "variants": {
+        "Normal": 10.27
+      }
+    },
+    {
+      "id": 42363,
+      "name": "Pidgeotto",
+      "number": "022/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
+      "regular_price": 16.28,
+      "variants": {
+        "Normal": 16.28
+      }
+    },
+    {
+      "id": 42364,
+      "name": "Arcanine",
+      "number": "023/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42364_200w.jpg",
+      "regular_price": 4.13,
+      "variants": {
+        "Normal": 4.13
+      }
+    },
+    {
+      "id": 42365,
+      "name": "Charmeleon",
+      "number": "024/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42365_200w.jpg",
+      "regular_price": 3.07,
+      "variants": {
+        "Normal": 3.07
+      }
+    },
+    {
+      "id": 42366,
+      "name": "Dewgong",
+      "number": "025/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42366_200w.jpg",
+      "regular_price": 3.12,
+      "variants": {
+        "Normal": 3.12
+      }
+    },
+    {
+      "id": 42368,
+      "name": "Farfetch'd",
+      "number": "027/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42368_200w.jpg",
+      "regular_price": 1.89,
+      "variants": {
+        "Normal": 1.89
+      }
+    },
+    {
+      "id": 42369,
+      "name": "Growlithe",
+      "number": "028/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42369_200w.jpg",
+      "regular_price": 1.59,
+      "variants": {
+        "Normal": 1.59
+      }
+    },
+    {
+      "id": 42370,
+      "name": "Haunter",
+      "number": "029/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42370_200w.jpg",
+      "regular_price": 2.31,
+      "variants": {
+        "Normal": 2.31
+      }
+    },
+    {
+      "id": 42371,
+      "name": "Chansey",
+      "number": "003/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
+      "regular_price": 45.87,
+      "variants": {
+        "Holofoil": 45.87
+      }
+    },
+    {
+      "id": 42372,
+      "name": "Ivysaur",
+      "number": "030/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42372_200w.jpg",
+      "regular_price": 4.36,
+      "variants": {
+        "Normal": 4.36
+      }
+    },
+    {
+      "id": 42373,
+      "name": "Jynx",
+      "number": "031/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42373_200w.jpg",
+      "regular_price": 1.0,
+      "variants": {
+        "Normal": 1.0
+      }
+    },
+    {
+      "id": 42374,
+      "name": "Kadabra",
+      "number": "032/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42374_200w.jpg",
+      "regular_price": 2.95,
+      "variants": {
+        "Normal": 2.95
+      }
+    },
+    {
+      "id": 42375,
+      "name": "Kakuna",
+      "number": "033/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42375_200w.jpg",
+      "regular_price": 1.38,
+      "variants": {
+        "Normal": 1.38
+      }
+    },
+    {
+      "id": 42376,
+      "name": "Machoke",
+      "number": "034/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42376_200w.jpg",
+      "regular_price": 1.27,
+      "variants": {
+        "Normal": 1.27
+      }
+    },
+    {
+      "id": 42377,
+      "name": "Magikarp",
+      "number": "035/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42377_200w.jpg",
+      "regular_price": 3.08,
+      "variants": {
+        "Normal": 3.08
+      }
+    },
+    {
+      "id": 42378,
+      "name": "Magmar",
+      "number": "036/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42378_200w.jpg",
+      "regular_price": 2.6,
+      "variants": {
+        "Normal": 2.6
+      }
+    },
+    {
+      "id": 42379,
+      "name": "Nidorino",
+      "number": "037/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42379_200w.jpg",
+      "regular_price": 2.65,
+      "variants": {
+        "Normal": 2.65
+      }
+    },
+    {
+      "id": 42380,
+      "name": "Poliwhirl",
+      "number": "038/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42380_200w.jpg",
+      "regular_price": 2.08,
+      "variants": {
+        "Normal": 2.08
+      }
+    },
+    {
+      "id": 42381,
+      "name": "Porygon",
+      "number": "039/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42381_200w.jpg",
+      "regular_price": 3.01,
+      "variants": {
+        "Normal": 3.01
+      }
+    },
+    {
+      "id": 42382,
+      "name": "Charizard",
+      "number": "004/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
+      "regular_price": 961.06,
+      "variants": {
+        "Holofoil": 961.06
+      }
+    },
+    {
+      "id": 42383,
+      "name": "Raticate",
+      "number": "040/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42383_200w.jpg",
+      "regular_price": 2.62,
+      "variants": {
+        "Normal": 2.62
+      }
+    },
+    {
+      "id": 42384,
+      "name": "Seel",
+      "number": "041/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42384_200w.jpg",
+      "regular_price": 1.15,
+      "variants": {
+        "Normal": 1.15
+      }
+    },
+    {
+      "id": 42385,
+      "name": "Wartortle",
+      "number": "042/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42385_200w.jpg",
+      "regular_price": 5.53,
+      "variants": {
+        "Normal": 5.53
+      }
+    },
+    {
+      "id": 42386,
+      "name": "Abra",
+      "number": "043/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42386_200w.jpg",
+      "regular_price": 1.27,
+      "variants": {
+        "Normal": 1.27
+      }
+    },
+    {
+      "id": 42387,
+      "name": "Bulbasaur",
+      "number": "044/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42387_200w.jpg",
+      "regular_price": 5.68,
+      "variants": {
+        "Normal": 5.68
+      }
+    },
+    {
+      "id": 42388,
+      "name": "Caterpie",
+      "number": "045/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42388_200w.jpg",
+      "regular_price": 1.15,
+      "variants": {
+        "Normal": 1.15
+      }
+    },
+    {
+      "id": 42389,
+      "name": "Charmander",
+      "number": "046/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42389_200w.jpg",
+      "regular_price": 2.77,
+      "variants": {
+        "Normal": 2.77
+      }
+    },
+    {
+      "id": 42390,
+      "name": "Diglett",
+      "number": "047/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42390_200w.jpg",
+      "regular_price": 0.79,
+      "variants": {
+        "Normal": 0.79
+      }
+    },
+    {
+      "id": 42391,
+      "name": "Doduo",
+      "number": "048/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42391_200w.jpg",
+      "regular_price": 1.1,
+      "variants": {
+        "Normal": 1.1
+      }
+    },
+    {
+      "id": 42392,
+      "name": "Drowzee",
+      "number": "049/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42392_200w.jpg",
+      "regular_price": 0.73,
+      "variants": {
+        "Normal": 0.73
+      }
+    },
+    {
+      "id": 42393,
+      "name": "Clefairy",
+      "number": "005/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
+      "regular_price": 53.51,
+      "variants": {
+        "Holofoil": 53.51
+      }
+    },
+    {
+      "id": 42394,
+      "name": "Gastly",
+      "number": "050/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42394_200w.jpg",
+      "regular_price": 1.02,
+      "variants": {
+        "Normal": 1.02
+      }
+    },
+    {
+      "id": 42395,
+      "name": "Koffing",
+      "number": "051/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42395_200w.jpg",
+      "regular_price": 0.85,
+      "variants": {
+        "Normal": 0.85
+      }
+    },
+    {
+      "id": 42396,
+      "name": "Machop",
+      "number": "052/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42396_200w.jpg",
+      "regular_price": 0.52,
+      "variants": {
+        "Normal": 0.52
+      }
+    },
+    {
+      "id": 42397,
+      "name": "Magnemite",
+      "number": "053/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42397_200w.jpg",
+      "regular_price": 0.58,
+      "variants": {
+        "Normal": 0.58
+      }
+    },
+    {
+      "id": 42398,
+      "name": "Metapod",
+      "number": "054/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42398_200w.jpg",
+      "regular_price": 1.13,
+      "variants": {
+        "Normal": 1.13
+      }
+    },
+    {
+      "id": 42399,
+      "name": "Nidoran M",
+      "number": "055/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42399_200w.jpg",
+      "regular_price": 1.22,
+      "variants": {
+        "Normal": 1.22
+      }
+    },
+    {
+      "id": 42400,
+      "name": "Onix",
+      "number": "056/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42400_200w.jpg",
+      "regular_price": 0.97,
+      "variants": {
+        "Normal": 0.97
+      }
+    },
+    {
+      "id": 42401,
+      "name": "Pidgey",
+      "number": "057/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42401_200w.jpg",
+      "regular_price": 2.38,
+      "variants": {
+        "Normal": 2.38
+      }
+    },
+    {
+      "id": 42402,
+      "name": "Pikachu",
+      "number": "058/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42402_200w.jpg",
+      "regular_price": 7.52,
+      "variants": {
+        "Normal": 7.52
+      }
+    },
+    {
+      "id": 42403,
+      "name": "Poliwag",
+      "number": "059/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42403_200w.jpg",
+      "regular_price": 0.78,
+      "variants": {
+        "Normal": 0.78
+      }
+    },
+    {
+      "id": 42404,
+      "name": "Gyarados",
+      "number": "006/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
+      "regular_price": 61.12,
+      "variants": {
+        "Holofoil": 61.12
+      }
+    },
+    {
+      "id": 42405,
+      "name": "Ponyta",
+      "number": "060/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42405_200w.jpg",
+      "regular_price": 0.98,
+      "variants": {
+        "Normal": 0.98
+      }
+    },
+    {
+      "id": 42406,
+      "name": "Rattata",
+      "number": "061/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42406_200w.jpg",
+      "regular_price": 0.77,
+      "variants": {
+        "Normal": 0.77
+      }
+    },
+    {
+      "id": 42407,
+      "name": "Sandshrew",
+      "number": "062/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42407_200w.jpg",
+      "regular_price": 1.0,
+      "variants": {
+        "Normal": 1.0
+      }
+    },
+    {
+      "id": 42408,
+      "name": "Squirtle",
+      "number": "063/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42408_200w.jpg",
+      "regular_price": 5.89,
+      "variants": {
+        "Normal": 5.89
+      }
+    },
+    {
+      "id": 42409,
+      "name": "Starmie",
+      "number": "064/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42409_200w.jpg",
+      "regular_price": 0.67,
+      "variants": {
+        "Normal": 0.67
+      }
+    },
+    {
+      "id": 42410,
+      "name": "Staryu",
+      "number": "065/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42410_200w.jpg",
+      "regular_price": 0.74,
+      "variants": {
+        "Normal": 0.74
+      }
+    },
+    {
+      "id": 42411,
+      "name": "Tangela",
+      "number": "066/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42411_200w.jpg",
+      "regular_price": 1.14,
+      "variants": {
+        "Normal": 1.14
+      }
+    },
+    {
+      "id": 42412,
+      "name": "Voltorb",
+      "number": "067/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42412_200w.jpg",
+      "regular_price": 2.49,
+      "variants": {
+        "Normal": 2.49
+      }
+    },
+    {
+      "id": 42413,
+      "name": "Vulpix",
+      "number": "068/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42413_200w.jpg",
+      "regular_price": 0.78,
+      "variants": {
+        "Normal": 0.78
+      }
+    },
+    {
+      "id": 42414,
+      "name": "Weedle",
+      "number": "069/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42414_200w.jpg",
+      "regular_price": 0.6,
+      "variants": {
+        "Normal": 0.6
+      }
+    },
+    {
+      "id": 42415,
+      "name": "Hitmonchan",
+      "number": "007/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42415_200w.jpg",
+      "regular_price": 23.13,
+      "variants": {
+        "Holofoil": 23.13
+      }
+    },
+    {
+      "id": 42416,
+      "name": "Clefairy Doll",
+      "number": "070/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
+      "regular_price": 10.69,
+      "variants": {
+        "Normal": 10.69
+      }
+    },
+    {
+      "id": 42417,
+      "name": "Computer Search",
+      "number": "071/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
+      "regular_price": 3.67,
+      "variants": {
+        "Normal": 3.67
+      }
+    },
+    {
+      "id": 42418,
+      "name": "Devolution Spray",
+      "number": "072/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
+      "regular_price": 5.79,
+      "variants": {
+        "Normal": 5.79
+      }
+    },
+    {
+      "id": 42420,
+      "name": "Item Finder",
+      "number": "074/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42420_200w.jpg",
+      "regular_price": 8.99,
+      "variants": {
+        "Normal": 8.99
+      }
+    },
+    {
+      "id": 42421,
+      "name": "Lass",
+      "number": "075/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
+      "regular_price": 3.04,
+      "variants": {
+        "Normal": 3.04
+      }
+    },
+    {
+      "id": 42422,
+      "name": "Pokemon Breeder",
+      "number": "076/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
+      "regular_price": 10.6,
+      "variants": {
+        "Normal": 10.6
+      }
+    },
+    {
+      "id": 42423,
+      "name": "Scoop Up",
+      "number": "078/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
+      "regular_price": 9.81,
+      "variants": {
+        "Normal": 9.81
+      }
+    },
+    {
+      "id": 42424,
+      "name": "Super Energy Removal",
+      "number": "079/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
+      "regular_price": 4.3,
+      "variants": {
+        "Normal": 4.3
+      }
+    },
+    {
+      "id": 42426,
+      "name": "Defender",
+      "number": "080/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42426_200w.jpg",
+      "regular_price": 1.42,
+      "variants": {
+        "Normal": 1.42
+      }
+    },
+    {
+      "id": 42427,
+      "name": "Energy Retrieval",
+      "number": "081/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42427_200w.jpg",
+      "regular_price": 0.63,
+      "variants": {
+        "Normal": 0.63
+      }
+    },
+    {
+      "id": 42428,
+      "name": "Full Heal",
+      "number": "082/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42428_200w.jpg",
+      "regular_price": 1.87,
+      "variants": {
+        "Normal": 1.87
+      }
+    },
+    {
+      "id": 42429,
+      "name": "Maintenance",
+      "number": "083/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42429_200w.jpg",
+      "regular_price": 2.94,
+      "variants": {
+        "Normal": 2.94
+      }
+    },
+    {
+      "id": 42430,
+      "name": "PlusPower",
+      "number": "084/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42430_200w.jpg",
+      "regular_price": 0.7,
+      "variants": {
+        "Normal": 0.7
+      }
+    },
+    {
+      "id": 42431,
+      "name": "Professor Oak",
+      "number": "088/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42431_200w.jpg",
+      "regular_price": 1.16,
+      "variants": {
+        "Normal": 1.16
+      }
+    },
+    {
+      "id": 42432,
+      "name": "Revive",
+      "number": "089/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42432_200w.jpg",
+      "regular_price": 2.89,
+      "variants": {
+        "Normal": 2.89
+      }
+    },
+    {
+      "id": 42433,
+      "name": "Magneton",
+      "number": "009/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42433_200w.jpg",
+      "regular_price": 31.08,
+      "variants": {
+        "Holofoil": 31.08
+      }
+    },
+    {
+      "id": 42434,
+      "name": "Super Potion",
+      "number": "090/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42434_200w.jpg",
+      "regular_price": 0.36,
+      "variants": {
+        "Normal": 0.36
+      }
+    },
+    {
+      "id": 42435,
+      "name": "Bill",
+      "number": "091/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42435_200w.jpg",
+      "regular_price": 0.4,
+      "variants": {
+        "Normal": 0.4
+      }
+    },
+    {
+      "id": 42436,
+      "name": "Energy Removal",
+      "number": "092/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42436_200w.jpg",
+      "regular_price": 0.52,
+      "variants": {
+        "Normal": 0.52
+      }
+    },
+    {
+      "id": 42437,
+      "name": "Gust of Wind",
+      "number": "093/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42437_200w.jpg",
+      "regular_price": 0.36,
+      "variants": {
+        "Normal": 0.36
+      }
+    },
+    {
+      "id": 42438,
+      "name": "Potion",
+      "number": "094/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42438_200w.jpg",
+      "regular_price": 0.31,
+      "variants": {
+        "Normal": 0.31
+      }
+    },
+    {
+      "id": 42439,
+      "name": "Switch",
+      "number": "095/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42439_200w.jpg",
+      "regular_price": 0.33,
+      "variants": {
+        "Normal": 0.33
+      }
+    },
+    {
+      "id": 42440,
+      "name": "Double Colorless Energy",
+      "number": "096/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42440_200w.jpg",
+      "regular_price": 6.24,
+      "variants": {
+        "Normal": 6.24
+      }
+    },
+    {
+      "id": 42442,
+      "name": "Fire Energy",
+      "number": "098/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42442_200w.jpg",
+      "regular_price": 0.46,
+      "variants": {
+        "Normal": 0.46
+      }
+    },
+    {
+      "id": 42443,
+      "name": "Grass Energy",
+      "number": "099/102",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/42443_200w.jpg",
+      "regular_price": 0.39,
+      "variants": {
+        "Normal": 0.39
+      }
+    },
+    {
+      "id": 86271,
+      "name": "Imposter Professor Oak",
+      "number": "073/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
+      "regular_price": 8.7,
+      "variants": {
+        "Normal": 8.7
+      }
+    },
+    {
+      "id": 108645,
+      "name": "Pokedex",
+      "number": "087/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/108645_200w.jpg",
+      "regular_price": 0.65,
+      "variants": {
+        "Normal": 0.65
+      }
+    },
+    {
+      "id": 108646,
+      "name": "Pokemon Center",
+      "number": "085/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/108646_200w.jpg",
+      "regular_price": 1.23,
+      "variants": {
+        "Normal": 1.23
+      }
+    },
+    {
+      "id": 108647,
+      "name": "Pokemon Flute",
+      "number": "086/102",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/108647_200w.jpg",
+      "regular_price": 2.84,
+      "variants": {
+        "Normal": 2.84
+      }
+    },
+    {
+      "id": 108648,
+      "name": "Pokemon Trader",
+      "number": "077/102",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
+      "regular_price": 5.82,
+      "variants": {
+        "Normal": 5.82
+      }
+    },
+    {
+      "id": 657516,
+      "name": "Charizard (Black Dot Error)",
+      "number": "004/102",
+      "rarity": "Holo Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657516_200w.jpg",
+      "regular_price": 799.95,
+      "variants": {
+        "Holofoil": 799.95
+      }
+    }
+  ]
+}

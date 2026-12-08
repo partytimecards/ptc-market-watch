@@ -1,0 +1,211 @@
+{
+  "set_id": 1432,
+  "set_name": "POP Series 6",
+  "cards": [
+    {
+      "id": 83735,
+      "name": "Bastiodon",
+      "number": "001/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83735_200w.jpg",
+      "regular_price": 10.91,
+      "variants": {
+        "Normal": 10.91
+      }
+    },
+    {
+      "id": 83826,
+      "name": "Bidoof",
+      "number": "011/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/83826_200w.jpg",
+      "regular_price": 35.26,
+      "variants": {
+        "Normal": 35.26
+      }
+    },
+    {
+      "id": 84038,
+      "name": "Buneary",
+      "number": "012/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84038_200w.jpg",
+      "regular_price": 37.99,
+      "variants": {
+        "Normal": 37.99
+      }
+    },
+    {
+      "id": 84260,
+      "name": "Cherubi",
+      "number": "013/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84260_200w.jpg",
+      "regular_price": 15.8,
+      "variants": {
+        "Normal": 15.8
+      }
+    },
+    {
+      "id": 84283,
+      "name": "Chimchar",
+      "number": "014/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84283_200w.jpg",
+      "regular_price": 5.64,
+      "variants": {
+        "Normal": 5.64,
+        "Holofoil": 22.23
+      }
+    },
+    {
+      "id": 84954,
+      "name": "Drifloon",
+      "number": "006/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84954_200w.jpg",
+      "regular_price": 121.25,
+      "variants": {
+        "Normal": 121.25
+      }
+    },
+    {
+      "id": 85699,
+      "name": "Gible",
+      "number": "007/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85699_200w.jpg",
+      "regular_price": 15.82,
+      "variants": {
+        "Normal": 15.82,
+        "Holofoil": 11.55
+      }
+    },
+    {
+      "id": 86874,
+      "name": "Lucario",
+      "number": "002/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86874_200w.jpg",
+      "regular_price": 30.72,
+      "variants": {
+        "Normal": 30.72
+      }
+    },
+    {
+      "id": 87144,
+      "name": "Manaphy",
+      "number": "003/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87144_200w.jpg",
+      "regular_price": 6.8,
+      "variants": {
+        "Normal": 6.8,
+        "Holofoil": 14.45
+      }
+    },
+    {
+      "id": 87898,
+      "name": "Pachirisu",
+      "number": "004/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87898_200w.jpg",
+      "regular_price": 11.82,
+      "variants": {
+        "Normal": 11.82
+      }
+    },
+    {
+      "id": 88087,
+      "name": "Pikachu",
+      "number": "009/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88087_200w.jpg",
+      "regular_price": 119.95,
+      "variants": {
+        "Normal": 119.95,
+        "Holofoil": 165.0
+      }
+    },
+    {
+      "id": 88143,
+      "name": "Piplup",
+      "number": "015/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88143_200w.jpg",
+      "regular_price": 35.89,
+      "variants": {
+        "Normal": 35.89,
+        "Holofoil": 45.41
+      }
+    },
+    {
+      "id": 88570,
+      "name": "Rampardos",
+      "number": "005/017",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88570_200w.jpg",
+      "regular_price": 10.36,
+      "variants": {
+        "Normal": 10.36
+      }
+    },
+    {
+      "id": 88752,
+      "name": "Riolu",
+      "number": "008/017",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88752_200w.jpg",
+      "regular_price": 29.33,
+      "variants": {
+        "Normal": 29.33,
+        "Holofoil": 27.11
+      }
+    },
+    {
+      "id": 89514,
+      "name": "Staravia",
+      "number": "010/015",
+      "rarity": "Uncommon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89514_200w.jpg",
+      "regular_price": 28.77,
+      "variants": {
+        "Normal": 28.77
+      }
+    },
+    {
+      "id": 89521,
+      "name": "Starly",
+      "number": "016/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89521_200w.jpg",
+      "regular_price": 8.71,
+      "variants": {
+        "Normal": 8.71
+      }
+    },
+    {
+      "id": 90072,
+      "name": "Turtwig",
+      "number": "017/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90072_200w.jpg",
+      "regular_price": 17.52,
+      "variants": {
+        "Normal": 17.52,
+        "Holofoil": 27.1
+      }
+    },
+    {
+      "id": 276377,
+      "name": "Pikachu (Pokemon Day Stamped)",
+      "number": "009/017",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/276377_200w.jpg",
+      "regular_price": 200.0,
+      "variants": {
+        "Normal": 200.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "set_id": 1541,
+  "set_name": "DP Trainer Kit: Manaphy & Lucario",
+  "cards": [
+    {
+      "id": 84017,
+      "name": "Buizel",
+      "number": "1/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84017_200w.jpg",
+      "regular_price": 0.25,
+      "variants": {
+        "Normal": 0.25
+      }
+    },
+    {
+      "id": 85034,
+      "name": "Dusk Ball",
+      "number": "9/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85034_200w.jpg",
+      "regular_price": 0.29,
+      "variants": {
+        "Normal": 0.29
+      }
+    },
+    {
+      "id": 85246,
+      "name": "Energy Search (Manaphy)",
+      "number": "10/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85246_200w.jpg",
+      "regular_price": 0.21,
+      "variants": {
+        "Normal": 0.21
+      }
+    },
+    {
+      "id": 85247,
+      "name": "Energy Search (Lucario)",
+      "number": "8/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85247_200w.jpg",
+      "regular_price": 0.41,
+      "variants": {
+        "Normal": 0.41
+      }
+    },
+    {
+      "id": 85512,
+      "name": "Floatzel",
+      "number": "2/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85512_200w.jpg",
+      "regular_price": 0.35,
+      "variants": {
+        "Normal": 0.35
+      }
+    },
+    {
+      "id": 85691,
+      "name": "Geodude",
+      "number": "1/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85691_200w.jpg",
+      "regular_price": 0.47,
+      "variants": {
+        "Normal": 0.47
+      }
+    },
+    {
+      "id": 85808,
+      "name": "Goldeen",
+      "number": "3/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85808_200w.jpg",
+      "regular_price": 0.29,
+      "variants": {
+        "Normal": 0.29
+      }
+    },
+    {
+      "id": 85893,
+      "name": "Graveler",
+      "number": "2/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/85893_200w.jpg",
+      "regular_price": 0.93,
+      "variants": {
+        "Normal": 0.93
+      }
+    },
+    {
+      "id": 86875,
+      "name": "Lucario",
+      "number": "3/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86875_200w.jpg",
+      "regular_price": 12.46,
+      "variants": {
+        "Holofoil": 12.46
+      }
+    },
+    {
+      "id": 86982,
+      "name": "Machoke",
+      "number": "4/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86982_200w.jpg",
+      "regular_price": 1.11,
+      "variants": {
+        "Normal": 1.11
+      }
+    },
+    {
+      "id": 86996,
+      "name": "Machop",
+      "number": "5/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/86996_200w.jpg",
+      "regular_price": 0.52,
+      "variants": {
+        "Normal": 0.52
+      }
+    },
+    {
+      "id": 87145,
+      "name": "Manaphy",
+      "number": "4/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/87145_200w.jpg",
+      "regular_price": 5.79,
+      "variants": {
+        "Holofoil": 5.79
+      }
+    },
+    {
+      "id": 88144,
+      "name": "Piplup",
+      "number": "5/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88144_200w.jpg",
+      "regular_price": 1.39,
+      "variants": {
+        "Normal": 1.39
+      }
+    },
+    {
+      "id": 88344,
+      "name": "Potion (Manaphy)",
+      "number": "11/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88344_200w.jpg",
+      "regular_price": 0.23,
+      "variants": {
+        "Normal": 0.23
+      }
+    },
+    {
+      "id": 88345,
+      "name": "Potion (Lucario)",
+      "number": "9/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88345_200w.jpg",
+      "regular_price": 0.32,
+      "variants": {
+        "Normal": 0.32
+      }
+    },
+    {
+      "id": 88369,
+      "name": "Prinplup",
+      "number": "6/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88369_200w.jpg",
+      "regular_price": 0.71,
+      "variants": {
+        "Normal": 0.71
+      }
+    },
+    {
+      "id": 88478,
+      "name": "Quick Ball",
+      "number": "10/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88478_200w.jpg",
+      "regular_price": 0.96,
+      "variants": {
+        "Normal": 0.96
+      }
+    },
+    {
+      "id": 88753,
+      "name": "Riolu",
+      "number": "6/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/88753_200w.jpg",
+      "regular_price": 0.82,
+      "variants": {
+        "Normal": 0.82
+      }
+    },
+    {
+      "id": 89027,
+      "name": "Seaking",
+      "number": "7/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89027_200w.jpg",
+      "regular_price": 0.35,
+      "variants": {
+        "Normal": 0.35
+      }
+    },
+    {
+      "id": 89522,
+      "name": "Starly",
+      "number": "7/11",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89522_200w.jpg",
+      "regular_price": 0.31,
+      "variants": {
+        "Normal": 0.31
+      }
+    },
+    {
+      "id": 89999,
+      "name": "Totodile",
+      "number": "8/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/89999_200w.jpg",
+      "regular_price": 2.5,
+      "variants": {
+        "Normal": 2.5
+      }
+    },
+    {
+      "id": 90511,
+      "name": "Water Energy",
+      "number": "12/12",
+      "rarity": "Common",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/90511_200w.jpg",
+      "regular_price": 0.4,
+      "variants": {
+        "Normal": 0.4
+      }
+    }
+  ]
+}
