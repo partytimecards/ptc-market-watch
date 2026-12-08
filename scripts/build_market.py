@@ -9,8 +9,8 @@ BASE = "https://tcgcsv.com/tcgplayer/3"
 TCGDEX = "https://api.tcgdex.net/v2/en"
 SET_META = DATA / "set_metadata.json"
 
-# Track standard English expansions and special sets/subsets together.
-# Promo-only catalog groups are kept in their own performance category.
+# Track English card sets, special releases, and card subsets.
+# Sealed products and deck / kit catalog groups are deliberately excluded.
 EXCLUDE_EXACT = {
     "Alternate Art Promos", "Best of Promos", "Blister Exclusives",
     "Burger King Promos", "Countdown Calendar Promos", "Deck Exclusives",
@@ -20,17 +20,28 @@ EXCLUDE_EXACT = {
     "McDonald's Promos 2015", "McDonald's Promos 2016", "McDonald's Promos 2017",
     "McDonald's Promos 2018", "McDonald's Promos 2019", "McDonald's Promos 2022",
     "McDonald's Promos 2023", "McDonald's Promos 2024", "McDonald's Promos 2026",
-    "Miscellaneous Cards & Products", "My First Battle",
+    "Miscellaneous Cards & Products",
     "Pikachu World Collection Promos", "Prize Pack Series Cards",
-    "Southeast Asia Exclusives", "Trading Card Game Classic",
-    "World Championship Decks", "WoTC Promo",
+    "Southeast Asia Exclusives", "WoTC Promo",
 }
-EXCLUDE_PATTERNS = (
-    r"\bpromos?\b", r"\btrainer kit\b", r"\btrainer gallery\b",
-    r"\bradiant collection\b", r"\bshiny vault\b",
-    r"\bgalarian gallery\b", r"\bclassic collection\b",
-    r"\benergies\b", r"\btrainer deck\b", r"\bbattle academy\b",
-    r"\bbattle stadium\b", r"\bcalendar\b",
+PRODUCT_SET_EXCLUDE_PATTERNS = (
+    r"\btrainer kit\b", r"\bbattle academy\b", r"\bmy first battle\b",
+    r"\bbattle stadium\b", r"\btrainer deck\b", r"\btheme deck\b",
+    r"\bstarter deck\b", r"\bbattle deck\b", r"\bworld championship decks?\b",
+    r"\be-reader sample cards?\b", r"\btrading card game classic\b",
+)
+SUBSET_PATTERNS = (
+    r"\btrainer gallery\b", r"\bgalarian gallery\b", r"\bshiny vault\b",
+    r"\bradiant collection\b", r"\bclassic collection\b",
+)
+CARD_PRODUCT_EXCLUDE_RE = re.compile(
+    r"\b(?:booster\s+(?:box|pack|bundle|display)|elite\s+trainer\s+box|"
+    r"collection\s+box|premium\s+collection|tin(?:\s+case)?|"
+    r"(?:single|3|two|2)[ -]?pack\s+blister|blister\s+pack|"
+    r"deck\s+box|theme\s+deck|starter\s+deck|battle\s+deck|trainer\s+kit|"
+    r"playmat|sleeves?|binder|portfolio|figure\s+collection|pin\s+collection|"
+    r"product\s+case|case\s+of\s+\d+|sealed\s+product)\b",
+    re.I,
 )
 
 def fetch(url):
@@ -58,26 +69,40 @@ PROMO_PATTERNS = (
 )
 SPECIAL_PATTERNS = (
     r"trainer gallery", r"galarian gallery", r"shiny vault",
-    r"radiant collection", r"classic collection", r"trainer kit",
+    r"radiant collection", r"classic collection",
     r"pop series", r"\brumble\b", r"southern islands", r"dragon vault",
     r"double crisis", r"detective pikachu", r"\bgenerations\b",
     r"\bcelebrations\b", r"hidden fates", r"shining fates",
     r"champion.?s path", r"pokemon go", r"crown zenith", r"dragon majesty",
-    r"trading card game classic", r"battle academy", r"my first battle",
     r"trick or trade", r"kalos starter set",
-    r"\btrainer deck\b", r"\bbattle stadium\b",
-    r"first partner collection", r"miscellaneous cards", r"e-reader sample",
 )
 def classify_group(name):
     if "miscellaneous cards" in name.lower():
         return None
+    if any(re.search(p, name, re.I) for p in PRODUCT_SET_EXCLUDE_PATTERNS):
+        return None
     if any(re.search(p, name, re.I) for p in PROMO_PATTERNS):
         return "promos"
+    if name in EXCLUDE_EXACT:
+        return None
     if any(re.search(p, name, re.I) for p in SPECIAL_PATTERNS):
         return "special"
-    if name in EXCLUDE_EXACT or any(re.search(p, name, re.I) for p in EXCLUDE_PATTERNS):
-        return None
     return "main"
+
+def set_type_for_group(name, category):
+    if any(re.search(p, name, re.I) for p in SUBSET_PATTERNS):
+        return "Subset"
+    return "Special Set" if category == "special" else "Expansion"
+
+def is_single_card_product(product):
+    """Accept individual card records only, not sealed/accessory catalog SKUs."""
+    extended = {
+        item.get("name"): item.get("value")
+        for item in product.get("extendedData", [])
+    }
+    if not extended.get("Number") or not extended.get("Rarity"):
+        return False
+    return not CARD_PRODUCT_EXCLUDE_RE.search(str(product.get("name") or ""))
 
 def era(name):
     s = name.lower()
@@ -239,14 +264,7 @@ def main():
                     str(price.get("subTypeName") or "Unknown")
                 ] = value
 
-        candidates = [
-            product for product in products
-            if any(x.get("name") == "Number" and x.get("value") for x in product.get("extendedData", []))
-            and not re.search(
-                r"booster box|booster pack|elite trainer box|collection box|theme deck|starter deck|display|case|tin|playmat|sleeve|binder|figure",
-                str(product.get("name") or ""), re.I
-            )
-        ]
+        candidates = [product for product in products if is_single_card_product(product)]
         regular_total = 0.0
         master_total = 0.0
         priced_count = 0
@@ -279,7 +297,7 @@ def main():
                 "series": set_metadata.get(str(group_id), {}).get("series"),
                 "release_date": set_metadata.get(str(group_id), {}).get("release_date"),
                 "release_order": set_metadata.get(str(group_id), {}).get("release_order"),
-                "set_type": "Special set / subset" if category == "special" else "Expansion",
+                "set_type": set_type_for_group(name, category),
                 "regular_value": round(regular_total, 2),
                 "master_estimate": round(master_total, 2),
                 "card_count": len(candidates),
@@ -288,7 +306,7 @@ def main():
                 "change_7d": None,
                 "change_30d": None,
                 "change_90d": None,
-                "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
+                "note": "English singles catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
             })
 
     # Save all three categories in daily snapshots. Older snapshots are mapped
