@@ -84,7 +84,7 @@ def collect_tickermint(parser):
     )
     if singles:
         change, rose, fell, count = singles.groups()
-        title = f"Pokémon singles $5+ moved {change.strip()} week over week; {rose}% rose and {fell}% fell across {count} cards"
+        title = f"Pokémon singles $5+ had a median move of {change.strip()}; {rose}% rose and {fell}% fell across {count} cards"
         items.append(article_item("TickerMint", title, "https://tickermint.cards/press"))
     gainer = re.search(
         r"biggest Pokemon gainer in the week to ([A-Za-z0-9 ,]+) was (.*?) from (.*?) \((.*?)\), up ([\d.]+)% from",
