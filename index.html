@@ -101,7 +101,8 @@ function draw(){
  });
  const mainCount=(data.sets||[]).length,specialCount=(data.special_sets||[]).length,promoCount=(data.promo_sets||[]).length;
  document.getElementById("overview-meta").textContent=sets.length+" Pokémon sets tracked ("+mainCount+" expansions and "+specialCount+" special sets / subsets) · "+promoCount+" promo / exclusive groups · "+Math.round((s.coverage||0)*100)+"% main-set price coverage";
- const eras=[...new Set(sets.map(x=>x.series||x.era).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+ const eraDates=new Map();sets.forEach(x=>{const key=x.series||x.era;if(!key)return;const date=x.release_date||"0000-00-00";if(!eraDates.has(key)||date>eraDates.get(key))eraDates.set(key,date);});
+ const eras=[...eraDates.keys()].sort((a,b)=>eraDates.get(b).localeCompare(eraDates.get(a))||a.localeCompare(b));
  const selected=document.getElementById("era").value;
  document.getElementById("era").innerHTML='<option value="">All eras / series</option>'+eras.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");
  document.getElementById("era").value=selected;
