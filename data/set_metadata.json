@@ -1,1 +1,639 @@
-{}
+{
+  "24831": {
+    "id": "me06",
+    "name": "Delta Reign",
+    "release_order": 220,
+    "release_date": "2026-11-06",
+    "series": "Mega Evolution"
+  },
+  "24722": {
+    "id": "30th",
+    "name": "30th Celebration",
+    "release_order": 218,
+    "release_date": "2026-09-16",
+    "series": "Mega Evolution"
+  },
+  "24837": {
+    "id": "30th",
+    "name": "30th Celebration",
+    "release_order": 218,
+    "release_date": "2026-09-16",
+    "series": "Mega Evolution"
+  },
+  "24688": {
+    "id": "me05",
+    "name": "Pitch Black",
+    "release_order": 217,
+    "release_date": "2026-07-17",
+    "series": "Mega Evolution"
+  },
+  "24655": {
+    "id": "me04",
+    "name": "Chaos Rising",
+    "release_order": 216,
+    "release_date": "2026-05-22",
+    "series": "Mega Evolution"
+  },
+  "24587": {
+    "id": "me03",
+    "name": "Perfect Order",
+    "release_order": 215,
+    "release_date": "2026-03-27",
+    "series": "Mega Evolution"
+  },
+  "24541": {
+    "id": "me02.5",
+    "name": "Ascended Heroes",
+    "release_order": 213,
+    "release_date": "2026-01-30",
+    "series": "Mega Evolution"
+  },
+  "24448": {
+    "id": "me02",
+    "name": "Phantasmal Flames",
+    "release_order": 210,
+    "release_date": "2025-11-14",
+    "series": "Mega Evolution"
+  },
+  "24380": {
+    "id": "me01",
+    "name": "Mega Evolution",
+    "release_order": 208,
+    "release_date": "2025-09-26",
+    "series": "Mega Evolution"
+  },
+  "24325": {
+    "id": "sv10.5b",
+    "name": "Black Bolt",
+    "release_order": 202,
+    "release_date": "2025-07-17",
+    "series": "Scarlet & Violet"
+  },
+  "24326": {
+    "id": "sv10.5w",
+    "name": "White Flare",
+    "release_order": 203,
+    "release_date": "2025-07-17",
+    "series": "Scarlet & Violet"
+  },
+  "24269": {
+    "id": "sv10",
+    "name": "Destined Rivals",
+    "release_order": 200,
+    "release_date": "2025-05-30",
+    "series": "Scarlet & Violet"
+  },
+  "24073": {
+    "id": "sv09",
+    "name": "Journey Together",
+    "release_order": 197,
+    "release_date": "2025-03-28",
+    "series": "Scarlet & Violet"
+  },
+  "23821": {
+    "id": "sv08.5",
+    "name": "Prismatic Evolutions",
+    "release_order": 193,
+    "release_date": "2025-01-17",
+    "series": "Scarlet & Violet"
+  },
+  "23651": {
+    "id": "sv08",
+    "name": "Surging Sparks",
+    "release_order": 190,
+    "release_date": "2024-11-08",
+    "series": "Scarlet & Violet"
+  },
+  "23537": {
+    "id": "sv07",
+    "name": "Stellar Crown",
+    "release_order": 187,
+    "release_date": "2024-09-13",
+    "series": "Scarlet & Violet"
+  },
+  "23529": {
+    "id": "sv06.5",
+    "name": "Shrouded Fable",
+    "release_order": 186,
+    "release_date": "2024-08-02",
+    "series": "Scarlet & Violet"
+  },
+  "23473": {
+    "id": "sv06",
+    "name": "Twilight Masquerade",
+    "release_order": 185,
+    "release_date": "2024-05-24",
+    "series": "Scarlet & Violet"
+  },
+  "23381": {
+    "id": "sv05",
+    "name": "Temporal Forces",
+    "release_order": 184,
+    "release_date": "2024-03-22",
+    "series": "Scarlet & Violet"
+  },
+  "23353": {
+    "id": "sv04.5",
+    "name": "Paldean Fates",
+    "release_order": 183,
+    "release_date": "2024-01-26",
+    "series": "Scarlet & Violet"
+  },
+  "23286": {
+    "id": "sv04",
+    "name": "Paradox Rift",
+    "release_order": 182,
+    "release_date": "2023-11-03",
+    "series": "Scarlet & Violet"
+  },
+  "23330": {
+    "id": "mfb",
+    "name": "My First Battle",
+    "release_order": 181,
+    "release_date": "2023-09-29",
+    "series": "Scarlet & Violet"
+  },
+  "23228": {
+    "id": "sv03",
+    "name": "Obsidian Flames",
+    "release_order": 179,
+    "release_date": "2023-08-11",
+    "series": "Scarlet & Violet"
+  },
+  "23120": {
+    "id": "sv02",
+    "name": "Paldea Evolved",
+    "release_order": 177,
+    "release_date": "2023-06-09",
+    "series": "Scarlet & Violet"
+  },
+  "22873": {
+    "id": "sv01",
+    "name": "Scarlet & Violet",
+    "release_order": 176,
+    "release_date": "2023-03-31",
+    "series": "Scarlet & Violet"
+  },
+  "17688": {
+    "id": "swsh12.5",
+    "name": "Crown Zenith",
+    "release_order": 173,
+    "release_date": "2023-01-20",
+    "series": "Sword & Shield"
+  },
+  "17689": {
+    "id": "swsh12.5gg",
+    "name": "Crown Zenith Galarian Gallery",
+    "release_order": 172,
+    "release_date": "2023-01-20",
+    "series": "Sword & Shield"
+  },
+  "3170": {
+    "id": "swsh12",
+    "name": "Silver Tempest",
+    "release_order": 171,
+    "release_date": "2022-11-11",
+    "series": "Sword & Shield"
+  },
+  "17674": {
+    "id": "swsh12tg",
+    "name": "Silver Tempest Trainer Gallery",
+    "release_order": 170,
+    "release_date": "2022-11-11",
+    "series": "Sword & Shield"
+  },
+  "3118": {
+    "id": "swsh11",
+    "name": "Lost Origin",
+    "release_order": 168,
+    "release_date": "2022-09-09",
+    "series": "Sword & Shield"
+  },
+  "3172": {
+    "id": "swsh11tg",
+    "name": "Lost Origin Trainer Gallery",
+    "release_order": 169,
+    "release_date": "2022-09-09",
+    "series": "Sword & Shield"
+  },
+  "3064": {
+    "id": "swsh10.5",
+    "name": "Pok\u00e9mon GO",
+    "release_order": 166,
+    "release_date": "2022-07-01",
+    "series": "Sword & Shield"
+  },
+  "3040": {
+    "id": "swsh10",
+    "name": "Astral Radiance",
+    "release_order": 164,
+    "release_date": "2022-05-27",
+    "series": "Sword & Shield"
+  },
+  "3068": {
+    "id": "swsh10tg",
+    "name": "Astral Radiance Trainer Gallery",
+    "release_order": 165,
+    "release_date": "2022-05-27",
+    "series": "Sword & Shield"
+  },
+  "2948": {
+    "id": "swsh9",
+    "name": "Brilliant Stars",
+    "release_order": 162,
+    "release_date": "2022-02-25",
+    "series": "Sword & Shield"
+  },
+  "3020": {
+    "id": "swsh9tg",
+    "name": "Brilliant Stars Trainer Gallery",
+    "release_order": 163,
+    "release_date": "2022-02-25",
+    "series": "Sword & Shield"
+  },
+  "2906": {
+    "id": "swsh8",
+    "name": "Fusion Strike",
+    "release_order": 161,
+    "release_date": "2021-11-12",
+    "series": "Sword & Shield"
+  },
+  "2867": {
+    "id": "cel25",
+    "name": "Celebrations",
+    "release_order": 159,
+    "release_date": "2021-10-08",
+    "series": "Sword & Shield"
+  },
+  "2931": {
+    "id": "cel25cc",
+    "name": "Celebrations Classic Collection",
+    "release_order": 160,
+    "release_date": "2021-10-08",
+    "series": "Sword & Shield"
+  },
+  "2848": {
+    "id": "swsh7",
+    "name": "Evolving Skies",
+    "release_order": 158,
+    "release_date": "2021-08-27",
+    "series": "Sword & Shield"
+  },
+  "2807": {
+    "id": "swsh6",
+    "name": "Chilling Reign",
+    "release_order": 157,
+    "release_date": "2021-06-18",
+    "series": "Sword & Shield"
+  },
+  "2765": {
+    "id": "swsh5",
+    "name": "Battle Styles",
+    "release_order": 156,
+    "release_date": "2021-03-19",
+    "series": "Sword & Shield"
+  },
+  "2754": {
+    "id": "swsh4.5",
+    "name": "Shining Fates",
+    "release_order": 155,
+    "release_date": "2021-02-19",
+    "series": "Sword & Shield"
+  },
+  "1394": {
+    "id": "bw6",
+    "name": "Dragons Exalted",
+    "release_order": 87,
+    "release_date": "2012-08-15",
+    "series": "Black & White"
+  },
+  "1386": {
+    "id": "bw5",
+    "name": "Dark Explorers",
+    "release_order": 85,
+    "release_date": "2012-05-09",
+    "series": "Black & White"
+  },
+  "1412": {
+    "id": "bw4",
+    "name": "Next Destinies",
+    "release_order": 84,
+    "release_date": "2012-02-08",
+    "series": "Black & White"
+  },
+  "1385": {
+    "id": "bw3",
+    "name": "Noble Victories",
+    "release_order": 83,
+    "release_date": "2011-11-16",
+    "series": "Black & White"
+  },
+  "1424": {
+    "id": "bw2",
+    "name": "Emerging Powers",
+    "release_order": 80,
+    "release_date": "2011-08-31",
+    "series": "Black & White"
+  },
+  "1400": {
+    "id": "bw1",
+    "name": "Black & White",
+    "release_order": 77,
+    "release_date": "2011-04-25",
+    "series": "Black & White"
+  },
+  "1415": {
+    "id": "col1",
+    "name": "Call of Legends",
+    "release_order": 76,
+    "release_date": "2011-02-09",
+    "series": "Call of Legends"
+  },
+  "1381": {
+    "id": "hgss4",
+    "name": "Triumphant",
+    "release_order": 75,
+    "release_date": "2010-11-03",
+    "series": "HeartGold & SoulSilver"
+  },
+  "1403": {
+    "id": "hgss3",
+    "name": "Undaunted",
+    "release_order": 74,
+    "release_date": "2010-08-18",
+    "series": "HeartGold & SoulSilver"
+  },
+  "1399": {
+    "id": "hgss2",
+    "name": "Unleashed",
+    "release_order": 73,
+    "release_date": "2010-05-12",
+    "series": "HeartGold & SoulSilver"
+  },
+  "1402": {
+    "id": "hgss1",
+    "name": "HeartGold SoulSilver",
+    "release_order": 69,
+    "release_date": "2010-02-10",
+    "series": "HeartGold & SoulSilver"
+  },
+  "1433": {
+    "id": "ru1",
+    "name": "Pok\u00e9mon Rumble",
+    "release_order": 68,
+    "release_date": "2009-12-02",
+    "series": "Platinum"
+  },
+  "1391": {
+    "id": "pl4",
+    "name": "Arceus",
+    "release_order": 67,
+    "release_date": "2009-11-04",
+    "series": "Platinum"
+  },
+  "1384": {
+    "id": "pl3",
+    "name": "Supreme Victors",
+    "release_order": 66,
+    "release_date": "2009-08-19",
+    "series": "Platinum"
+  },
+  "1367": {
+    "id": "pl2",
+    "name": "Rising Rivals",
+    "release_order": 65,
+    "release_date": "2009-05-16",
+    "series": "Platinum"
+  },
+  "1406": {
+    "id": "pl1",
+    "name": "Platinum",
+    "release_order": 63,
+    "release_date": "2009-02-11",
+    "series": "Platinum"
+  },
+  "1369": {
+    "id": "dp7",
+    "name": "Stormfront",
+    "release_order": 62,
+    "release_date": "2008-11-01",
+    "series": "Diamond & Pearl"
+  },
+  "1417": {
+    "id": "dp6",
+    "name": "Legends Awakened",
+    "release_order": 60,
+    "release_date": "2008-08-01",
+    "series": "Diamond & Pearl"
+  },
+  "1390": {
+    "id": "dp5",
+    "name": "Majestic Dawn",
+    "release_order": 59,
+    "release_date": "2008-05-01",
+    "series": "Diamond & Pearl"
+  },
+  "1405": {
+    "id": "dp4",
+    "name": "Great Encounters",
+    "release_order": 57,
+    "release_date": "2008-02-01",
+    "series": "Diamond & Pearl"
+  },
+  "1380": {
+    "id": "dp3",
+    "name": "Secret Wonders",
+    "release_order": 56,
+    "release_date": "2007-11-01",
+    "series": "Diamond & Pearl"
+  },
+  "1368": {
+    "id": "dp2",
+    "name": "Mysterious Treasures",
+    "release_order": 52,
+    "release_date": "2007-08-01",
+    "series": "Diamond & Pearl"
+  },
+  "1430": {
+    "id": "dp1",
+    "name": "Diamond & Pearl",
+    "release_order": 51,
+    "release_date": "2007-05-01",
+    "series": "Diamond & Pearl"
+  },
+  "1372": {
+    "id": "ecard3",
+    "name": "Skyridge",
+    "release_order": 21,
+    "release_date": "2003-05-12",
+    "series": "E-Card"
+  },
+  "1397": {
+    "id": "ecard2",
+    "name": "Aquapolis",
+    "release_order": 20,
+    "release_date": "2003-01-15",
+    "series": "E-Card"
+  },
+  "1374": {
+    "id": "lc",
+    "name": "Legendary Collection",
+    "release_order": 16,
+    "release_date": "2002-05-24",
+    "series": "Legendary Collection"
+  },
+  "1444": {
+    "id": "neo4",
+    "name": "Neo Destiny",
+    "release_order": 15,
+    "release_date": "2002-02-28",
+    "series": "Neo"
+  },
+  "1389": {
+    "id": "neo3",
+    "name": "Neo Revelation",
+    "release_order": 14,
+    "release_date": "2001-09-21",
+    "series": "Neo"
+  },
+  "648": {
+    "id": "si1",
+    "name": "Southern Islands",
+    "release_order": 13,
+    "release_date": "2001-07-31",
+    "series": "Neo"
+  },
+  "1434": {
+    "id": "neo2",
+    "name": "Neo Discovery",
+    "release_order": 12,
+    "release_date": "2001-06-01",
+    "series": "Neo"
+  },
+  "1396": {
+    "id": "neo1",
+    "name": "Neo Genesis",
+    "release_order": 11,
+    "release_date": "2000-12-16",
+    "series": "Neo"
+  },
+  "1440": {
+    "id": "gym2",
+    "name": "Gym Challenge",
+    "release_order": 10,
+    "release_date": "2000-10-16",
+    "series": "Gym"
+  },
+  "1441": {
+    "id": "gym1",
+    "name": "Gym Heroes",
+    "release_order": 9,
+    "release_date": "2000-08-14",
+    "series": "Gym"
+  },
+  "1373": {
+    "id": "base5",
+    "name": "Team Rocket",
+    "release_order": 8,
+    "release_date": "2000-04-24",
+    "series": "Base"
+  },
+  "605": {
+    "id": "base4",
+    "name": "Base Set 2",
+    "release_order": 7,
+    "release_date": "2000-02-24",
+    "series": "Base"
+  },
+  "630": {
+    "id": "base3",
+    "name": "Fossil",
+    "release_order": 5,
+    "release_date": "1999-10-10",
+    "series": "Base"
+  },
+  "635": {
+    "id": "base2",
+    "name": "Jungle",
+    "release_order": 2,
+    "release_date": "1999-06-16",
+    "series": "Base"
+  },
+  "604": {
+    "id": "base1",
+    "name": "Base Set",
+    "release_order": 1,
+    "release_date": "1999-01-09",
+    "series": "Base"
+  },
+  "1663": {
+    "id": "base1",
+    "name": "Base Set",
+    "release_order": 1,
+    "release_date": "1999-01-09",
+    "series": "Base"
+  },
+  "1422": {
+    "id": "pop1",
+    "name": "POP Series 1",
+    "release_order": 32,
+    "release_date": "2004-09-01",
+    "series": "POP"
+  },
+  "1447": {
+    "id": "pop2",
+    "name": "POP Series 2",
+    "release_order": 36,
+    "release_date": "2005-08-01",
+    "series": "POP"
+  },
+  "1442": {
+    "id": "pop3",
+    "name": "POP Series 3",
+    "release_order": 43,
+    "release_date": "2006-04-01",
+    "series": "POP"
+  },
+  "1452": {
+    "id": "pop4",
+    "name": "POP Series 4",
+    "release_order": 45,
+    "release_date": "2006-08-01",
+    "series": "POP"
+  },
+  "1439": {
+    "id": "pop5",
+    "name": "POP Series 5",
+    "release_order": 49,
+    "release_date": "2007-03-01",
+    "series": "POP"
+  },
+  "1432": {
+    "id": "pop6",
+    "name": "POP Series 6",
+    "release_order": 53,
+    "release_date": "2007-09-01",
+    "series": "POP"
+  },
+  "1414": {
+    "id": "pop7",
+    "name": "POP Series 7",
+    "release_order": 58,
+    "release_date": "2008-03-01",
+    "series": "POP"
+  },
+  "1450": {
+    "id": "pop8",
+    "name": "POP Series 8",
+    "release_order": 61,
+    "release_date": "2008-09-01",
+    "series": "POP"
+  },
+  "1446": {
+    "id": "pop9",
+    "name": "POP Series 9",
+    "release_order": 64,
+    "release_date": "2009-03-01",
+    "series": "POP"
+  }
+}
