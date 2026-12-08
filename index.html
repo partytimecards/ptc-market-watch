@@ -194,8 +194,15 @@ th{color:#5c5145}
 .sort-mark{color:#914b3e}
 
 
-/* Force all four market-period cards to use one identical surface */
-.performance-stats>.performance-card{background:#fff9ef!important;background-image:none!important;border-color:#c1a783!important;box-shadow:4px 4px 0 rgba(123,100,70,.13)!important}
+/* One shared, flat surface for every market-period card */
+.performance-stats>.performance-card,
+.performance-stats>.performance-card.primary{
+  background:#f7efdf!important;
+  background-color:#f7efdf!important;
+  background-image:none!important;
+  border:2px solid #c1a783!important;
+  box-shadow:4px 4px 0 rgba(123,100,70,.13)!important;
+}
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div class="logo">PTC</div><div><div class="eyebrow">PARTY TIME CARDS PRESENTS</div><h1>PTC Market Watch</h1><div class="muted">A collector-friendly look at English Pokémon card prices and market trends.</div></div></div><div class="pill" id="status">Waiting for first import</div></header>
 
@@ -203,16 +210,16 @@ th{color:#5c5145}
   <div class="news-head"><span class="news-kicker">Market pulse</span><span class="muted">Card movers, market reports & price trends</span><span class="news-updated" id="news-updated"></span></div>
   <div class="news-list" id="news-list"></div>
 </section>
-<div class="head" style="margin-top:28px"><div><h2>English expansion market</h2><div class="muted">See how English Pokémon expansions are moving over time. Gains and drops are shown as percentages, not total dollar values.</div></div><div class="muted" id="updated">No snapshot yet</div></div>
+<div class="head" style="margin-top:28px"><div><h2>Pokémon Market (English)</h2><div class="muted">See how English Pokémon expansions are moving over time. Gains and drops are shown as percentages, not total dollar values.</div></div><div class="muted" id="updated">No snapshot yet</div></div>
 <div class="notice" id="notice">The dashboard is ready. Market trends will appear once the first price update is available.</div>
 <section class="stats performance-stats">
-  <div class="card performance-card"><div class="label">Expansion market · 7D</div><div class="value" id="move-7d">—</div><div class="hint">Change in the last 7 days</div></div>
-  <div class="card performance-card primary"><div class="label">Expansion market · 30D</div><div class="value" id="move-30d">—</div><div class="hint">Change in the last 30 days</div></div>
-  <div class="card performance-card"><div class="label">Expansion market · 90D</div><div class="value" id="move-90d">—</div><div class="hint">Change in the last 90 days</div></div>
-  <div class="card performance-card"><div class="label">Expansion market · 1Y</div><div class="value" id="move-365d">—</div><div class="hint">Change in the last year</div></div>
+  <div class="card performance-card"><div class="label">Pokémon market · 7D</div><div class="value" id="move-7d">—</div><div class="hint">Change in the last 7 days</div></div>
+  <div class="card performance-card"><div class="label">Pokémon market · 30D</div><div class="value" id="move-30d">—</div><div class="hint">Change in the last 30 days</div></div>
+  <div class="card performance-card"><div class="label">Pokémon market · 90D</div><div class="value" id="move-90d">—</div><div class="hint">Change in the last 90 days</div></div>
+  <div class="card performance-card"><div class="label">Pokémon market · 1Y</div><div class="value" id="move-365d">—</div><div class="hint">Change in the last year</div></div>
 </section>
 <div class="overview-note" id="overview-meta">Browse individual sets below. Promo cards and other exclusive releases have their own section.</div>
-<section class="panel"><div class="head index-head"><div><h2>Expansion market trend</h2><div class="muted">See how the expansion market has moved. Each timeframe starts at 100, making percentage gains and drops easy to compare.</div></div><div><div class="index-return" id="chart-move">—</div><div class="muted" id="chart-range-label">30-day index return</div></div><div class="tabs" id="tabs"><button data-r="7d">7D</button><button class="active" data-r="30d">30D</button><button data-r="90d">90D</button><button data-r="365d">1Y</button><button data-r="all">ALL</button></div></div><div class="chart" id="chart">The market trend will appear as more dated price history becomes available.</div></section>
+<section class="panel"><div class="head index-head"><div><h2>Pokémon market trend (English)</h2><div class="muted">See how the expansion market has moved. Each timeframe starts at 100, making percentage gains and drops easy to compare.</div></div><div><div class="index-return" id="chart-move">—</div><div class="muted" id="chart-range-label">30-day index return</div></div><div class="tabs" id="tabs"><button data-r="7d">7D</button><button class="active" data-r="30d">30D</button><button data-r="90d">90D</button><button data-r="365d">1Y</button><button data-r="all">ALL</button></div></div><div class="chart" id="chart">The market trend will appear as more dated price history becomes available.</div></section>
 <section class="panel" id="sets-directory"><div class="head"><div><h2>Pokémon Sets</h2><div class="muted">Browse English expansions, special releases, and subsets. We track individual cards, with the newest sets first.</div></div><div class="pill" id="sets-count">Loading sets…</div></div>
 <div class="tools"><input id="q" placeholder="Search sets by name…"><select id="era"><option value="">All eras</option></select><select id="sort"><option value="newest" selected>Newest → oldest</option><option value="release">Oldest → newest</option><option value="change">Biggest gain (selected period)</option><option value="worst">Biggest drop (selected period)</option><option value="name">Name A–Z</option></select></div>
 <div class="detail" id="detail"></div><div style="overflow:auto"><table class="set-table"><thead><tr><th>Release</th><th>Set</th><th>Type</th><th class="num sortable" data-sort-period="7d">7D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="30d">30D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="60d">60D <span class="sort-mark"></span></th><th class="num sortable" data-sort-period="365d">1Y <span class="sort-mark"></span></th></tr></thead><tbody id="sets"><tr><td colspan="7">Loading Pokémon sets…</td></tr></tbody></table></div></section>
