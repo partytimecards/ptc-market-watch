@@ -63,7 +63,8 @@ SPECIAL_PATTERNS = (
     r"double crisis", r"detective pikachu", r"\bgenerations\b",
     r"\bcelebrations\b", r"hidden fates", r"shining fates",
     r"champion.?s path", r"pokemon go", r"crown zenith", r"dragon majesty",
-    r"trading card game classic", r"battle academy", r"my first battle",\n    r"trick or trade", r"kalos starter set",
+    r"trading card game classic", r"battle academy", r"my first battle",
+    r"trick or trade", r"kalos starter set",
     r"\btrainer deck\b", r"\bbattle stadium\b",
     r"first partner collection", r"miscellaneous cards", r"e-reader sample",
 )
