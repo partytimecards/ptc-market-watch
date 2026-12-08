@@ -3,7 +3,7 @@
 import io, json, re, tarfile, time, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from build_market import BASE, classify_group, fetch, num
+from build_market import BASE, classify_group, fetch, num, is_single_card_product
 
 ROOT = Path(__file__).resolve().parents[1]
 HIST = ROOT / "data" / "history"
@@ -47,8 +47,7 @@ def main():
         except Exception as e:
             print("catalog skip", name, e)
             continue
-        cards = [p for p in products if any(x.get("name") == "Number" and x.get("value") for x in p.get("extendedData", []))]
-        cards = [p for p in cards if not re.search(r"booster box|booster pack|elite trainer box|collection box|theme deck|starter deck|display|case|tin|playmat|sleeve|binder|figure", str(p.get("name") or ""), re.I)]
+        cards = [p for p in products if is_single_card_product(p)]
         group_meta[str(gid)] = {"id": gid, "name": name, "category": category, "products": {str(p["productId"]) for p in cards}}
         time.sleep(0.1)
 
@@ -64,7 +63,7 @@ def main():
     dates.add(START)
     dates = sorted(dates)
     done = {p.stem for p in HIST.glob("*.json")}
-    marker = HIST / ".archive_backfill_v3"
+    marker = HIST / ".archive_backfill_v4"
     rebuild_all = not marker.exists()
     for i, day in enumerate(dates, 1):
         stamp = day.isoformat()
