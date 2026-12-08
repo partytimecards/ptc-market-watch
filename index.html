@@ -157,7 +157,7 @@ function renderPromos(){
 }
 function renderChart(){
  const a=data.history?.[range]||[],el=document.getElementById("chart");
- document.getElementById("chart-range-label").textContent=range==="all"?"All-time index return":range.toUpperCase()+" index return";
+ document.getElementById("chart-range-label").textContent=({"7d":"7D","30d":"30D","90d":"90D","365d":"1Y","all":"All-time"}[range]||range)+" index return";
  if(a.length<2){el.textContent="Not enough dated snapshots for this comparison period yet.";document.getElementById("chart-move").textContent="—";return}
  const change=a[a.length-1].index-100;
  document.getElementById("chart-move").textContent=pct(change);
