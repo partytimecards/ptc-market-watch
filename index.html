@@ -111,6 +111,57 @@ tbody tr:hover{background:rgba(120,153,173,.12)}
 .news-link:hover{color:#ad6657;text-decoration:underline}
 .news-meta{display:block;color:#8b8072;font-size:10px;font-weight:600;margin-top:2px}
 @media(max-width:760px){.news-list{grid-template-columns:1fr;gap:2px}.news-item{padding:5px 0;border-top:1px dashed #e0d2ba}.news-item:first-child{border-top:0}}
+
+/* Mobile layout refinements */
+.set-table{min-width:760px}
+.promo-table{min-width:560px}
+#chart svg{max-width:100%}
+@media(max-width:760px){
+  .top,.head{align-items:flex-start;flex-wrap:wrap}
+  .news-head{flex-wrap:wrap}
+  .news-head>.muted{flex:1 1 100%}
+  .news-updated{margin-left:0}
+  .tabs{flex-wrap:wrap}
+  .tabs button{flex:1 1 auto;min-width:48px}
+  .index-head{gap:10px}
+  .index-head .tabs{width:100%}
+  .performance-card{min-width:0;padding:14px}
+  .performance-card .label{font-size:11px}
+  .mover{gap:8px}
+  .mover>span{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:600px){
+  .wrap{padding:18px 12px}
+  .top{gap:12px}
+  .brand{gap:10px;min-width:0}
+  .logo{padding:9px 10px;font-size:18px;flex:0 0 auto}
+  h1{font-size:21px}
+  h2{font-size:18px}
+  .head{gap:8px}
+  .head>.muted{max-width:100%}
+  .tools{display:grid;grid-template-columns:1fr;gap:8px}
+  .tools input,.tools select{width:100%;min-width:0}
+  .detail{padding:10px}
+  .detail .head{flex-direction:column}
+  .detail .card-tools{flex-wrap:wrap}
+  .detail .card-tools input{flex:1 1 100%;min-width:0;width:100%}
+  .detail .card-tools .card-reset{flex:0 0 auto}
+  .performance-stats{gap:9px;margin:16px 0 9px}
+  .performance-card{min-height:100px;padding:12px}
+  .performance-card .value{font-size:26px}
+  .panel{padding:13px;margin-bottom:14px}
+  .chart,#chart{height:190px}
+  .news-panel{padding:10px 12px;margin:14px 0 18px}
+  .news-item{gap:6px}
+  #status{display:none}
+  #sets-count{display:inline-flex}
+  .foot{overflow-wrap:anywhere}
+}
+@media(max-width:360px){
+  .performance-card .value{font-size:23px}
+  .performance-card .label{font-size:10px}
+  .news-tag{font-size:8px;padding:2px 4px}
+}
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div class="logo">PTC</div><div><div class="eyebrow">PARTY TIME CARDS PRESENTS</div><h1>PTC Market Watch</h1><div class="muted">The English Pokémon TCG market, at a glance.</div></div></div><div class="pill" id="status">Waiting for first import</div></header>
 
