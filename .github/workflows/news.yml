@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch and curate public RSS headlines
+      - name: Fetch and curate market-focused headlines from publisher pages
         run: python scripts/build_news.py
       - name: Commit news feed
         run: |
