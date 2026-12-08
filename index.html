@@ -203,6 +203,32 @@ th{color:#5c5145}
   border:2px solid #c7b392!important;
   box-shadow:4px 4px 0 rgba(123,100,70,.08)!important;
 }
+
+
+/* Era performance: compact, aligned comparison rows */
+#eras{display:flex;flex-direction:column;gap:0;padding:8px 0!important}
+.era-row{display:grid;grid-template-columns:minmax(150px,1.15fr) minmax(0,2.85fr);align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #dfd0b2}
+.era-row:last-child{border-bottom:0}
+.era-name{display:flex;flex-direction:column;gap:2px;min-width:0}
+.era-name b{font:600 15px/1.25 "Fredoka","Nunito",sans-serif;color:#35434b;overflow-wrap:anywhere}
+.era-name small{font-size:11px;color:#62584d}
+.era-moves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.era-metric{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;padding:7px 4px;background:rgba(255,250,240,.72);border:1px solid #dfd0b2;border-radius:6px}
+.era-metric small{font-size:10px;line-height:1.2;font-weight:800;letter-spacing:.5px;color:#62584d}
+.era-metric b{font:600 16px/1.2 "Fredoka","Nunito",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;color:#3f596b}
+.era-metric b.up{color:#356644}
+.era-metric b.down{color:#a64036}
+@media(max-width:700px){
+  .era-row{grid-template-columns:1fr;gap:8px;padding:11px 0}
+  .era-name{flex-direction:row;align-items:baseline;justify-content:space-between;gap:10px}
+  .era-moves{gap:6px}
+  .era-metric{padding:6px 2px}
+  .era-metric b{font-size:15px}
+}
+@media(max-width:360px){
+  .era-moves{gap:4px}
+  .era-metric b{font-size:13px}
+}
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div class="logo">PTC</div><div><div class="eyebrow">PARTY TIME CARDS PRESENTS</div><h1>PTC Market Watch</h1><div class="muted">A collector-friendly look at English Pokémon card prices and market trends.</div></div></div><div class="pill" id="status">Waiting for first import</div></header>
 
@@ -308,16 +334,20 @@ function renderMovers(){
  document.getElementById("movers").innerHTML=rows.map(x=>'<div class="mover"><span>'+esc(x.name)+'<small class="set-sub"> · '+(x.set_type|| (x.category==="special"?"Special Set":"Expansion"))+'</small></span><b class="'+moveClass(x.change_30d)+'">'+pct(x.change_30d)+'</b></div>').join("")||"More price history is needed before we can show this.";
 }
 function renderEras(){
- const groups={};allSets().forEach(x=>{const key=x.series||x.era||"Other";(groups[key]??=[]).push(x)});
+ const groups={};
+ allSets().forEach(x=>{const key=x.series||x.era||"Other";(groups[key]??=[]).push(x)});
  const periods=[["7D","change_7d"],["30D","change_30d"],["90D","change_90d"],["1Y","change_365d"]];
- document.getElementById("eras").innerHTML=Object.entries(groups).map(([name,items])=>{
+ const latest=items=>items.reduce((d,x)=>x.release_date&&x.release_date>d?x.release_date:d,"");
+ const ordered=Object.entries(groups).sort((a,b)=>latest(b[1]).localeCompare(latest(a[1]))||a[0].localeCompare(b[0]));
+ document.getElementById("eras").innerHTML=ordered.map(([name,items])=>{
   const moves=periods.map(([label,key])=>{
-   const valid=items.filter(x=>x[key]!=null&&Number.isFinite(Number(x[key]))&&x.regular_value>0);
-   const old=valid.reduce((n,x)=>n+x.regular_value/(1+Number(x[key])/100),0),cur=valid.reduce((n,x)=>n+x.regular_value,0);
+   const valid=items.filter(x=>x[key]!=null&&Number.isFinite(Number(x[key]))&&Number(x.regular_value)>0);
+   const old=valid.reduce((n,x)=>n+Number(x.regular_value)/(1+Number(x[key])/100),0);
+   const cur=valid.reduce((n,x)=>n+Number(x.regular_value),0);
    const change=old>0?(cur/old-1)*100:null;
    return '<div class="era-metric"><small>'+label+'</small><b class="'+moveClass(change)+'">'+pct(change)+'</b></div>';
   }).join("");
-  return '<div class="era-row"><div class="era-name"><b>'+esc(name)+'</b><small>'+items.length+' sets</small></div><div class="era-moves">'+moves+'</div></div>';
+  return '<div class="era-row"><div class="era-name"><b>'+esc(name)+'</b><small>'+items.length+' tracked sets</small></div><div class="era-moves">'+moves+'</div></div>';
  }).join("")||"This will fill in as price data becomes available.";
 }
 function renderPromos(){
