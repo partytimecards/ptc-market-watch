@@ -41,7 +41,7 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 .value.up,.value.down{font-weight:500}
 .mover{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed #d1bd95}
 .detail{display:none;background:#fffaf0;border:1px solid #b59b70;padding:14px;border-radius:6px;margin-top:12px}
-.detail.show{display:block;scroll-margin-top:18px}.detail .card-tools{display:flex;gap:8px;align-items:center;margin:12px 0}.detail .card-tools input{flex:1;min-width:180px}.card-thumb{width:48px;height:66px;object-fit:contain;vertical-align:middle;margin-right:8px;border-radius:4px;background:#f1e5cb}.card-entry{white-space:nowrap}.detail table{min-width:760px}.detail td{vertical-align:middle}
+.detail.show{display:block;scroll-margin-top:18px}.detail-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;padding:8px 12px;border:1px solid #b59b70;border-radius:6px;background:#f5e8ca;color:#624b2d;font:700 13px "Nunito",sans-serif;cursor:pointer}.detail-back:hover{background:#eddbb5}.detail .card-tools{display:flex;gap:8px;align-items:center;margin:12px 0}.detail .card-tools input{flex:1;min-width:180px}.card-thumb{width:48px;height:66px;object-fit:contain;vertical-align:middle;margin-right:8px;border-radius:4px;background:#f1e5cb}.card-entry{white-space:nowrap}.detail table{min-width:760px}.detail td{vertical-align:middle}
 .notice{padding:12px;border:1px solid #c29b4e;background:#f7edcf;color:#70582c;border-radius:6px;font-size:12px;margin-top:18px}
 .foot{color:#786d59;font-size:11px;line-height:1.7;margin-top:22px;border-top:1px dashed #bca77f;padding-top:14px}
 @media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.cols,.category-grid{grid-template-columns:1fr}}
@@ -77,7 +77,7 @@ tbody tr:hover{background:rgba(191,160,103,.16)}
 </section>
 <div class="overview-note" id="overview-meta">Main expansions and special sets are tracked individually below. Promos are shown separately.</div>
 <section class="panel"><div class="head index-head"><div><h2>Main expansion market index</h2><div class="muted">A normalized view of standard expansion performance. Each selected period starts at 100.</div></div><div><div class="index-return" id="chart-move">—</div><div class="muted" id="chart-range-label">30-day index return</div></div><div class="tabs" id="tabs"><button data-r="7d">7D</button><button class="active" data-r="30d">30D</button><button data-r="90d">90D</button><button data-r="365d">1Y</button><button data-r="all">ALL</button></div></div><div class="chart" id="chart">Historical movement will appear when dated snapshots are available.</div></section>
-<section class="panel"><div class="head"><div><h2>Pokémon Sets</h2><div class="muted">English expansions, special releases, and card subsets — singles only, ordered by release date.</div></div><div class="pill" id="sets-count">Loading sets…</div></div>
+<section class="panel" id="sets-directory"><div class="head"><div><h2>Pokémon Sets</h2><div class="muted">English expansions, special releases, and card subsets — singles only, ordered by release date.</div></div><div class="pill" id="sets-count">Loading sets…</div></div>
 <div class="tools"><input id="q" placeholder="Search Pokémon sets…"><select id="era"><option value="">All eras / series</option></select><select id="sort"><option value="newest" selected>Newest → oldest</option><option value="release">Oldest → newest</option><option value="change">Best 30D performance</option><option value="worst">Worst 30D performance</option><option value="name">Name A–Z</option></select></div>
 <div class="detail" id="detail"></div><div style="overflow:auto"><table class="set-table"><thead><tr><th>Release</th><th>Set</th><th>Type</th><th class="num">7D</th><th class="num">30D</th><th class="num">90D</th><th class="num">1Y</th></tr></thead><tbody id="sets"><tr><td colspan="7">Loading Pokémon sets…</td></tr></tbody></table></div></section>
 <div class="cols"><section class="panel"><h2>Market movers</h2><div class="muted">Biggest percentage gains and declines across expansions and special sets · 30D</div><div id="movers" class="muted" style="padding:18px 0">Not enough history yet.</div></section><section class="panel"><h2>Era performance</h2><div class="muted">Percentage movement weighted across the sets in each era.</div><div id="eras" class="muted" style="padding:8px 0">Will appear after import.</div></section></div>
@@ -129,19 +129,20 @@ function renderCardRows(cards,query=""){
  document.getElementById("card-count").textContent=visible.length+" of "+cards.length+" cards";
  document.getElementById("card-rows").innerHTML=visible.map(c=>'<tr><td class="card-entry">'+(c.image?'<img class="card-thumb" loading="lazy" src="'+esc(c.image)+'" alt="">':'')+esc(c.name)+'</td><td>'+esc(c.number)+'</td><td>'+esc(c.rarity||"—")+'</td><td class="num">'+money(c.regular_price)+'</td><td>'+esc(Object.keys(c.variants||{}).filter(k=>!k.toLowerCase().includes("1st edition")).join(", ")||"No price")+'</td></tr>').join("")||'<tr><td colspan="5">No cards match that search.</td></tr>';
 }
+function closeSetDetail(){const detail=document.getElementById("detail");detail.className="detail";detail.innerHTML="";document.getElementById("sets-directory").scrollIntoView({behavior:"smooth",block:"start"});}
 async function openSetDetail(x,el){
  el.className="detail show";
- el.innerHTML='<b>'+esc(x.name)+'</b><p class="muted">Loading the full card checklist and current prices…</p>';
+ el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><p class="muted">Loading the full card checklist and current prices…</p>';
  el.scrollIntoView({behavior:"smooth",block:"start"});
  try{
   const r=await fetch('./data/cards/'+encodeURIComponent(x.id)+'.json?v='+(data.as_of||""),{cache:"no-store"});
   if(!r.ok)throw new Error("Card list request failed (HTTP "+r.status+").");
   const j=await r.json(),cards=j.cards||[];
   cards.sort((a,b)=>String(a.number||"").localeCompare(String(b.number||""),undefined,{numeric:true}));
-  el.innerHTML='<div class="head"><div><h2>'+esc(x.name)+'</h2><div class="muted">'+(x.release_date?"Released "+esc(x.release_date)+" · ":"")+esc(x.series||x.era||"")+'</div></div><div class="muted">7D '+pct(x.change_7d)+' · 30D '+pct(x.change_30d)+' · 90D '+pct(x.change_90d)+' · 1Y '+pct(x.change_365d)+'</div></div><div class="card-tools"><input id="card-search" placeholder="Search cards by Pokémon, number, or rarity…"><span class="muted" id="card-count"></span></div><div style="overflow:auto;max-height:620px"><table><thead><tr><th>Card</th><th>Number</th><th>Rarity</th><th class="num">Current price</th><th>Available finishes</th></tr></thead><tbody id="card-rows"></tbody></table></div>';
+  el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><div class="head"><div><h2>'+esc(x.name)+'</h2><div class="muted">'+(x.release_date?"Released "+esc(x.release_date)+" · ":"")+esc(x.series||x.era||"")+'</div></div><div class="muted">7D '+pct(x.change_7d)+' · 30D '+pct(x.change_30d)+' · 90D '+pct(x.change_90d)+' · 1Y '+pct(x.change_365d)+'</div></div><div class="card-tools"><input id="card-search" placeholder="Search cards by Pokémon, number, or rarity…"><span class="muted" id="card-count"></span></div><div style="overflow:auto;max-height:620px"><table><thead><tr><th>Card</th><th>Number</th><th>Rarity</th><th class="num">Current price</th><th>Available finishes</th></tr></thead><tbody id="card-rows"></tbody></table></div>';
   renderCardRows(cards);
   document.getElementById("card-search").addEventListener("input",e=>renderCardRows(cards,e.target.value));
- }catch(err){el.innerHTML='<b>'+esc(x.name)+'</b><p class="muted">'+esc(err.message)+'</p><p class="muted">The set is listed, but its individual card file could not be loaded.</p>'}
+ }catch(err){el.innerHTML='<button class="detail-back" type="button" onclick="closeSetDetail()">← Back to all Pokémon sets</button><b>'+esc(x.name)+'</b><p class="muted">'+esc(err.message)+'</p><p class="muted">The set is listed, but its individual card file could not be loaded.</p>'}
 }
 function renderMovers(){
  const a=allSets().filter(x=>x.change_30d!=null).sort((x,y)=>y.change_30d-x.change_30d);
@@ -184,7 +185,7 @@ document.getElementById("tabs").onclick=e=>{const b=e.target.closest("button");i
 async function loadMarket(){
  document.getElementById("status").textContent="Loading market data…";
  try{
-  const r=await fetch("./data/market.json?v=20261208-setdetails1",{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);
+  const r=await fetch("./data/market.json?v=20261208-backbutton1",{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);
   const json=await r.json();if(!Array.isArray(json.sets)||!json.as_of)throw new Error("Market data file is incomplete");
   data=json;draw();
  }catch(error){
