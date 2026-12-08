@@ -75,8 +75,13 @@ def main():
         unique[item["url"]] = item
     items = list(unique.values())
     chosen = []
+    # Lead with one headline from each publisher, then fill remaining slots by feed order.
+    for source in ("PokéBeach", "PokéGuardian"):
+        item = next((x for x in items if x["source"] == source), None)
+        if item and not any(x["url"] == item["url"] for x in chosen):
+            chosen.append(item)
     for item in items:
-        if any(x["title"].lower() == item["title"].lower() for x in chosen):
+        if any(x["url"] == item["url"] or x["title"].lower() == item["title"].lower() for x in chosen):
             continue
         chosen.append(item)
         if len(chosen) == 3:
