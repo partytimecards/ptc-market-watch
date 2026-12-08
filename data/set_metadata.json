@@ -635,5 +635,446 @@
     "release_order": 64,
     "release_date": "2009-03-01",
     "series": "POP"
+  },
+  "2781": {
+    "id": "swsh4.5sv",
+    "name": "Shining Fates Shiny Vault",
+    "release_order": 154,
+    "release_date": "2021-02-19",
+    "series": "Sword & Shield"
+  },
+  "2701": {
+    "id": "swsh4",
+    "name": "Vivid Voltage",
+    "release_order": 152,
+    "release_date": "2020-11-13",
+    "series": "Sword & Shield"
+  },
+  "2685": {
+    "id": "swsh3.5",
+    "name": "Champion's Path",
+    "release_order": 151,
+    "release_date": "2020-09-25",
+    "series": "Sword & Shield"
+  },
+  "2675": {
+    "id": "swsh3",
+    "name": "Darkness Ablaze",
+    "release_order": 149,
+    "release_date": "2020-08-14",
+    "series": "Sword & Shield"
+  },
+  "2626": {
+    "id": "swsh2",
+    "name": "Rebel Clash",
+    "release_order": 148,
+    "release_date": "2020-05-01",
+    "series": "Sword & Shield"
+  },
+  "2585": {
+    "id": "swsh1",
+    "name": "Sword & Shield",
+    "release_order": 147,
+    "release_date": "2020-02-07",
+    "series": "Sword & Shield"
+  },
+  "2534": {
+    "id": "sm12",
+    "name": "Cosmic Eclipse",
+    "release_order": 145,
+    "release_date": "2019-11-01",
+    "series": "Sun & Moon"
+  },
+  "2480": {
+    "id": "sm115",
+    "name": "Hidden Fates",
+    "release_order": 142,
+    "release_date": "2019-08-23",
+    "series": "Sun & Moon"
+  },
+  "2594": {
+    "id": "sma",
+    "name": "Hidden Fates Shiny Vault",
+    "release_order": 143,
+    "release_date": "2019-08-23",
+    "series": "Sun & Moon"
+  },
+  "2464": {
+    "id": "sm11",
+    "name": "Unified Minds",
+    "release_order": 141,
+    "release_date": "2019-08-02",
+    "series": "Sun & Moon"
+  },
+  "2420": {
+    "id": "sm10",
+    "name": "Unbroken Bonds",
+    "release_order": 140,
+    "release_date": "2019-05-03",
+    "series": "Sun & Moon"
+  },
+  "2409": {
+    "id": "det1",
+    "name": "Detective Pikachu",
+    "release_order": 139,
+    "release_date": "2019-03-29",
+    "series": "Sun & Moon"
+  },
+  "2377": {
+    "id": "sm9",
+    "name": "Team Up",
+    "release_order": 138,
+    "release_date": "2019-01-31",
+    "series": "Sun & Moon"
+  },
+  "2328": {
+    "id": "sm8",
+    "name": "Lost Thunder",
+    "release_order": 137,
+    "release_date": "2018-11-02",
+    "series": "Sun & Moon"
+  },
+  "2295": {
+    "id": "sm7.5",
+    "name": "Dragon Majesty",
+    "release_order": 135,
+    "release_date": "2018-09-07",
+    "series": "Sun & Moon"
+  },
+  "2278": {
+    "id": "sm7",
+    "name": "Celestial Storm",
+    "release_order": 134,
+    "release_date": "2018-08-03",
+    "series": "Sun & Moon"
+  },
+  "2209": {
+    "id": "sm6",
+    "name": "Forbidden Light",
+    "release_order": 133,
+    "release_date": "2018-05-04",
+    "series": "Sun & Moon"
+  },
+  "2178": {
+    "id": "sm5",
+    "name": "Ultra Prism",
+    "release_order": 132,
+    "release_date": "2018-02-02",
+    "series": "Sun & Moon"
+  },
+  "2071": {
+    "id": "sm4",
+    "name": "Crimson Invasion",
+    "release_order": 131,
+    "release_date": "2017-11-03",
+    "series": "Sun & Moon"
+  },
+  "2054": {
+    "id": "sm3.5",
+    "name": "Shining Legends",
+    "release_order": 130,
+    "release_date": "2017-10-06",
+    "series": "Sun & Moon"
+  },
+  "1957": {
+    "id": "sm3",
+    "name": "Burning Shadows",
+    "release_order": 129,
+    "release_date": "2017-08-04",
+    "series": "Sun & Moon"
+  },
+  "1919": {
+    "id": "sm2",
+    "name": "Guardians Rising",
+    "release_order": 127,
+    "release_date": "2017-05-05",
+    "series": "Sun & Moon"
+  },
+  "1863": {
+    "id": "base1",
+    "name": "Base Set",
+    "release_order": 1,
+    "release_date": "1999-01-09",
+    "series": "Base"
+  },
+  "1842": {
+    "id": "xy12",
+    "name": "Evolutions",
+    "release_order": 122,
+    "release_date": "2016-11-02",
+    "series": "XY"
+  },
+  "1815": {
+    "id": "xy11",
+    "name": "Steam Siege",
+    "release_order": 120,
+    "release_date": "2016-08-03",
+    "series": "XY"
+  },
+  "1780": {
+    "id": "xy10",
+    "name": "Fates Collide",
+    "release_order": 119,
+    "release_date": "2016-05-02",
+    "series": "XY"
+  },
+  "1728": {
+    "id": "g1",
+    "name": "Generations",
+    "release_order": 116,
+    "release_date": "2016-02-22",
+    "series": "XY"
+  },
+  "1729": {
+    "id": "g1",
+    "name": "Generations",
+    "release_order": 116,
+    "release_date": "2016-02-22",
+    "series": "XY"
+  },
+  "1701": {
+    "id": "xy9",
+    "name": "BREAKpoint",
+    "release_order": 115,
+    "release_date": "2016-02-03",
+    "series": "XY"
+  },
+  "1661": {
+    "id": "xy8",
+    "name": "BREAKthrough",
+    "release_order": 113,
+    "release_date": "2015-11-04",
+    "series": "XY"
+  },
+  "1576": {
+    "id": "xy7",
+    "name": "Ancient Origins",
+    "release_order": 112,
+    "release_date": "2015-08-12",
+    "series": "XY"
+  },
+  "1534": {
+    "id": "xy6",
+    "name": "Roaring Skies",
+    "release_order": 111,
+    "release_date": "2015-05-06",
+    "series": "XY"
+  },
+  "1528": {
+    "id": "jumbo",
+    "name": "Jumbo cards",
+    "release_order": 6,
+    "release_date": "2000-02-01",
+    "series": "Miscellaneous"
+  },
+  "1525": {
+    "id": "dc1",
+    "name": "Double Crisis",
+    "release_order": 108,
+    "release_date": "2015-03-25",
+    "series": "XY"
+  },
+  "1509": {
+    "id": "xy5",
+    "name": "Primal Clash",
+    "release_order": 107,
+    "release_date": "2015-02-04",
+    "series": "XY"
+  },
+  "1494": {
+    "id": "xy4",
+    "name": "Phantom Forces",
+    "release_order": 106,
+    "release_date": "2014-11-05",
+    "series": "XY"
+  },
+  "1481": {
+    "id": "xy3",
+    "name": "Furious Fists",
+    "release_order": 103,
+    "release_date": "2014-08-13",
+    "series": "XY"
+  },
+  "1464": {
+    "id": "xy2",
+    "name": "Flashfire",
+    "release_order": 101,
+    "release_date": "2014-05-07",
+    "series": "XY"
+  },
+  "1387": {
+    "id": "base1",
+    "name": "Base Set",
+    "release_order": 1,
+    "release_date": "1999-01-09",
+    "series": "Base"
+  },
+  "1522": {
+    "id": "xy0",
+    "name": "Kalos Starter Set",
+    "release_order": 96,
+    "release_date": "2013-11-08",
+    "series": "XY"
+  },
+  "1409": {
+    "id": "bw11",
+    "name": "Legendary Treasures",
+    "release_order": 94,
+    "release_date": "2013-11-06",
+    "series": "Black & White"
+  },
+  "1465": {
+    "id": "bw11",
+    "name": "Legendary Treasures",
+    "release_order": 94,
+    "release_date": "2013-11-06",
+    "series": "Black & White"
+  },
+  "1370": {
+    "id": "bw10",
+    "name": "Plasma Blast",
+    "release_order": 92,
+    "release_date": "2013-08-14",
+    "series": "Black & White"
+  },
+  "1382": {
+    "id": "bw9",
+    "name": "Plasma Freeze",
+    "release_order": 91,
+    "release_date": "2013-05-08",
+    "series": "Black & White"
+  },
+  "1413": {
+    "id": "bw8",
+    "name": "Plasma Storm",
+    "release_order": 90,
+    "release_date": "2013-02-06",
+    "series": "Black & White"
+  },
+  "1408": {
+    "id": "bw7",
+    "name": "Boundaries Crossed",
+    "release_order": 89,
+    "release_date": "2012-11-07",
+    "series": "Black & White"
+  },
+  "1426": {
+    "id": "dv1",
+    "name": "Dragon Vault",
+    "release_order": 88,
+    "release_date": "2012-10-05",
+    "series": "Black & White"
+  },
+  "1383": {
+    "id": "ex16",
+    "name": "Power Keepers",
+    "release_order": 48,
+    "release_date": "2007-02-17",
+    "series": "EX"
+  },
+  "1411": {
+    "id": "ex15",
+    "name": "Dragon Frontiers",
+    "release_order": 47,
+    "release_date": "2006-11-08",
+    "series": "EX"
+  },
+  "1395": {
+    "id": "ex14",
+    "name": "Crystal Guardians",
+    "release_order": 46,
+    "release_date": "2006-08-30",
+    "series": "EX"
+  },
+  "1379": {
+    "id": "ex13",
+    "name": "Holon Phantoms",
+    "release_order": 44,
+    "release_date": "2006-05-03",
+    "series": "EX"
+  },
+  "1378": {
+    "id": "ex12",
+    "name": "Legend Maker",
+    "release_order": 40,
+    "release_date": "2006-02-13",
+    "series": "EX"
+  },
+  "1429": {
+    "id": "ex11",
+    "name": "Delta Species",
+    "release_order": 39,
+    "release_date": "2005-10-31",
+    "series": "EX"
+  },
+  "1398": {
+    "id": "ex10",
+    "name": "Unseen Forces",
+    "release_order": 38,
+    "release_date": "2005-08-22",
+    "series": "EX"
+  },
+  "1410": {
+    "id": "ex9",
+    "name": "Emerald",
+    "release_order": 35,
+    "release_date": "2005-05-09",
+    "series": "EX"
+  },
+  "1404": {
+    "id": "ex8",
+    "name": "Deoxys",
+    "release_order": 34,
+    "release_date": "2005-02-01",
+    "series": "EX"
+  },
+  "1428": {
+    "id": "ex7",
+    "name": "Team Rocket Returns",
+    "release_order": 33,
+    "release_date": "2004-11-01",
+    "series": "EX"
+  },
+  "1419": {
+    "id": "ex6",
+    "name": "FireRed & LeafGreen",
+    "release_order": 31,
+    "release_date": "2004-09-01",
+    "series": "EX"
+  },
+  "1416": {
+    "id": "ex5",
+    "name": "Hidden Legends",
+    "release_order": 27,
+    "release_date": "2004-06-01",
+    "series": "EX"
+  },
+  "1377": {
+    "id": "ex4",
+    "name": "Team Magma vs Team Aqua",
+    "release_order": 26,
+    "release_date": "2004-03-01",
+    "series": "EX"
+  },
+  "1376": {
+    "id": "ex3",
+    "name": "Dragon",
+    "release_order": 25,
+    "release_date": "2003-11-24",
+    "series": "EX"
+  },
+  "1392": {
+    "id": "ex2",
+    "name": "Sandstorm",
+    "release_order": 23,
+    "release_date": "2003-09-18",
+    "series": "EX"
+  },
+  "1393": {
+    "id": "ex1",
+    "name": "Ruby & Sapphire",
+    "release_order": 22,
+    "release_date": "2003-07-01",
+    "series": "EX"
   }
 }

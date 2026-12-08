@@ -1,21 +1,21 @@
 {
   "as_of": "2026-12-08",
   "summary": {
-    "regular_market_value": 481585.41,
+    "regular_market_value": 481420.85,
     "change_7d": 1.17,
     "change_30d": 4.58,
     "change_90d": 29.15,
-    "change_365d": 79.27,
-    "set_count": 124,
-    "card_count": 18626,
-    "priced_count": 18604,
+    "change_365d": 79.28,
+    "set_count": 120,
+    "card_count": 18497,
+    "priced_count": 18475,
     "coverage": 0.9988,
     "special": {
-      "market_value": 34727.62,
-      "set_count": 50,
-      "card_count": 2408,
-      "priced_count": 2393,
-      "coverage": 0.9938
+      "market_value": 34892.18,
+      "set_count": 54,
+      "card_count": 2537,
+      "priced_count": 2522,
+      "coverage": 0.9941
     },
     "promos": {
       "market_value": 215488.74,
@@ -151,9 +151,9 @@
       "category": "main",
       "name": "Boundaries Crossed",
       "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Black & White",
+      "release_date": "2012-11-07",
+      "release_order": 89,
       "set_type": "Expansion",
       "regular_value": 3689.88,
       "master_estimate": 4924.45,
@@ -271,9 +271,9 @@
       "category": "main",
       "name": "EX Crystal Guardians",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2006-08-30",
+      "release_order": 46,
       "set_type": "Expansion",
       "regular_value": 4891.3,
       "master_estimate": 10616.05,
@@ -291,9 +291,9 @@
       "category": "main",
       "name": "EX Delta Species",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2005-10-31",
+      "release_order": 39,
       "set_type": "Expansion",
       "regular_value": 17634.84,
       "master_estimate": 30559.96,
@@ -310,10 +310,10 @@
       "id": 1404,
       "category": "main",
       "name": "EX Deoxys",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2005-02-01",
+      "release_order": 34,
       "set_type": "Expansion",
       "regular_value": 7898.52,
       "master_estimate": 16518.04,
@@ -331,9 +331,9 @@
       "category": "main",
       "name": "EX Dragon",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2003-11-24",
+      "release_order": 25,
       "set_type": "Expansion",
       "regular_value": 5546.1,
       "master_estimate": 8171.02,
@@ -351,9 +351,9 @@
       "category": "main",
       "name": "EX Dragon Frontiers",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2006-11-08",
+      "release_order": 47,
       "set_type": "Expansion",
       "regular_value": 43673.23,
       "master_estimate": 48709.86,
@@ -371,9 +371,9 @@
       "category": "main",
       "name": "EX Emerald",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2005-05-09",
+      "release_order": 35,
       "set_type": "Expansion",
       "regular_value": 4077.48,
       "master_estimate": 13476.58,
@@ -391,9 +391,9 @@
       "category": "main",
       "name": "EX FireRed & LeafGreen",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2004-09-01",
+      "release_order": 31,
       "set_type": "Expansion",
       "regular_value": 7863.33,
       "master_estimate": 16009.28,
@@ -411,9 +411,9 @@
       "category": "main",
       "name": "EX Hidden Legends",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2004-06-01",
+      "release_order": 27,
       "set_type": "Expansion",
       "regular_value": 3374.66,
       "master_estimate": 7136.44,
@@ -431,9 +431,9 @@
       "category": "main",
       "name": "EX Holon Phantoms",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2006-05-03",
+      "release_order": 44,
       "set_type": "Expansion",
       "regular_value": 16675.89,
       "master_estimate": 26312.35,
@@ -451,9 +451,9 @@
       "category": "main",
       "name": "EX Legend Maker",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2006-02-13",
+      "release_order": 40,
       "set_type": "Expansion",
       "regular_value": 4484.15,
       "master_estimate": 8720.75,
@@ -471,9 +471,9 @@
       "category": "main",
       "name": "EX Power Keepers",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2007-02-17",
+      "release_order": 48,
       "set_type": "Expansion",
       "regular_value": 7566.13,
       "master_estimate": 10745.23,
@@ -491,9 +491,9 @@
       "category": "main",
       "name": "EX Ruby and Sapphire",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2003-07-01",
+      "release_order": 22,
       "set_type": "Expansion",
       "regular_value": 2750.94,
       "master_estimate": 5514.05,
@@ -511,9 +511,9 @@
       "category": "main",
       "name": "EX Sandstorm",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2003-09-18",
+      "release_order": 23,
       "set_type": "Expansion",
       "regular_value": 3047.64,
       "master_estimate": 6805.95,
@@ -531,9 +531,9 @@
       "category": "main",
       "name": "EX Team Magma vs Team Aqua",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2004-03-01",
+      "release_order": 26,
       "set_type": "Expansion",
       "regular_value": 6089.33,
       "master_estimate": 9662.69,
@@ -551,9 +551,9 @@
       "category": "main",
       "name": "EX Team Rocket Returns",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2004-11-01",
+      "release_order": 33,
       "set_type": "Expansion",
       "regular_value": 12092.94,
       "master_estimate": 26142.0,
@@ -571,9 +571,9 @@
       "category": "main",
       "name": "EX Unseen Forces",
       "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "EX",
+      "release_date": "2005-08-22",
+      "release_order": 38,
       "set_type": "Expansion",
       "regular_value": 13331.77,
       "master_estimate": 20297.75,
@@ -727,26 +727,6 @@
       "change_365d": 61.21
     },
     {
-      "id": 1522,
-      "category": "main",
-      "name": "Kalos Starter Set",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 138.06,
-      "master_estimate": 174.53,
-      "card_count": 39,
-      "priced_count": 39,
-      "coverage": 1.0,
-      "change_7d": -1.03,
-      "change_30d": 3.28,
-      "change_90d": 28.06,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 56.05
-    },
-    {
       "id": 1374,
       "category": "main",
       "name": "Legendary Collection",
@@ -771,9 +751,9 @@
       "category": "main",
       "name": "Legendary Treasures",
       "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Black & White",
+      "release_date": "2013-11-06",
+      "release_order": 94,
       "set_type": "Expansion",
       "regular_value": 1553.66,
       "master_estimate": 2923.72,
@@ -1125,9 +1105,9 @@
       "category": "main",
       "name": "Plasma Blast",
       "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Black & White",
+      "release_date": "2013-08-14",
+      "release_order": 92,
       "set_type": "Expansion",
       "regular_value": 2657.45,
       "master_estimate": 2898.21,
@@ -1145,9 +1125,9 @@
       "category": "main",
       "name": "Plasma Freeze",
       "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Black & White",
+      "release_date": "2013-05-08",
+      "release_order": 91,
       "set_type": "Expansion",
       "regular_value": 5791.8,
       "master_estimate": 7017.06,
@@ -1165,9 +1145,9 @@
       "category": "main",
       "name": "Plasma Storm",
       "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Black & White",
+      "release_date": "2013-02-06",
+      "release_order": 90,
       "set_type": "Expansion",
       "regular_value": 6097.52,
       "master_estimate": 6819.34,
@@ -1245,9 +1225,9 @@
       "category": "main",
       "name": "Shining Legends",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2017-10-06",
+      "release_order": 130,
       "set_type": "Expansion",
       "regular_value": 1568.09,
       "master_estimate": 1642.31,
@@ -1285,9 +1265,9 @@
       "category": "main",
       "name": "SM - Burning Shadows",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2017-08-04",
+      "release_order": 129,
       "set_type": "Expansion",
       "regular_value": 1884.5,
       "master_estimate": 1965.21,
@@ -1305,9 +1285,9 @@
       "category": "main",
       "name": "SM - Celestial Storm",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2018-08-03",
+      "release_order": 134,
       "set_type": "Expansion",
       "regular_value": 2169.37,
       "master_estimate": 2470.6,
@@ -1325,9 +1305,9 @@
       "category": "main",
       "name": "SM - Cosmic Eclipse",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2019-11-01",
+      "release_order": 145,
       "set_type": "Expansion",
       "regular_value": 6531.11,
       "master_estimate": 6953.91,
@@ -1345,9 +1325,9 @@
       "category": "main",
       "name": "SM - Crimson Invasion",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2017-11-03",
+      "release_order": 131,
       "set_type": "Expansion",
       "regular_value": 509.64,
       "master_estimate": 634.57,
@@ -1365,9 +1345,9 @@
       "category": "main",
       "name": "SM - Forbidden Light",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2018-05-04",
+      "release_order": 133,
       "set_type": "Expansion",
       "regular_value": 1419.18,
       "master_estimate": 1676.98,
@@ -1385,9 +1365,9 @@
       "category": "main",
       "name": "SM - Guardians Rising",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2017-05-05",
+      "release_order": 127,
       "set_type": "Expansion",
       "regular_value": 1083.74,
       "master_estimate": 1214.21,
@@ -1405,9 +1385,9 @@
       "category": "main",
       "name": "SM - Lost Thunder",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2018-11-02",
+      "release_order": 137,
       "set_type": "Expansion",
       "regular_value": 3076.78,
       "master_estimate": 3610.6,
@@ -1425,9 +1405,9 @@
       "category": "main",
       "name": "SM - Team Up",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2019-01-31",
+      "release_order": 138,
       "set_type": "Expansion",
       "regular_value": 13390.29,
       "master_estimate": 13870.31,
@@ -1445,9 +1425,9 @@
       "category": "main",
       "name": "SM - Ultra Prism",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2018-02-02",
+      "release_order": 132,
       "set_type": "Expansion",
       "regular_value": 2225.02,
       "master_estimate": 2448.59,
@@ -1465,9 +1445,9 @@
       "category": "main",
       "name": "SM - Unbroken Bonds",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2019-05-03",
+      "release_order": 140,
       "set_type": "Expansion",
       "regular_value": 4242.67,
       "master_estimate": 4771.47,
@@ -1485,9 +1465,9 @@
       "category": "main",
       "name": "SM - Unified Minds",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2019-08-02",
+      "release_order": 141,
       "set_type": "Expansion",
       "regular_value": 4830.64,
       "master_estimate": 5215.25,
@@ -1504,10 +1484,10 @@
       "id": 1863,
       "category": "main",
       "name": "SM Base Set",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "Base",
+      "series": "Base",
+      "release_date": "1999-01-09",
+      "release_order": 1,
       "set_type": "Expansion",
       "regular_value": 622.22,
       "master_estimate": 701.37,
@@ -1885,9 +1865,9 @@
       "category": "main",
       "name": "SWSH01: Sword & Shield Base Set",
       "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sword & Shield",
+      "release_date": "2020-02-07",
+      "release_order": 147,
       "set_type": "Expansion",
       "regular_value": 534.81,
       "master_estimate": 641.66,
@@ -1905,9 +1885,9 @@
       "category": "main",
       "name": "SWSH02: Rebel Clash",
       "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sword & Shield",
+      "release_date": "2020-05-01",
+      "release_order": 148,
       "set_type": "Expansion",
       "regular_value": 502.41,
       "master_estimate": 635.75,
@@ -1925,9 +1905,9 @@
       "category": "main",
       "name": "SWSH03: Darkness Ablaze",
       "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sword & Shield",
+      "release_date": "2020-08-14",
+      "release_order": 149,
       "set_type": "Expansion",
       "regular_value": 248.32,
       "master_estimate": 317.87,
@@ -1945,9 +1925,9 @@
       "category": "main",
       "name": "SWSH04: Vivid Voltage",
       "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sword & Shield",
+      "release_date": "2020-11-13",
+      "release_order": 152,
       "set_type": "Expansion",
       "regular_value": 487.45,
       "master_estimate": 547.77,
@@ -2141,66 +2121,6 @@
       "change_365d": 44.62
     },
     {
-      "id": 3179,
-      "category": "main",
-      "name": "Trick or Trade BOOster Bundle",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 8.97,
-      "master_estimate": 8.97,
-      "card_count": 30,
-      "priced_count": 30,
-      "coverage": 1.0,
-      "change_7d": -2.82,
-      "change_30d": -1.1,
-      "change_90d": 9.79,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 88.45
-    },
-    {
-      "id": 23266,
-      "category": "main",
-      "name": "Trick or Trade BOOster Bundle 2023",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 6.61,
-      "master_estimate": 6.94,
-      "card_count": 30,
-      "priced_count": 30,
-      "coverage": 1.0,
-      "change_7d": 2.48,
-      "change_30d": 9.8,
-      "change_90d": 7.13,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 67.77
-    },
-    {
-      "id": 23561,
-      "category": "main",
-      "name": "Trick or Trade BOOster Bundle 2024",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 10.92,
-      "master_estimate": 10.92,
-      "card_count": 30,
-      "priced_count": 30,
-      "coverage": 1.0,
-      "change_7d": -0.46,
-      "change_30d": -6.91,
-      "change_90d": -8.31,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": -3.53
-    },
-    {
       "id": 1381,
       "category": "main",
       "name": "Triumphant",
@@ -2265,9 +2185,9 @@
       "category": "main",
       "name": "XY - Ancient Origins",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2015-08-12",
+      "release_order": 112,
       "set_type": "Expansion",
       "regular_value": 3235.44,
       "master_estimate": 3449.41,
@@ -2285,9 +2205,9 @@
       "category": "main",
       "name": "XY - BREAKpoint",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2016-02-03",
+      "release_order": 115,
       "set_type": "Expansion",
       "regular_value": 1080.02,
       "master_estimate": 1343.59,
@@ -2305,9 +2225,9 @@
       "category": "main",
       "name": "XY - BREAKthrough",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2015-11-04",
+      "release_order": 113,
       "set_type": "Expansion",
       "regular_value": 1456.56,
       "master_estimate": 1828.76,
@@ -2325,9 +2245,9 @@
       "category": "main",
       "name": "XY - Evolutions",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2016-11-02",
+      "release_order": 122,
       "set_type": "Expansion",
       "regular_value": 795.6,
       "master_estimate": 1094.81,
@@ -2345,9 +2265,9 @@
       "category": "main",
       "name": "XY - Fates Collide",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2016-05-02",
+      "release_order": 119,
       "set_type": "Expansion",
       "regular_value": 871.46,
       "master_estimate": 1070.45,
@@ -2365,9 +2285,9 @@
       "category": "main",
       "name": "XY - Flashfire",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2014-05-07",
+      "release_order": 101,
       "set_type": "Expansion",
       "regular_value": 1865.84,
       "master_estimate": 2019.03,
@@ -2385,9 +2305,9 @@
       "category": "main",
       "name": "XY - Furious Fists",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2014-08-13",
+      "release_order": 103,
       "set_type": "Expansion",
       "regular_value": 906.47,
       "master_estimate": 1175.93,
@@ -2405,9 +2325,9 @@
       "category": "main",
       "name": "XY - Phantom Forces",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2014-11-05",
+      "release_order": 106,
       "set_type": "Expansion",
       "regular_value": 2952.5,
       "master_estimate": 3134.26,
@@ -2425,9 +2345,9 @@
       "category": "main",
       "name": "XY - Primal Clash",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2015-02-04",
+      "release_order": 107,
       "set_type": "Expansion",
       "regular_value": 2045.53,
       "master_estimate": 2396.98,
@@ -2445,9 +2365,9 @@
       "category": "main",
       "name": "XY - Roaring Skies",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2015-05-06",
+      "release_order": 111,
       "set_type": "Expansion",
       "regular_value": 1995.21,
       "master_estimate": 2226.1,
@@ -2465,9 +2385,9 @@
       "category": "main",
       "name": "XY - Steam Siege",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2016-08-03",
+      "release_order": 120,
       "set_type": "Expansion",
       "regular_value": 435.06,
       "master_estimate": 524.0,
@@ -2484,10 +2404,10 @@
       "id": 1387,
       "category": "main",
       "name": "XY Base Set",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "Base",
+      "series": "Base",
+      "release_date": "1999-01-09",
+      "release_order": 1,
       "set_type": "Expansion",
       "regular_value": 863.89,
       "master_estimate": 1125.32,
@@ -2627,9 +2547,9 @@
       "category": "special",
       "name": "Champion's Path",
       "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sword & Shield",
+      "release_date": "2020-09-25",
+      "release_order": 151,
       "set_type": "Special set / subset",
       "regular_value": 458.22,
       "master_estimate": 473.12,
@@ -2646,10 +2566,10 @@
       "id": 2409,
       "category": "special",
       "name": "Detective Pikachu",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-03-29",
+      "release_order": 139,
       "set_type": "Special set / subset",
       "regular_value": 74.58,
       "master_estimate": 74.58,
@@ -2666,10 +2586,10 @@
       "id": 1525,
       "category": "special",
       "name": "Double Crisis",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2015-03-25",
+      "release_order": 108,
       "set_type": "Special set / subset",
       "regular_value": 1222.04,
       "master_estimate": 1522.01,
@@ -2707,9 +2627,9 @@
       "category": "special",
       "name": "Dragon Majesty",
       "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sun & Moon",
+      "release_date": "2018-09-07",
+      "release_order": 135,
       "set_type": "Special set / subset",
       "regular_value": 730.94,
       "master_estimate": 977.15,
@@ -2726,10 +2646,10 @@
       "id": 1426,
       "category": "special",
       "name": "Dragon Vault",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2012-10-05",
+      "release_order": 88,
       "set_type": "Special set / subset",
       "regular_value": 334.96,
       "master_estimate": 334.96,
@@ -2826,9 +2746,9 @@
       "category": "special",
       "name": "Generations",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2016-02-22",
+      "release_order": 116,
       "set_type": "Special set / subset",
       "regular_value": 612.79,
       "master_estimate": 953.37,
@@ -2846,9 +2766,9 @@
       "category": "special",
       "name": "Generations: Radiant Collection",
       "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "XY",
+      "release_date": "2016-02-22",
+      "release_order": 116,
       "set_type": "Special set / subset",
       "regular_value": 1209.54,
       "master_estimate": 1209.54,
@@ -2885,10 +2805,10 @@
       "id": 2480,
       "category": "special",
       "name": "Hidden Fates",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-08-23",
+      "release_order": 142,
       "set_type": "Special set / subset",
       "regular_value": 253.39,
       "master_estimate": 326.87,
@@ -2905,10 +2825,10 @@
       "id": 2594,
       "category": "special",
       "name": "Hidden Fates: Shiny Vault",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-08-23",
+      "release_order": 143,
       "set_type": "Special set / subset",
       "regular_value": 3468.74,
       "master_estimate": 3468.74,
@@ -2922,13 +2842,33 @@
       "change_365d": 43.08
     },
     {
+      "id": 1522,
+      "category": "special",
+      "name": "Kalos Starter Set",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2013-11-08",
+      "release_order": 96,
+      "set_type": "Special set / subset",
+      "regular_value": 138.06,
+      "master_estimate": 174.53,
+      "card_count": 39,
+      "priced_count": 39,
+      "coverage": 1.0,
+      "change_7d": -1.03,
+      "change_30d": 3.28,
+      "change_90d": 28.06,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 56.05
+    },
+    {
       "id": 1465,
       "category": "special",
       "name": "Legendary Treasures: Radiant Collection",
       "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Black & White",
+      "release_date": "2013-11-06",
+      "release_order": 94,
       "set_type": "Special set / subset",
       "regular_value": 1065.72,
       "master_estimate": 1065.72,
@@ -3205,9 +3145,9 @@
       "category": "special",
       "name": "Shining Fates: Shiny Vault",
       "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "series": "Sword & Shield",
+      "release_date": "2021-02-19",
+      "release_order": 154,
       "set_type": "Special set / subset",
       "regular_value": 603.39,
       "master_estimate": 603.39,
@@ -3421,6 +3361,66 @@
       "change_365d": 96.39
     },
     {
+      "id": 3179,
+      "category": "special",
+      "name": "Trick or Trade BOOster Bundle",
+      "era": "Other / Special Sets",
+      "series": null,
+      "release_date": null,
+      "release_order": null,
+      "set_type": "Special set / subset",
+      "regular_value": 8.97,
+      "master_estimate": 8.97,
+      "card_count": 30,
+      "priced_count": 30,
+      "coverage": 1.0,
+      "change_7d": -2.82,
+      "change_30d": -1.1,
+      "change_90d": 9.79,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 88.45
+    },
+    {
+      "id": 23266,
+      "category": "special",
+      "name": "Trick or Trade BOOster Bundle 2023",
+      "era": "Other / Special Sets",
+      "series": null,
+      "release_date": null,
+      "release_order": null,
+      "set_type": "Special set / subset",
+      "regular_value": 6.61,
+      "master_estimate": 6.94,
+      "card_count": 30,
+      "priced_count": 30,
+      "coverage": 1.0,
+      "change_7d": 2.48,
+      "change_30d": 9.8,
+      "change_90d": 7.13,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 67.77
+    },
+    {
+      "id": 23561,
+      "category": "special",
+      "name": "Trick or Trade BOOster Bundle 2024",
+      "era": "Other / Special Sets",
+      "series": null,
+      "release_date": null,
+      "release_order": null,
+      "set_type": "Special set / subset",
+      "regular_value": 10.92,
+      "master_estimate": 10.92,
+      "card_count": 30,
+      "priced_count": 30,
+      "coverage": 1.0,
+      "change_7d": -0.46,
+      "change_30d": -6.91,
+      "change_90d": -8.31,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": -3.53
+    },
+    {
       "id": 1533,
       "category": "special",
       "name": "XY Trainer Kit: Bisharp & Wigglytuff",
@@ -3541,6 +3541,46 @@
       "change_90d": 20.41,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 16.07
+    },
+    {
+      "id": 1863,
+      "category": "main",
+      "name": "SM Base Set",
+      "era": "Base",
+      "series": "Base",
+      "release_date": "1999-01-09",
+      "release_order": 1,
+      "set_type": "Expansion",
+      "regular_value": 622.22,
+      "master_estimate": 701.37,
+      "card_count": 162,
+      "priced_count": 162,
+      "coverage": 1.0,
+      "change_7d": -0.02,
+      "change_30d": -3.35,
+      "change_90d": -5.11,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 23.63
+    },
+    {
+      "id": 1387,
+      "category": "main",
+      "name": "XY Base Set",
+      "era": "Base",
+      "series": "Base",
+      "release_date": "1999-01-09",
+      "release_order": 1,
+      "set_type": "Expansion",
+      "regular_value": 863.89,
+      "master_estimate": 1125.32,
+      "card_count": 146,
+      "priced_count": 146,
+      "coverage": 1.0,
+      "change_7d": 0.19,
+      "change_30d": 0.53,
+      "change_90d": 8.56,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 45.62
     },
     {
       "id": 635,
@@ -3823,6 +3863,126 @@
       "change_365d": 144.86
     },
     {
+      "id": 1393,
+      "category": "main",
+      "name": "EX Ruby and Sapphire",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2003-07-01",
+      "release_order": 22,
+      "set_type": "Expansion",
+      "regular_value": 2750.94,
+      "master_estimate": 5514.05,
+      "card_count": 107,
+      "priced_count": 107,
+      "coverage": 1.0,
+      "change_7d": 0.67,
+      "change_30d": 10.25,
+      "change_90d": 56.37,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 122.7
+    },
+    {
+      "id": 1392,
+      "category": "main",
+      "name": "EX Sandstorm",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2003-09-18",
+      "release_order": 23,
+      "set_type": "Expansion",
+      "regular_value": 3047.64,
+      "master_estimate": 6805.95,
+      "card_count": 100,
+      "priced_count": 100,
+      "coverage": 1.0,
+      "change_7d": 0.22,
+      "change_30d": 5.13,
+      "change_90d": 30.66,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 116.04
+    },
+    {
+      "id": 1376,
+      "category": "main",
+      "name": "EX Dragon",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2003-11-24",
+      "release_order": 25,
+      "set_type": "Expansion",
+      "regular_value": 5546.1,
+      "master_estimate": 8171.02,
+      "card_count": 99,
+      "priced_count": 99,
+      "coverage": 1.0,
+      "change_7d": 0.57,
+      "change_30d": 2.63,
+      "change_90d": 33.11,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 59.12
+    },
+    {
+      "id": 1377,
+      "category": "main",
+      "name": "EX Team Magma vs Team Aqua",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2004-03-01",
+      "release_order": 26,
+      "set_type": "Expansion",
+      "regular_value": 6089.33,
+      "master_estimate": 9662.69,
+      "card_count": 97,
+      "priced_count": 97,
+      "coverage": 1.0,
+      "change_7d": 0.78,
+      "change_30d": 23.34,
+      "change_90d": 72.92,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 172.92
+    },
+    {
+      "id": 1416,
+      "category": "main",
+      "name": "EX Hidden Legends",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2004-06-01",
+      "release_order": 27,
+      "set_type": "Expansion",
+      "regular_value": 3374.66,
+      "master_estimate": 7136.44,
+      "card_count": 102,
+      "priced_count": 102,
+      "coverage": 1.0,
+      "change_7d": 0.02,
+      "change_30d": 2.24,
+      "change_90d": 17.42,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 77.21
+    },
+    {
+      "id": 1419,
+      "category": "main",
+      "name": "EX FireRed & LeafGreen",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2004-09-01",
+      "release_order": 31,
+      "set_type": "Expansion",
+      "regular_value": 7863.33,
+      "master_estimate": 16009.28,
+      "card_count": 116,
+      "priced_count": 116,
+      "coverage": 1.0,
+      "change_7d": 1.64,
+      "change_30d": 34.72,
+      "change_90d": 63.22,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 82.39
+    },
+    {
       "id": 1422,
       "category": "special",
       "name": "POP Series 1",
@@ -3841,6 +4001,66 @@
       "change_90d": 32.65,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 309.08
+    },
+    {
+      "id": 1428,
+      "category": "main",
+      "name": "EX Team Rocket Returns",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2004-11-01",
+      "release_order": 33,
+      "set_type": "Expansion",
+      "regular_value": 12092.94,
+      "master_estimate": 26142.0,
+      "card_count": 108,
+      "priced_count": 104,
+      "coverage": 0.963,
+      "change_7d": 0.93,
+      "change_30d": 32.97,
+      "change_90d": 56.73,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": -43.0
+    },
+    {
+      "id": 1404,
+      "category": "main",
+      "name": "EX Deoxys",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2005-02-01",
+      "release_order": 34,
+      "set_type": "Expansion",
+      "regular_value": 7898.52,
+      "master_estimate": 16518.04,
+      "card_count": 107,
+      "priced_count": 105,
+      "coverage": 0.9813,
+      "change_7d": -2.79,
+      "change_30d": -0.69,
+      "change_90d": 7.22,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 59.82
+    },
+    {
+      "id": 1410,
+      "category": "main",
+      "name": "EX Emerald",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2005-05-09",
+      "release_order": 35,
+      "set_type": "Expansion",
+      "regular_value": 4077.48,
+      "master_estimate": 13476.58,
+      "card_count": 106,
+      "priced_count": 106,
+      "coverage": 1.0,
+      "change_7d": -1.0,
+      "change_30d": 15.7,
+      "change_90d": 0.14,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 65.64
     },
     {
       "id": 1447,
@@ -3863,6 +4083,66 @@
       "change_365d": 181.46
     },
     {
+      "id": 1398,
+      "category": "main",
+      "name": "EX Unseen Forces",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2005-08-22",
+      "release_order": 38,
+      "set_type": "Expansion",
+      "regular_value": 13331.77,
+      "master_estimate": 20297.75,
+      "card_count": 145,
+      "priced_count": 144,
+      "coverage": 0.9931,
+      "change_7d": -0.26,
+      "change_30d": -10.2,
+      "change_90d": 6.66,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 98.76
+    },
+    {
+      "id": 1429,
+      "category": "main",
+      "name": "EX Delta Species",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2005-10-31",
+      "release_order": 39,
+      "set_type": "Expansion",
+      "regular_value": 17634.84,
+      "master_estimate": 30559.96,
+      "card_count": 112,
+      "priced_count": 112,
+      "coverage": 1.0,
+      "change_7d": 0.08,
+      "change_30d": 13.55,
+      "change_90d": 84.4,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 185.13
+    },
+    {
+      "id": 1378,
+      "category": "main",
+      "name": "EX Legend Maker",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2006-02-13",
+      "release_order": 40,
+      "set_type": "Expansion",
+      "regular_value": 4484.15,
+      "master_estimate": 8720.75,
+      "card_count": 93,
+      "priced_count": 90,
+      "coverage": 0.9677,
+      "change_7d": -5.24,
+      "change_30d": 82.23,
+      "change_90d": 28.21,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 49.57
+    },
+    {
       "id": 1442,
       "category": "special",
       "name": "POP Series 3",
@@ -3883,6 +4163,26 @@
       "change_365d": 87.69
     },
     {
+      "id": 1379,
+      "category": "main",
+      "name": "EX Holon Phantoms",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2006-05-03",
+      "release_order": 44,
+      "set_type": "Expansion",
+      "regular_value": 16675.89,
+      "master_estimate": 26312.35,
+      "card_count": 110,
+      "priced_count": 109,
+      "coverage": 0.9909,
+      "change_7d": -23.79,
+      "change_30d": 35.11,
+      "change_90d": 75.21,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 235.39
+    },
+    {
       "id": 1452,
       "category": "special",
       "name": "POP Series 4",
@@ -3901,6 +4201,66 @@
       "change_90d": 26.96,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 35.62
+    },
+    {
+      "id": 1395,
+      "category": "main",
+      "name": "EX Crystal Guardians",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2006-08-30",
+      "release_order": 46,
+      "set_type": "Expansion",
+      "regular_value": 4891.3,
+      "master_estimate": 10616.05,
+      "card_count": 100,
+      "priced_count": 99,
+      "coverage": 0.99,
+      "change_7d": 0.15,
+      "change_30d": 4.71,
+      "change_90d": -10.78,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 52.52
+    },
+    {
+      "id": 1411,
+      "category": "main",
+      "name": "EX Dragon Frontiers",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2006-11-08",
+      "release_order": 47,
+      "set_type": "Expansion",
+      "regular_value": 43673.23,
+      "master_estimate": 48709.86,
+      "card_count": 99,
+      "priced_count": 98,
+      "coverage": 0.9899,
+      "change_7d": 31.34,
+      "change_30d": -0.25,
+      "change_90d": 866.46,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 678.11
+    },
+    {
+      "id": 1383,
+      "category": "main",
+      "name": "EX Power Keepers",
+      "era": "EX",
+      "series": "EX",
+      "release_date": "2007-02-17",
+      "release_order": 48,
+      "set_type": "Expansion",
+      "regular_value": 7566.13,
+      "master_estimate": 10745.23,
+      "card_count": 107,
+      "priced_count": 107,
+      "coverage": 1.0,
+      "change_7d": -0.01,
+      "change_30d": 0.79,
+      "change_90d": 74.37,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 54.49
     },
     {
       "id": 1439,
@@ -4461,6 +4821,886 @@
       "change_90d": 66.33,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 35.99
+    },
+    {
+      "id": 1426,
+      "category": "special",
+      "name": "Dragon Vault",
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2012-10-05",
+      "release_order": 88,
+      "set_type": "Special set / subset",
+      "regular_value": 334.96,
+      "master_estimate": 334.96,
+      "card_count": 19,
+      "priced_count": 19,
+      "coverage": 1.0,
+      "change_7d": 0.37,
+      "change_30d": 3.42,
+      "change_90d": 28.51,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 110.14
+    },
+    {
+      "id": 1408,
+      "category": "main",
+      "name": "Boundaries Crossed",
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2012-11-07",
+      "release_order": 89,
+      "set_type": "Expansion",
+      "regular_value": 3689.88,
+      "master_estimate": 4924.45,
+      "card_count": 152,
+      "priced_count": 152,
+      "coverage": 1.0,
+      "change_7d": 0.7,
+      "change_30d": 1.92,
+      "change_90d": 10.6,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 34.25
+    },
+    {
+      "id": 1413,
+      "category": "main",
+      "name": "Plasma Storm",
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2013-02-06",
+      "release_order": 90,
+      "set_type": "Expansion",
+      "regular_value": 6097.52,
+      "master_estimate": 6819.34,
+      "card_count": 135,
+      "priced_count": 135,
+      "coverage": 1.0,
+      "change_7d": 0.12,
+      "change_30d": 5.32,
+      "change_90d": 90.58,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 135.37
+    },
+    {
+      "id": 1382,
+      "category": "main",
+      "name": "Plasma Freeze",
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2013-05-08",
+      "release_order": 91,
+      "set_type": "Expansion",
+      "regular_value": 5791.8,
+      "master_estimate": 7017.06,
+      "card_count": 121,
+      "priced_count": 120,
+      "coverage": 0.9917,
+      "change_7d": -1.58,
+      "change_30d": -0.01,
+      "change_90d": 21.04,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 72.11
+    },
+    {
+      "id": 1370,
+      "category": "main",
+      "name": "Plasma Blast",
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2013-08-14",
+      "release_order": 92,
+      "set_type": "Expansion",
+      "regular_value": 2657.45,
+      "master_estimate": 2898.21,
+      "card_count": 105,
+      "priced_count": 105,
+      "coverage": 1.0,
+      "change_7d": 0.31,
+      "change_30d": 2.09,
+      "change_90d": 11.26,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 30.51
+    },
+    {
+      "id": 1409,
+      "category": "main",
+      "name": "Legendary Treasures",
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2013-11-06",
+      "release_order": 94,
+      "set_type": "Expansion",
+      "regular_value": 1553.66,
+      "master_estimate": 2923.72,
+      "card_count": 113,
+      "priced_count": 113,
+      "coverage": 1.0,
+      "change_7d": 0.35,
+      "change_30d": 1.47,
+      "change_90d": 20.81,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 75.81
+    },
+    {
+      "id": 1465,
+      "category": "special",
+      "name": "Legendary Treasures: Radiant Collection",
+      "era": "Black & White",
+      "series": "Black & White",
+      "release_date": "2013-11-06",
+      "release_order": 94,
+      "set_type": "Special set / subset",
+      "regular_value": 1065.72,
+      "master_estimate": 1065.72,
+      "card_count": 25,
+      "priced_count": 25,
+      "coverage": 1.0,
+      "change_7d": 0.76,
+      "change_30d": 5.27,
+      "change_90d": 18.37,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 72.05
+    },
+    {
+      "id": 1522,
+      "category": "special",
+      "name": "Kalos Starter Set",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2013-11-08",
+      "release_order": 96,
+      "set_type": "Special set / subset",
+      "regular_value": 138.06,
+      "master_estimate": 174.53,
+      "card_count": 39,
+      "priced_count": 39,
+      "coverage": 1.0,
+      "change_7d": -1.03,
+      "change_30d": 3.28,
+      "change_90d": 28.06,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 56.05
+    },
+    {
+      "id": 1464,
+      "category": "main",
+      "name": "XY - Flashfire",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2014-05-07",
+      "release_order": 101,
+      "set_type": "Expansion",
+      "regular_value": 1865.84,
+      "master_estimate": 2019.03,
+      "card_count": 109,
+      "priced_count": 109,
+      "coverage": 1.0,
+      "change_7d": 1.75,
+      "change_30d": 1.06,
+      "change_90d": -33.61,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 2.3
+    },
+    {
+      "id": 1481,
+      "category": "main",
+      "name": "XY - Furious Fists",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2014-08-13",
+      "release_order": 103,
+      "set_type": "Expansion",
+      "regular_value": 906.47,
+      "master_estimate": 1175.93,
+      "card_count": 112,
+      "priced_count": 112,
+      "coverage": 1.0,
+      "change_7d": 1.04,
+      "change_30d": 1.98,
+      "change_90d": 1.79,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 8.3
+    },
+    {
+      "id": 1494,
+      "category": "main",
+      "name": "XY - Phantom Forces",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2014-11-05",
+      "release_order": 106,
+      "set_type": "Expansion",
+      "regular_value": 2952.5,
+      "master_estimate": 3134.26,
+      "card_count": 122,
+      "priced_count": 122,
+      "coverage": 1.0,
+      "change_7d": 0.01,
+      "change_30d": 1.66,
+      "change_90d": 2.28,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 5.19
+    },
+    {
+      "id": 1509,
+      "category": "main",
+      "name": "XY - Primal Clash",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2015-02-04",
+      "release_order": 107,
+      "set_type": "Expansion",
+      "regular_value": 2045.53,
+      "master_estimate": 2396.98,
+      "card_count": 164,
+      "priced_count": 164,
+      "coverage": 1.0,
+      "change_7d": 0.35,
+      "change_30d": 0.85,
+      "change_90d": 4.85,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 46.11
+    },
+    {
+      "id": 1525,
+      "category": "special",
+      "name": "Double Crisis",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2015-03-25",
+      "release_order": 108,
+      "set_type": "Special set / subset",
+      "regular_value": 1222.04,
+      "master_estimate": 1522.01,
+      "card_count": 34,
+      "priced_count": 34,
+      "coverage": 1.0,
+      "change_7d": -1.1,
+      "change_30d": 4.05,
+      "change_90d": 12.8,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 16.12
+    },
+    {
+      "id": 1534,
+      "category": "main",
+      "name": "XY - Roaring Skies",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2015-05-06",
+      "release_order": 111,
+      "set_type": "Expansion",
+      "regular_value": 1995.21,
+      "master_estimate": 2226.1,
+      "card_count": 108,
+      "priced_count": 108,
+      "coverage": 1.0,
+      "change_7d": 2.63,
+      "change_30d": 7.32,
+      "change_90d": 18.36,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 73.63
+    },
+    {
+      "id": 1576,
+      "category": "main",
+      "name": "XY - Ancient Origins",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2015-08-12",
+      "release_order": 112,
+      "set_type": "Expansion",
+      "regular_value": 3235.44,
+      "master_estimate": 3449.41,
+      "card_count": 98,
+      "priced_count": 98,
+      "coverage": 1.0,
+      "change_7d": 0.64,
+      "change_30d": 0.81,
+      "change_90d": 6.64,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 30.81
+    },
+    {
+      "id": 1661,
+      "category": "main",
+      "name": "XY - BREAKthrough",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2015-11-04",
+      "release_order": 113,
+      "set_type": "Expansion",
+      "regular_value": 1456.56,
+      "master_estimate": 1828.76,
+      "card_count": 164,
+      "priced_count": 164,
+      "coverage": 1.0,
+      "change_7d": 0.9,
+      "change_30d": 1.34,
+      "change_90d": 7.13,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 20.14
+    },
+    {
+      "id": 1701,
+      "category": "main",
+      "name": "XY - BREAKpoint",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2016-02-03",
+      "release_order": 115,
+      "set_type": "Expansion",
+      "regular_value": 1080.02,
+      "master_estimate": 1343.59,
+      "card_count": 121,
+      "priced_count": 121,
+      "coverage": 1.0,
+      "change_7d": 0.93,
+      "change_30d": 1.76,
+      "change_90d": 7.21,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 18.4
+    },
+    {
+      "id": 1728,
+      "category": "special",
+      "name": "Generations",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2016-02-22",
+      "release_order": 116,
+      "set_type": "Special set / subset",
+      "regular_value": 612.79,
+      "master_estimate": 953.37,
+      "card_count": 83,
+      "priced_count": 83,
+      "coverage": 1.0,
+      "change_7d": 0.45,
+      "change_30d": 3.93,
+      "change_90d": 6.19,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 31.53
+    },
+    {
+      "id": 1729,
+      "category": "special",
+      "name": "Generations: Radiant Collection",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2016-02-22",
+      "release_order": 116,
+      "set_type": "Special set / subset",
+      "regular_value": 1209.54,
+      "master_estimate": 1209.54,
+      "card_count": 32,
+      "priced_count": 32,
+      "coverage": 1.0,
+      "change_7d": -0.77,
+      "change_30d": -2.61,
+      "change_90d": -6.63,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 67.03
+    },
+    {
+      "id": 1780,
+      "category": "main",
+      "name": "XY - Fates Collide",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2016-05-02",
+      "release_order": 119,
+      "set_type": "Expansion",
+      "regular_value": 871.46,
+      "master_estimate": 1070.45,
+      "card_count": 125,
+      "priced_count": 125,
+      "coverage": 1.0,
+      "change_7d": 0.88,
+      "change_30d": 1.39,
+      "change_90d": 1.02,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 22.08
+    },
+    {
+      "id": 1815,
+      "category": "main",
+      "name": "XY - Steam Siege",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2016-08-03",
+      "release_order": 120,
+      "set_type": "Expansion",
+      "regular_value": 435.06,
+      "master_estimate": 524.0,
+      "card_count": 114,
+      "priced_count": 114,
+      "coverage": 1.0,
+      "change_7d": 0.21,
+      "change_30d": 0.12,
+      "change_90d": 0.36,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 14.8
+    },
+    {
+      "id": 1842,
+      "category": "main",
+      "name": "XY - Evolutions",
+      "era": "XY",
+      "series": "XY",
+      "release_date": "2016-11-02",
+      "release_order": 122,
+      "set_type": "Expansion",
+      "regular_value": 795.6,
+      "master_estimate": 1094.81,
+      "card_count": 112,
+      "priced_count": 112,
+      "coverage": 1.0,
+      "change_7d": 1.38,
+      "change_30d": -0.51,
+      "change_90d": -2.01,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 15.4
+    },
+    {
+      "id": 1919,
+      "category": "main",
+      "name": "SM - Guardians Rising",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2017-05-05",
+      "release_order": 127,
+      "set_type": "Expansion",
+      "regular_value": 1083.74,
+      "master_estimate": 1214.21,
+      "card_count": 167,
+      "priced_count": 167,
+      "coverage": 1.0,
+      "change_7d": 0.25,
+      "change_30d": 1.2,
+      "change_90d": 4.71,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 39.12
+    },
+    {
+      "id": 1957,
+      "category": "main",
+      "name": "SM - Burning Shadows",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2017-08-04",
+      "release_order": 129,
+      "set_type": "Expansion",
+      "regular_value": 1884.5,
+      "master_estimate": 1965.21,
+      "card_count": 168,
+      "priced_count": 168,
+      "coverage": 1.0,
+      "change_7d": 0.25,
+      "change_30d": 1.74,
+      "change_90d": 8.55,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 44.76
+    },
+    {
+      "id": 2054,
+      "category": "main",
+      "name": "Shining Legends",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2017-10-06",
+      "release_order": 130,
+      "set_type": "Expansion",
+      "regular_value": 1568.09,
+      "master_estimate": 1642.31,
+      "card_count": 78,
+      "priced_count": 78,
+      "coverage": 1.0,
+      "change_7d": 0.24,
+      "change_30d": -0.55,
+      "change_90d": 1.74,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 58.47
+    },
+    {
+      "id": 2071,
+      "category": "main",
+      "name": "SM - Crimson Invasion",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2017-11-03",
+      "release_order": 131,
+      "set_type": "Expansion",
+      "regular_value": 509.64,
+      "master_estimate": 634.57,
+      "card_count": 123,
+      "priced_count": 123,
+      "coverage": 1.0,
+      "change_7d": 0.14,
+      "change_30d": -0.73,
+      "change_90d": 0.22,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 39.74
+    },
+    {
+      "id": 2178,
+      "category": "main",
+      "name": "SM - Ultra Prism",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2018-02-02",
+      "release_order": 132,
+      "set_type": "Expansion",
+      "regular_value": 2225.02,
+      "master_estimate": 2448.59,
+      "card_count": 172,
+      "priced_count": 172,
+      "coverage": 1.0,
+      "change_7d": -0.09,
+      "change_30d": -2.3,
+      "change_90d": 1.84,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 13.85
+    },
+    {
+      "id": 2209,
+      "category": "main",
+      "name": "SM - Forbidden Light",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2018-05-04",
+      "release_order": 133,
+      "set_type": "Expansion",
+      "regular_value": 1419.18,
+      "master_estimate": 1676.98,
+      "card_count": 146,
+      "priced_count": 146,
+      "coverage": 1.0,
+      "change_7d": 0.31,
+      "change_30d": 0.86,
+      "change_90d": 9.16,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 27.63
+    },
+    {
+      "id": 2278,
+      "category": "main",
+      "name": "SM - Celestial Storm",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2018-08-03",
+      "release_order": 134,
+      "set_type": "Expansion",
+      "regular_value": 2169.37,
+      "master_estimate": 2470.6,
+      "card_count": 183,
+      "priced_count": 183,
+      "coverage": 1.0,
+      "change_7d": 0.07,
+      "change_30d": 2.89,
+      "change_90d": 13.79,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 46.24
+    },
+    {
+      "id": 2295,
+      "category": "special",
+      "name": "Dragon Majesty",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2018-09-07",
+      "release_order": 135,
+      "set_type": "Special set / subset",
+      "regular_value": 730.94,
+      "master_estimate": 977.15,
+      "card_count": 75,
+      "priced_count": 75,
+      "coverage": 1.0,
+      "change_7d": -0.32,
+      "change_30d": 0.63,
+      "change_90d": 2.84,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 18.57
+    },
+    {
+      "id": 2328,
+      "category": "main",
+      "name": "SM - Lost Thunder",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2018-11-02",
+      "release_order": 137,
+      "set_type": "Expansion",
+      "regular_value": 3076.78,
+      "master_estimate": 3610.6,
+      "card_count": 233,
+      "priced_count": 233,
+      "coverage": 1.0,
+      "change_7d": 1.79,
+      "change_30d": 3.24,
+      "change_90d": 15.88,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 63.23
+    },
+    {
+      "id": 2377,
+      "category": "main",
+      "name": "SM - Team Up",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-01-31",
+      "release_order": 138,
+      "set_type": "Expansion",
+      "regular_value": 13390.29,
+      "master_estimate": 13870.31,
+      "card_count": 194,
+      "priced_count": 194,
+      "coverage": 1.0,
+      "change_7d": 0.1,
+      "change_30d": 3.89,
+      "change_90d": 16.85,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 66.05
+    },
+    {
+      "id": 2409,
+      "category": "special",
+      "name": "Detective Pikachu",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-03-29",
+      "release_order": 139,
+      "set_type": "Special set / subset",
+      "regular_value": 74.58,
+      "master_estimate": 74.58,
+      "card_count": 18,
+      "priced_count": 18,
+      "coverage": 1.0,
+      "change_7d": 1.97,
+      "change_30d": -2.5,
+      "change_90d": -8.4,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 81.64
+    },
+    {
+      "id": 2420,
+      "category": "main",
+      "name": "SM - Unbroken Bonds",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-05-03",
+      "release_order": 140,
+      "set_type": "Expansion",
+      "regular_value": 4242.67,
+      "master_estimate": 4771.47,
+      "card_count": 234,
+      "priced_count": 234,
+      "coverage": 1.0,
+      "change_7d": 0.38,
+      "change_30d": 1.8,
+      "change_90d": 6.6,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 30.36
+    },
+    {
+      "id": 2464,
+      "category": "main",
+      "name": "SM - Unified Minds",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-08-02",
+      "release_order": 141,
+      "set_type": "Expansion",
+      "regular_value": 4830.64,
+      "master_estimate": 5215.25,
+      "card_count": 251,
+      "priced_count": 251,
+      "coverage": 1.0,
+      "change_7d": 0.66,
+      "change_30d": 2.66,
+      "change_90d": 9.36,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 40.71
+    },
+    {
+      "id": 2480,
+      "category": "special",
+      "name": "Hidden Fates",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-08-23",
+      "release_order": 142,
+      "set_type": "Special set / subset",
+      "regular_value": 253.39,
+      "master_estimate": 326.87,
+      "card_count": 69,
+      "priced_count": 69,
+      "coverage": 1.0,
+      "change_7d": 2.87,
+      "change_30d": -9.35,
+      "change_90d": -12.55,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 37.24
+    },
+    {
+      "id": 2594,
+      "category": "special",
+      "name": "Hidden Fates: Shiny Vault",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-08-23",
+      "release_order": 143,
+      "set_type": "Special set / subset",
+      "regular_value": 3468.74,
+      "master_estimate": 3468.74,
+      "card_count": 94,
+      "priced_count": 94,
+      "coverage": 1.0,
+      "change_7d": -0.16,
+      "change_30d": -0.15,
+      "change_90d": 1.15,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 43.08
+    },
+    {
+      "id": 2534,
+      "category": "main",
+      "name": "SM - Cosmic Eclipse",
+      "era": "Sun & Moon",
+      "series": "Sun & Moon",
+      "release_date": "2019-11-01",
+      "release_order": 145,
+      "set_type": "Expansion",
+      "regular_value": 6531.11,
+      "master_estimate": 6953.91,
+      "card_count": 270,
+      "priced_count": 270,
+      "coverage": 1.0,
+      "change_7d": 0.39,
+      "change_30d": -0.78,
+      "change_90d": 0.71,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 25.04
+    },
+    {
+      "id": 2585,
+      "category": "main",
+      "name": "SWSH01: Sword & Shield Base Set",
+      "era": "Sword & Shield",
+      "series": "Sword & Shield",
+      "release_date": "2020-02-07",
+      "release_order": 147,
+      "set_type": "Expansion",
+      "regular_value": 534.81,
+      "master_estimate": 641.66,
+      "card_count": 214,
+      "priced_count": 214,
+      "coverage": 1.0,
+      "change_7d": 0.85,
+      "change_30d": 0.18,
+      "change_90d": -1.0,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 28.34
+    },
+    {
+      "id": 2626,
+      "category": "main",
+      "name": "SWSH02: Rebel Clash",
+      "era": "Sword & Shield",
+      "series": "Sword & Shield",
+      "release_date": "2020-05-01",
+      "release_order": 148,
+      "set_type": "Expansion",
+      "regular_value": 502.41,
+      "master_estimate": 635.75,
+      "card_count": 209,
+      "priced_count": 209,
+      "coverage": 1.0,
+      "change_7d": 0.78,
+      "change_30d": -0.44,
+      "change_90d": -1.92,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 24.55
+    },
+    {
+      "id": 2675,
+      "category": "main",
+      "name": "SWSH03: Darkness Ablaze",
+      "era": "Sword & Shield",
+      "series": "Sword & Shield",
+      "release_date": "2020-08-14",
+      "release_order": 149,
+      "set_type": "Expansion",
+      "regular_value": 248.32,
+      "master_estimate": 317.87,
+      "card_count": 201,
+      "priced_count": 201,
+      "coverage": 1.0,
+      "change_7d": 3.38,
+      "change_30d": 1.13,
+      "change_90d": -3.37,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 11.85
+    },
+    {
+      "id": 2685,
+      "category": "special",
+      "name": "Champion's Path",
+      "era": "Sword & Shield",
+      "series": "Sword & Shield",
+      "release_date": "2020-09-25",
+      "release_order": 151,
+      "set_type": "Special set / subset",
+      "regular_value": 458.22,
+      "master_estimate": 473.12,
+      "card_count": 77,
+      "priced_count": 77,
+      "coverage": 1.0,
+      "change_7d": -1.35,
+      "change_30d": -9.66,
+      "change_90d": -22.0,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": -11.64
+    },
+    {
+      "id": 2701,
+      "category": "main",
+      "name": "SWSH04: Vivid Voltage",
+      "era": "Sword & Shield",
+      "series": "Sword & Shield",
+      "release_date": "2020-11-13",
+      "release_order": 152,
+      "set_type": "Expansion",
+      "regular_value": 487.45,
+      "master_estimate": 547.77,
+      "card_count": 201,
+      "priced_count": 201,
+      "coverage": 1.0,
+      "change_7d": -0.65,
+      "change_30d": -7.42,
+      "change_90d": -10.72,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 21.21
+    },
+    {
+      "id": 2781,
+      "category": "special",
+      "name": "Shining Fates: Shiny Vault",
+      "era": "Sword & Shield",
+      "series": "Sword & Shield",
+      "release_date": "2021-02-19",
+      "release_order": 154,
+      "set_type": "Special set / subset",
+      "regular_value": 603.39,
+      "master_estimate": 603.39,
+      "card_count": 122,
+      "priced_count": 122,
+      "coverage": 1.0,
+      "change_7d": 0.83,
+      "change_30d": -3.47,
+      "change_90d": -5.16,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 38.79
     },
     {
       "id": 2754,
@@ -5296,346 +6536,6 @@
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional."
     },
     {
-      "id": 1408,
-      "category": "main",
-      "name": "Boundaries Crossed",
-      "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 3689.88,
-      "master_estimate": 4924.45,
-      "card_count": 152,
-      "priced_count": 152,
-      "coverage": 1.0,
-      "change_7d": 0.7,
-      "change_30d": 1.92,
-      "change_90d": 10.6,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 34.25
-    },
-    {
-      "id": 1395,
-      "category": "main",
-      "name": "EX Crystal Guardians",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 4891.3,
-      "master_estimate": 10616.05,
-      "card_count": 100,
-      "priced_count": 99,
-      "coverage": 0.99,
-      "change_7d": 0.15,
-      "change_30d": 4.71,
-      "change_90d": -10.78,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 52.52
-    },
-    {
-      "id": 1429,
-      "category": "main",
-      "name": "EX Delta Species",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 17634.84,
-      "master_estimate": 30559.96,
-      "card_count": 112,
-      "priced_count": 112,
-      "coverage": 1.0,
-      "change_7d": 0.08,
-      "change_30d": 13.55,
-      "change_90d": 84.4,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 185.13
-    },
-    {
-      "id": 1404,
-      "category": "main",
-      "name": "EX Deoxys",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 7898.52,
-      "master_estimate": 16518.04,
-      "card_count": 107,
-      "priced_count": 105,
-      "coverage": 0.9813,
-      "change_7d": -2.79,
-      "change_30d": -0.69,
-      "change_90d": 7.22,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 59.82
-    },
-    {
-      "id": 1376,
-      "category": "main",
-      "name": "EX Dragon",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 5546.1,
-      "master_estimate": 8171.02,
-      "card_count": 99,
-      "priced_count": 99,
-      "coverage": 1.0,
-      "change_7d": 0.57,
-      "change_30d": 2.63,
-      "change_90d": 33.11,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 59.12
-    },
-    {
-      "id": 1411,
-      "category": "main",
-      "name": "EX Dragon Frontiers",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 43673.23,
-      "master_estimate": 48709.86,
-      "card_count": 99,
-      "priced_count": 98,
-      "coverage": 0.9899,
-      "change_7d": 31.34,
-      "change_30d": -0.25,
-      "change_90d": 866.46,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 678.11
-    },
-    {
-      "id": 1410,
-      "category": "main",
-      "name": "EX Emerald",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 4077.48,
-      "master_estimate": 13476.58,
-      "card_count": 106,
-      "priced_count": 106,
-      "coverage": 1.0,
-      "change_7d": -1.0,
-      "change_30d": 15.7,
-      "change_90d": 0.14,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 65.64
-    },
-    {
-      "id": 1419,
-      "category": "main",
-      "name": "EX FireRed & LeafGreen",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 7863.33,
-      "master_estimate": 16009.28,
-      "card_count": 116,
-      "priced_count": 116,
-      "coverage": 1.0,
-      "change_7d": 1.64,
-      "change_30d": 34.72,
-      "change_90d": 63.22,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 82.39
-    },
-    {
-      "id": 1416,
-      "category": "main",
-      "name": "EX Hidden Legends",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 3374.66,
-      "master_estimate": 7136.44,
-      "card_count": 102,
-      "priced_count": 102,
-      "coverage": 1.0,
-      "change_7d": 0.02,
-      "change_30d": 2.24,
-      "change_90d": 17.42,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 77.21
-    },
-    {
-      "id": 1379,
-      "category": "main",
-      "name": "EX Holon Phantoms",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 16675.89,
-      "master_estimate": 26312.35,
-      "card_count": 110,
-      "priced_count": 109,
-      "coverage": 0.9909,
-      "change_7d": -23.79,
-      "change_30d": 35.11,
-      "change_90d": 75.21,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 235.39
-    },
-    {
-      "id": 1378,
-      "category": "main",
-      "name": "EX Legend Maker",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 4484.15,
-      "master_estimate": 8720.75,
-      "card_count": 93,
-      "priced_count": 90,
-      "coverage": 0.9677,
-      "change_7d": -5.24,
-      "change_30d": 82.23,
-      "change_90d": 28.21,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 49.57
-    },
-    {
-      "id": 1383,
-      "category": "main",
-      "name": "EX Power Keepers",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 7566.13,
-      "master_estimate": 10745.23,
-      "card_count": 107,
-      "priced_count": 107,
-      "coverage": 1.0,
-      "change_7d": -0.01,
-      "change_30d": 0.79,
-      "change_90d": 74.37,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 54.49
-    },
-    {
-      "id": 1393,
-      "category": "main",
-      "name": "EX Ruby and Sapphire",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 2750.94,
-      "master_estimate": 5514.05,
-      "card_count": 107,
-      "priced_count": 107,
-      "coverage": 1.0,
-      "change_7d": 0.67,
-      "change_30d": 10.25,
-      "change_90d": 56.37,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 122.7
-    },
-    {
-      "id": 1392,
-      "category": "main",
-      "name": "EX Sandstorm",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 3047.64,
-      "master_estimate": 6805.95,
-      "card_count": 100,
-      "priced_count": 100,
-      "coverage": 1.0,
-      "change_7d": 0.22,
-      "change_30d": 5.13,
-      "change_90d": 30.66,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 116.04
-    },
-    {
-      "id": 1377,
-      "category": "main",
-      "name": "EX Team Magma vs Team Aqua",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 6089.33,
-      "master_estimate": 9662.69,
-      "card_count": 97,
-      "priced_count": 97,
-      "coverage": 1.0,
-      "change_7d": 0.78,
-      "change_30d": 23.34,
-      "change_90d": 72.92,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 172.92
-    },
-    {
-      "id": 1428,
-      "category": "main",
-      "name": "EX Team Rocket Returns",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 12092.94,
-      "master_estimate": 26142.0,
-      "card_count": 108,
-      "priced_count": 104,
-      "coverage": 0.963,
-      "change_7d": 0.93,
-      "change_30d": 32.97,
-      "change_90d": 56.73,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": -43.0
-    },
-    {
-      "id": 1398,
-      "category": "main",
-      "name": "EX Unseen Forces",
-      "era": "EX",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 13331.77,
-      "master_estimate": 20297.75,
-      "card_count": 145,
-      "priced_count": 144,
-      "coverage": 0.9931,
-      "change_7d": -0.26,
-      "change_30d": -10.2,
-      "change_90d": 6.66,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 98.76
-    },
-    {
       "id": 1375,
       "category": "main",
       "name": "Expedition",
@@ -5656,366 +6556,6 @@
       "change_365d": 60.77
     },
     {
-      "id": 1522,
-      "category": "main",
-      "name": "Kalos Starter Set",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 138.06,
-      "master_estimate": 174.53,
-      "card_count": 39,
-      "priced_count": 39,
-      "coverage": 1.0,
-      "change_7d": -1.03,
-      "change_30d": 3.28,
-      "change_90d": 28.06,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 56.05
-    },
-    {
-      "id": 1409,
-      "category": "main",
-      "name": "Legendary Treasures",
-      "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1553.66,
-      "master_estimate": 2923.72,
-      "card_count": 113,
-      "priced_count": 113,
-      "coverage": 1.0,
-      "change_7d": 0.35,
-      "change_30d": 1.47,
-      "change_90d": 20.81,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 75.81
-    },
-    {
-      "id": 1370,
-      "category": "main",
-      "name": "Plasma Blast",
-      "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 2657.45,
-      "master_estimate": 2898.21,
-      "card_count": 105,
-      "priced_count": 105,
-      "coverage": 1.0,
-      "change_7d": 0.31,
-      "change_30d": 2.09,
-      "change_90d": 11.26,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 30.51
-    },
-    {
-      "id": 1382,
-      "category": "main",
-      "name": "Plasma Freeze",
-      "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 5791.8,
-      "master_estimate": 7017.06,
-      "card_count": 121,
-      "priced_count": 120,
-      "coverage": 0.9917,
-      "change_7d": -1.58,
-      "change_30d": -0.01,
-      "change_90d": 21.04,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 72.11
-    },
-    {
-      "id": 1413,
-      "category": "main",
-      "name": "Plasma Storm",
-      "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 6097.52,
-      "master_estimate": 6819.34,
-      "card_count": 135,
-      "priced_count": 135,
-      "coverage": 1.0,
-      "change_7d": 0.12,
-      "change_30d": 5.32,
-      "change_90d": 90.58,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 135.37
-    },
-    {
-      "id": 2054,
-      "category": "main",
-      "name": "Shining Legends",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1568.09,
-      "master_estimate": 1642.31,
-      "card_count": 78,
-      "priced_count": 78,
-      "coverage": 1.0,
-      "change_7d": 0.24,
-      "change_30d": -0.55,
-      "change_90d": 1.74,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 58.47
-    },
-    {
-      "id": 1957,
-      "category": "main",
-      "name": "SM - Burning Shadows",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1884.5,
-      "master_estimate": 1965.21,
-      "card_count": 168,
-      "priced_count": 168,
-      "coverage": 1.0,
-      "change_7d": 0.25,
-      "change_30d": 1.74,
-      "change_90d": 8.55,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 44.76
-    },
-    {
-      "id": 2278,
-      "category": "main",
-      "name": "SM - Celestial Storm",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 2169.37,
-      "master_estimate": 2470.6,
-      "card_count": 183,
-      "priced_count": 183,
-      "coverage": 1.0,
-      "change_7d": 0.07,
-      "change_30d": 2.89,
-      "change_90d": 13.79,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 46.24
-    },
-    {
-      "id": 2534,
-      "category": "main",
-      "name": "SM - Cosmic Eclipse",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 6531.11,
-      "master_estimate": 6953.91,
-      "card_count": 270,
-      "priced_count": 270,
-      "coverage": 1.0,
-      "change_7d": 0.39,
-      "change_30d": -0.78,
-      "change_90d": 0.71,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 25.04
-    },
-    {
-      "id": 2071,
-      "category": "main",
-      "name": "SM - Crimson Invasion",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 509.64,
-      "master_estimate": 634.57,
-      "card_count": 123,
-      "priced_count": 123,
-      "coverage": 1.0,
-      "change_7d": 0.14,
-      "change_30d": -0.73,
-      "change_90d": 0.22,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 39.74
-    },
-    {
-      "id": 2209,
-      "category": "main",
-      "name": "SM - Forbidden Light",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1419.18,
-      "master_estimate": 1676.98,
-      "card_count": 146,
-      "priced_count": 146,
-      "coverage": 1.0,
-      "change_7d": 0.31,
-      "change_30d": 0.86,
-      "change_90d": 9.16,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 27.63
-    },
-    {
-      "id": 1919,
-      "category": "main",
-      "name": "SM - Guardians Rising",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1083.74,
-      "master_estimate": 1214.21,
-      "card_count": 167,
-      "priced_count": 167,
-      "coverage": 1.0,
-      "change_7d": 0.25,
-      "change_30d": 1.2,
-      "change_90d": 4.71,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 39.12
-    },
-    {
-      "id": 2328,
-      "category": "main",
-      "name": "SM - Lost Thunder",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 3076.78,
-      "master_estimate": 3610.6,
-      "card_count": 233,
-      "priced_count": 233,
-      "coverage": 1.0,
-      "change_7d": 1.79,
-      "change_30d": 3.24,
-      "change_90d": 15.88,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 63.23
-    },
-    {
-      "id": 2377,
-      "category": "main",
-      "name": "SM - Team Up",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 13390.29,
-      "master_estimate": 13870.31,
-      "card_count": 194,
-      "priced_count": 194,
-      "coverage": 1.0,
-      "change_7d": 0.1,
-      "change_30d": 3.89,
-      "change_90d": 16.85,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 66.05
-    },
-    {
-      "id": 2178,
-      "category": "main",
-      "name": "SM - Ultra Prism",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 2225.02,
-      "master_estimate": 2448.59,
-      "card_count": 172,
-      "priced_count": 172,
-      "coverage": 1.0,
-      "change_7d": -0.09,
-      "change_30d": -2.3,
-      "change_90d": 1.84,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 13.85
-    },
-    {
-      "id": 2420,
-      "category": "main",
-      "name": "SM - Unbroken Bonds",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 4242.67,
-      "master_estimate": 4771.47,
-      "card_count": 234,
-      "priced_count": 234,
-      "coverage": 1.0,
-      "change_7d": 0.38,
-      "change_30d": 1.8,
-      "change_90d": 6.6,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 30.36
-    },
-    {
-      "id": 2464,
-      "category": "main",
-      "name": "SM - Unified Minds",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 4830.64,
-      "master_estimate": 5215.25,
-      "card_count": 251,
-      "priced_count": 251,
-      "coverage": 1.0,
-      "change_7d": 0.66,
-      "change_30d": 2.66,
-      "change_90d": 9.36,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 40.71
-    },
-    {
-      "id": 1863,
-      "category": "main",
-      "name": "SM Base Set",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 622.22,
-      "master_estimate": 701.37,
-      "card_count": 162,
-      "priced_count": 162,
-      "coverage": 1.0,
-      "change_7d": -0.02,
-      "change_30d": -3.35,
-      "change_90d": -5.11,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 23.63
-    },
-    {
       "id": 23237,
       "category": "main",
       "name": "SV: Scarlet & Violet 151",
@@ -6034,386 +6574,6 @@
       "change_90d": -20.44,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 33.55
-    },
-    {
-      "id": 2585,
-      "category": "main",
-      "name": "SWSH01: Sword & Shield Base Set",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 534.81,
-      "master_estimate": 641.66,
-      "card_count": 214,
-      "priced_count": 214,
-      "coverage": 1.0,
-      "change_7d": 0.85,
-      "change_30d": 0.18,
-      "change_90d": -1.0,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 28.34
-    },
-    {
-      "id": 2626,
-      "category": "main",
-      "name": "SWSH02: Rebel Clash",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 502.41,
-      "master_estimate": 635.75,
-      "card_count": 209,
-      "priced_count": 209,
-      "coverage": 1.0,
-      "change_7d": 0.78,
-      "change_30d": -0.44,
-      "change_90d": -1.92,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 24.55
-    },
-    {
-      "id": 2675,
-      "category": "main",
-      "name": "SWSH03: Darkness Ablaze",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 248.32,
-      "master_estimate": 317.87,
-      "card_count": 201,
-      "priced_count": 201,
-      "coverage": 1.0,
-      "change_7d": 3.38,
-      "change_30d": 1.13,
-      "change_90d": -3.37,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 11.85
-    },
-    {
-      "id": 2701,
-      "category": "main",
-      "name": "SWSH04: Vivid Voltage",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 487.45,
-      "master_estimate": 547.77,
-      "card_count": 201,
-      "priced_count": 201,
-      "coverage": 1.0,
-      "change_7d": -0.65,
-      "change_30d": -7.42,
-      "change_90d": -10.72,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 21.21
-    },
-    {
-      "id": 3179,
-      "category": "main",
-      "name": "Trick or Trade BOOster Bundle",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 8.97,
-      "master_estimate": 8.97,
-      "card_count": 30,
-      "priced_count": 30,
-      "coverage": 1.0,
-      "change_7d": -2.82,
-      "change_30d": -1.1,
-      "change_90d": 9.79,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 88.45
-    },
-    {
-      "id": 23266,
-      "category": "main",
-      "name": "Trick or Trade BOOster Bundle 2023",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 6.61,
-      "master_estimate": 6.94,
-      "card_count": 30,
-      "priced_count": 30,
-      "coverage": 1.0,
-      "change_7d": 2.48,
-      "change_30d": 9.8,
-      "change_90d": 7.13,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 67.77
-    },
-    {
-      "id": 23561,
-      "category": "main",
-      "name": "Trick or Trade BOOster Bundle 2024",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 10.92,
-      "master_estimate": 10.92,
-      "card_count": 30,
-      "priced_count": 30,
-      "coverage": 1.0,
-      "change_7d": -0.46,
-      "change_30d": -6.91,
-      "change_90d": -8.31,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": -3.53
-    },
-    {
-      "id": 1576,
-      "category": "main",
-      "name": "XY - Ancient Origins",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 3235.44,
-      "master_estimate": 3449.41,
-      "card_count": 98,
-      "priced_count": 98,
-      "coverage": 1.0,
-      "change_7d": 0.64,
-      "change_30d": 0.81,
-      "change_90d": 6.64,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 30.81
-    },
-    {
-      "id": 1701,
-      "category": "main",
-      "name": "XY - BREAKpoint",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1080.02,
-      "master_estimate": 1343.59,
-      "card_count": 121,
-      "priced_count": 121,
-      "coverage": 1.0,
-      "change_7d": 0.93,
-      "change_30d": 1.76,
-      "change_90d": 7.21,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 18.4
-    },
-    {
-      "id": 1661,
-      "category": "main",
-      "name": "XY - BREAKthrough",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1456.56,
-      "master_estimate": 1828.76,
-      "card_count": 164,
-      "priced_count": 164,
-      "coverage": 1.0,
-      "change_7d": 0.9,
-      "change_30d": 1.34,
-      "change_90d": 7.13,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 20.14
-    },
-    {
-      "id": 1842,
-      "category": "main",
-      "name": "XY - Evolutions",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 795.6,
-      "master_estimate": 1094.81,
-      "card_count": 112,
-      "priced_count": 112,
-      "coverage": 1.0,
-      "change_7d": 1.38,
-      "change_30d": -0.51,
-      "change_90d": -2.01,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 15.4
-    },
-    {
-      "id": 1780,
-      "category": "main",
-      "name": "XY - Fates Collide",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 871.46,
-      "master_estimate": 1070.45,
-      "card_count": 125,
-      "priced_count": 125,
-      "coverage": 1.0,
-      "change_7d": 0.88,
-      "change_30d": 1.39,
-      "change_90d": 1.02,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 22.08
-    },
-    {
-      "id": 1464,
-      "category": "main",
-      "name": "XY - Flashfire",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1865.84,
-      "master_estimate": 2019.03,
-      "card_count": 109,
-      "priced_count": 109,
-      "coverage": 1.0,
-      "change_7d": 1.75,
-      "change_30d": 1.06,
-      "change_90d": -33.61,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 2.3
-    },
-    {
-      "id": 1481,
-      "category": "main",
-      "name": "XY - Furious Fists",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 906.47,
-      "master_estimate": 1175.93,
-      "card_count": 112,
-      "priced_count": 112,
-      "coverage": 1.0,
-      "change_7d": 1.04,
-      "change_30d": 1.98,
-      "change_90d": 1.79,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 8.3
-    },
-    {
-      "id": 1494,
-      "category": "main",
-      "name": "XY - Phantom Forces",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 2952.5,
-      "master_estimate": 3134.26,
-      "card_count": 122,
-      "priced_count": 122,
-      "coverage": 1.0,
-      "change_7d": 0.01,
-      "change_30d": 1.66,
-      "change_90d": 2.28,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 5.19
-    },
-    {
-      "id": 1509,
-      "category": "main",
-      "name": "XY - Primal Clash",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 2045.53,
-      "master_estimate": 2396.98,
-      "card_count": 164,
-      "priced_count": 164,
-      "coverage": 1.0,
-      "change_7d": 0.35,
-      "change_30d": 0.85,
-      "change_90d": 4.85,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 46.11
-    },
-    {
-      "id": 1534,
-      "category": "main",
-      "name": "XY - Roaring Skies",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 1995.21,
-      "master_estimate": 2226.1,
-      "card_count": 108,
-      "priced_count": 108,
-      "coverage": 1.0,
-      "change_7d": 2.63,
-      "change_30d": 7.32,
-      "change_90d": 18.36,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 73.63
-    },
-    {
-      "id": 1815,
-      "category": "main",
-      "name": "XY - Steam Siege",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 435.06,
-      "master_estimate": 524.0,
-      "card_count": 114,
-      "priced_count": 114,
-      "coverage": 1.0,
-      "change_7d": 0.21,
-      "change_30d": 0.12,
-      "change_90d": 0.36,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 14.8
-    },
-    {
-      "id": 1387,
-      "category": "main",
-      "name": "XY Base Set",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Expansion",
-      "regular_value": 863.89,
-      "master_estimate": 1125.32,
-      "card_count": 146,
-      "priced_count": 146,
-      "coverage": 1.0,
-      "change_7d": 0.19,
-      "change_30d": 0.53,
-      "change_90d": 8.56,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 45.62
     },
     {
       "id": 2686,
@@ -6496,66 +6656,6 @@
       "change_365d": 18.27
     },
     {
-      "id": 2685,
-      "category": "special",
-      "name": "Champion's Path",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 458.22,
-      "master_estimate": 473.12,
-      "card_count": 77,
-      "priced_count": 77,
-      "coverage": 1.0,
-      "change_7d": -1.35,
-      "change_30d": -9.66,
-      "change_90d": -22.0,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": -11.64
-    },
-    {
-      "id": 2409,
-      "category": "special",
-      "name": "Detective Pikachu",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 74.58,
-      "master_estimate": 74.58,
-      "card_count": 18,
-      "priced_count": 18,
-      "coverage": 1.0,
-      "change_7d": 1.97,
-      "change_30d": -2.5,
-      "change_90d": -8.4,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 81.64
-    },
-    {
-      "id": 1525,
-      "category": "special",
-      "name": "Double Crisis",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 1222.04,
-      "master_estimate": 1522.01,
-      "card_count": 34,
-      "priced_count": 34,
-      "coverage": 1.0,
-      "change_7d": -1.1,
-      "change_30d": 4.05,
-      "change_90d": 12.8,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 16.12
-    },
-    {
       "id": 1541,
       "category": "special",
       "name": "DP Trainer Kit: Manaphy & Lucario",
@@ -6574,46 +6674,6 @@
       "change_90d": 11.08,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 78.77
-    },
-    {
-      "id": 2295,
-      "category": "special",
-      "name": "Dragon Majesty",
-      "era": "Sun & Moon",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 730.94,
-      "master_estimate": 977.15,
-      "card_count": 75,
-      "priced_count": 75,
-      "coverage": 1.0,
-      "change_7d": -0.32,
-      "change_30d": 0.63,
-      "change_90d": 2.84,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 18.57
-    },
-    {
-      "id": 1426,
-      "category": "special",
-      "name": "Dragon Vault",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 334.96,
-      "master_estimate": 334.96,
-      "card_count": 19,
-      "priced_count": 19,
-      "coverage": 1.0,
-      "change_7d": 0.37,
-      "change_30d": 3.42,
-      "change_90d": 28.51,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 110.14
     },
     {
       "id": 24493,
@@ -6695,46 +6755,6 @@
       "change_365d": 134.53
     },
     {
-      "id": 1728,
-      "category": "special",
-      "name": "Generations",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 612.79,
-      "master_estimate": 953.37,
-      "card_count": 83,
-      "priced_count": 83,
-      "coverage": 1.0,
-      "change_7d": 0.45,
-      "change_30d": 3.93,
-      "change_90d": 6.19,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 31.53
-    },
-    {
-      "id": 1729,
-      "category": "special",
-      "name": "Generations: Radiant Collection",
-      "era": "XY",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 1209.54,
-      "master_estimate": 1209.54,
-      "card_count": 32,
-      "priced_count": 32,
-      "coverage": 1.0,
-      "change_7d": -0.77,
-      "change_30d": -2.61,
-      "change_90d": -6.63,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 67.03
-    },
-    {
       "id": 1540,
       "category": "special",
       "name": "HGSS Trainer Kit: Gyarados & Raichu",
@@ -6753,86 +6773,6 @@
       "change_90d": 15.43,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 68.54
-    },
-    {
-      "id": 2480,
-      "category": "special",
-      "name": "Hidden Fates",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 253.39,
-      "master_estimate": 326.87,
-      "card_count": 69,
-      "priced_count": 69,
-      "coverage": 1.0,
-      "change_7d": 2.87,
-      "change_30d": -9.35,
-      "change_90d": -12.55,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 37.24
-    },
-    {
-      "id": 2594,
-      "category": "special",
-      "name": "Hidden Fates: Shiny Vault",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 3468.74,
-      "master_estimate": 3468.74,
-      "card_count": 94,
-      "priced_count": 94,
-      "coverage": 1.0,
-      "change_7d": -0.16,
-      "change_30d": -0.15,
-      "change_90d": 1.15,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 43.08
-    },
-    {
-      "id": 1465,
-      "category": "special",
-      "name": "Legendary Treasures: Radiant Collection",
-      "era": "Black & White",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 1065.72,
-      "master_estimate": 1065.72,
-      "card_count": 25,
-      "priced_count": 25,
-      "coverage": 1.0,
-      "change_7d": 0.76,
-      "change_30d": 5.27,
-      "change_90d": 18.37,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 72.05
-    },
-    {
-      "id": 2781,
-      "category": "special",
-      "name": "Shining Fates: Shiny Vault",
-      "era": "Sword & Shield",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
-      "set_type": "Special set / subset",
-      "regular_value": 603.39,
-      "master_estimate": 603.39,
-      "card_count": 122,
-      "priced_count": 122,
-      "coverage": 1.0,
-      "change_7d": 0.83,
-      "change_30d": -3.47,
-      "change_90d": -5.16,
-      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
-      "change_365d": 38.79
     },
     {
       "id": 2208,
@@ -6893,6 +6833,66 @@
       "change_90d": 0.54,
       "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
       "change_365d": 96.39
+    },
+    {
+      "id": 3179,
+      "category": "special",
+      "name": "Trick or Trade BOOster Bundle",
+      "era": "Other / Special Sets",
+      "series": null,
+      "release_date": null,
+      "release_order": null,
+      "set_type": "Special set / subset",
+      "regular_value": 8.97,
+      "master_estimate": 8.97,
+      "card_count": 30,
+      "priced_count": 30,
+      "coverage": 1.0,
+      "change_7d": -2.82,
+      "change_30d": -1.1,
+      "change_90d": 9.79,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 88.45
+    },
+    {
+      "id": 23266,
+      "category": "special",
+      "name": "Trick or Trade BOOster Bundle 2023",
+      "era": "Other / Special Sets",
+      "series": null,
+      "release_date": null,
+      "release_order": null,
+      "set_type": "Special set / subset",
+      "regular_value": 6.61,
+      "master_estimate": 6.94,
+      "card_count": 30,
+      "priced_count": 30,
+      "coverage": 1.0,
+      "change_7d": 2.48,
+      "change_30d": 9.8,
+      "change_90d": 7.13,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": 67.77
+    },
+    {
+      "id": 23561,
+      "category": "special",
+      "name": "Trick or Trade BOOster Bundle 2024",
+      "era": "Other / Special Sets",
+      "series": null,
+      "release_date": null,
+      "release_order": null,
+      "set_type": "Special set / subset",
+      "regular_value": 10.92,
+      "master_estimate": 10.92,
+      "card_count": 30,
+      "priced_count": 30,
+      "coverage": 1.0,
+      "change_7d": -0.46,
+      "change_30d": -6.91,
+      "change_90d": -8.31,
+      "note": "Main English expansion catalog group. Values are estimates from priced TCGCSV card entries; variant checklist is still provisional.",
+      "change_365d": -3.53
     },
     {
       "id": 1533,
@@ -7180,10 +7180,10 @@
       "id": 1528,
       "category": "promos",
       "name": "Jumbo Cards",
-      "era": "Other / Special Sets",
-      "series": null,
-      "release_date": null,
-      "release_order": null,
+      "era": "Miscellaneous",
+      "series": "Miscellaneous",
+      "release_date": "2000-02-01",
+      "release_order": 6,
       "set_type": "Expansion",
       "regular_value": 17842.67,
       "master_estimate": 17842.67,
@@ -7784,7 +7784,7 @@
       },
       {
         "date": "2026-11-12",
-        "index": 125.25
+        "index": 125.26
       },
       {
         "date": "2026-11-19",
@@ -7804,7 +7804,7 @@
       },
       {
         "date": "2026-12-08",
-        "index": 128.91
+        "index": 128.92
       }
     ],
     "365d": [
@@ -7818,7 +7818,7 @@
       },
       {
         "date": "2025-12-18",
-        "index": 101.79
+        "index": 101.8
       },
       {
         "date": "2025-12-25",
@@ -7830,7 +7830,7 @@
       },
       {
         "date": "2026-01-08",
-        "index": 99.74
+        "index": 99.75
       },
       {
         "date": "2026-01-15",
@@ -7842,47 +7842,47 @@
       },
       {
         "date": "2026-01-29",
-        "index": 138.29
+        "index": 138.3
       },
       {
         "date": "2026-02-05",
-        "index": 139.25
+        "index": 139.27
       },
       {
         "date": "2026-02-12",
-        "index": 138.74
+        "index": 138.75
       },
       {
         "date": "2026-02-19",
-        "index": 141.24
+        "index": 141.26
       },
       {
         "date": "2026-02-26",
-        "index": 168.52
+        "index": 168.55
       },
       {
         "date": "2026-03-05",
-        "index": 140.78
+        "index": 140.8
       },
       {
         "date": "2026-03-12",
-        "index": 145.45
+        "index": 145.47
       },
       {
         "date": "2026-03-19",
-        "index": 139.57
+        "index": 139.58
       },
       {
         "date": "2026-03-26",
-        "index": 141.59
+        "index": 141.61
       },
       {
         "date": "2026-04-02",
-        "index": 146.18
+        "index": 146.2
       },
       {
         "date": "2026-04-09",
-        "index": 145.83
+        "index": 145.84
       },
       {
         "date": "2026-04-16",
@@ -7930,7 +7930,7 @@
       },
       {
         "date": "2026-07-02",
-        "index": 122.33
+        "index": 122.34
       },
       {
         "date": "2026-07-09",
@@ -7938,7 +7938,7 @@
       },
       {
         "date": "2026-07-16",
-        "index": 122.23
+        "index": 122.24
       },
       {
         "date": "2026-07-23",
@@ -7946,7 +7946,7 @@
       },
       {
         "date": "2026-07-30",
-        "index": 126.07
+        "index": 126.08
       },
       {
         "date": "2026-08-06",
@@ -7962,11 +7962,11 @@
       },
       {
         "date": "2026-08-27",
-        "index": 129.86
+        "index": 129.87
       },
       {
         "date": "2026-09-03",
-        "index": 128.22
+        "index": 128.23
       },
       {
         "date": "2026-09-09",
@@ -7978,19 +7978,19 @@
       },
       {
         "date": "2026-10-29",
-        "index": 153.52
+        "index": 153.53
       },
       {
         "date": "2026-11-05",
-        "index": 161.66
+        "index": 161.67
       },
       {
         "date": "2026-11-08",
-        "index": 164.64
+        "index": 164.65
       },
       {
         "date": "2026-11-12",
-        "index": 167.54
+        "index": 167.55
       },
       {
         "date": "2026-11-19",
@@ -8002,15 +8002,15 @@
       },
       {
         "date": "2026-12-01",
-        "index": 170.63
+        "index": 170.64
       },
       {
         "date": "2026-12-03",
-        "index": 169.23
+        "index": 169.24
       },
       {
         "date": "2026-12-08",
-        "index": 172.74
+        "index": 172.75
       }
     ],
     "all": [
@@ -8036,11 +8036,11 @@
       },
       {
         "date": "2024-03-14",
-        "index": 104.83
+        "index": 104.84
       },
       {
         "date": "2024-03-21",
-        "index": 104.44
+        "index": 104.45
       },
       {
         "date": "2024-03-28",
@@ -8052,7 +8052,7 @@
       },
       {
         "date": "2024-04-11",
-        "index": 107.37
+        "index": 107.38
       },
       {
         "date": "2024-04-18",
@@ -8068,15 +8068,15 @@
       },
       {
         "date": "2024-05-09",
-        "index": 109.91
+        "index": 109.92
       },
       {
         "date": "2024-05-16",
-        "index": 111.37
+        "index": 111.38
       },
       {
         "date": "2024-05-23",
-        "index": 111.78
+        "index": 111.79
       },
       {
         "date": "2024-05-30",
@@ -8084,19 +8084,19 @@
       },
       {
         "date": "2024-06-06",
-        "index": 111.4
+        "index": 111.41
       },
       {
         "date": "2024-06-13",
-        "index": 113.55
+        "index": 113.56
       },
       {
         "date": "2024-06-20",
-        "index": 111.28
+        "index": 111.29
       },
       {
         "date": "2024-06-27",
-        "index": 109.71
+        "index": 109.72
       },
       {
         "date": "2024-07-04",
@@ -8104,55 +8104,55 @@
       },
       {
         "date": "2024-07-11",
-        "index": 166.33
+        "index": 166.36
       },
       {
         "date": "2024-07-18",
-        "index": 164.69
+        "index": 164.72
       },
       {
         "date": "2024-07-25",
-        "index": 164.95
+        "index": 164.98
       },
       {
         "date": "2024-08-01",
-        "index": 164.57
+        "index": 164.6
       },
       {
         "date": "2024-08-08",
-        "index": 165.94
+        "index": 165.97
       },
       {
         "date": "2024-08-15",
-        "index": 166.07
+        "index": 166.11
       },
       {
         "date": "2024-08-22",
-        "index": 159.21
+        "index": 159.24
       },
       {
         "date": "2024-08-29",
-        "index": 163.28
+        "index": 163.31
       },
       {
         "date": "2024-09-05",
-        "index": 165.29
+        "index": 165.32
       },
       {
         "date": "2024-09-12",
-        "index": 164.4
+        "index": 164.43
       },
       {
         "date": "2024-09-19",
-        "index": 152.44
+        "index": 152.47
       },
       {
         "date": "2024-09-26",
-        "index": 200.74
+        "index": 200.79
       },
       {
         "date": "2024-10-03",
-        "index": 203.6
+        "index": 203.65
       },
       {
         "date": "2024-10-10",
@@ -8172,435 +8172,435 @@
       },
       {
         "date": "2024-11-07",
-        "index": 131.1
+        "index": 131.11
       },
       {
         "date": "2024-11-14",
-        "index": 131.61
+        "index": 131.63
       },
       {
         "date": "2024-11-21",
-        "index": 135.69
+        "index": 135.71
       },
       {
         "date": "2024-11-28",
-        "index": 129.95
+        "index": 129.96
       },
       {
         "date": "2024-12-05",
-        "index": 132.01
+        "index": 132.02
       },
       {
         "date": "2024-12-12",
-        "index": 132.54
+        "index": 132.55
       },
       {
         "date": "2024-12-19",
-        "index": 139.55
+        "index": 139.57
       },
       {
         "date": "2024-12-26",
-        "index": 145.64
+        "index": 145.66
       },
       {
         "date": "2025-01-02",
-        "index": 145.47
+        "index": 145.49
       },
       {
         "date": "2025-01-09",
-        "index": 126.8
+        "index": 126.81
       },
       {
         "date": "2025-01-16",
-        "index": 127.51
+        "index": 127.52
       },
       {
         "date": "2025-01-23",
-        "index": 147.64
+        "index": 147.67
       },
       {
         "date": "2025-01-30",
-        "index": 168.79
+        "index": 168.83
       },
       {
         "date": "2025-02-06",
-        "index": 173.34
+        "index": 173.38
       },
       {
         "date": "2025-02-13",
-        "index": 176.97
+        "index": 177.0
       },
       {
         "date": "2025-02-20",
-        "index": 196.24
+        "index": 196.29
       },
       {
         "date": "2025-02-27",
-        "index": 196.45
+        "index": 196.5
       },
       {
         "date": "2025-03-06",
-        "index": 161.63
+        "index": 161.65
       },
       {
         "date": "2025-03-13",
-        "index": 160.7
+        "index": 160.73
       },
       {
         "date": "2025-03-20",
-        "index": 162.16
+        "index": 162.19
       },
       {
         "date": "2025-03-27",
-        "index": 161.73
+        "index": 161.76
       },
       {
         "date": "2025-04-03",
-        "index": 163.36
+        "index": 163.39
       },
       {
         "date": "2025-04-10",
-        "index": 143.12
+        "index": 143.14
       },
       {
         "date": "2025-04-17",
-        "index": 144.48
+        "index": 144.5
       },
       {
         "date": "2025-04-24",
-        "index": 145.04
+        "index": 145.06
       },
       {
         "date": "2025-05-01",
-        "index": 138.9
+        "index": 138.92
       },
       {
         "date": "2025-05-08",
-        "index": 151.4
+        "index": 151.42
       },
       {
         "date": "2025-05-15",
-        "index": 148.82
+        "index": 148.84
       },
       {
         "date": "2025-05-22",
-        "index": 149.95
+        "index": 149.97
       },
       {
         "date": "2025-05-29",
-        "index": 147.51
+        "index": 147.53
       },
       {
         "date": "2025-06-05",
-        "index": 148.15
+        "index": 148.17
       },
       {
         "date": "2025-06-12",
-        "index": 144.43
+        "index": 144.45
       },
       {
         "date": "2025-06-19",
-        "index": 144.2
+        "index": 144.21
       },
       {
         "date": "2025-06-26",
-        "index": 134.64
+        "index": 134.65
       },
       {
         "date": "2025-07-03",
-        "index": 133.07
+        "index": 133.08
       },
       {
         "date": "2025-07-10",
-        "index": 139.49
+        "index": 139.5
       },
       {
         "date": "2025-07-17",
-        "index": 139.4
+        "index": 139.41
       },
       {
         "date": "2025-07-24",
-        "index": 146.76
+        "index": 146.78
       },
       {
         "date": "2025-07-31",
-        "index": 150.73
+        "index": 150.74
       },
       {
         "date": "2025-08-07",
-        "index": 154.84
+        "index": 154.86
       },
       {
         "date": "2025-08-14",
-        "index": 149.19
+        "index": 149.2
       },
       {
         "date": "2025-08-21",
-        "index": 150.76
+        "index": 150.78
       },
       {
         "date": "2025-08-28",
-        "index": 156.28
+        "index": 156.3
       },
       {
         "date": "2025-09-04",
-        "index": 156.04
+        "index": 156.06
       },
       {
         "date": "2025-09-11",
-        "index": 161.19
+        "index": 161.2
       },
       {
         "date": "2025-09-18",
-        "index": 161.44
+        "index": 161.46
       },
       {
         "date": "2025-09-25",
-        "index": 164.94
+        "index": 164.95
       },
       {
         "date": "2025-10-02",
-        "index": 211.78
+        "index": 211.82
       },
       {
         "date": "2025-10-09",
-        "index": 249.4
+        "index": 249.45
       },
       {
         "date": "2025-10-16",
-        "index": 268.07
+        "index": 268.13
       },
       {
         "date": "2025-10-23",
-        "index": 195.27
+        "index": 195.3
       },
       {
         "date": "2025-10-30",
-        "index": 189.34
+        "index": 189.37
       },
       {
         "date": "2025-11-06",
-        "index": 198.2
+        "index": 198.23
       },
       {
         "date": "2025-11-13",
-        "index": 202.71
+        "index": 202.74
       },
       {
         "date": "2025-11-20",
-        "index": 206.12
+        "index": 206.15
       },
       {
         "date": "2025-11-27",
-        "index": 208.65
+        "index": 208.68
       },
       {
         "date": "2025-12-04",
-        "index": 191.87
+        "index": 191.9
       },
       {
         "date": "2025-12-08",
-        "index": 193.24
+        "index": 193.26
       },
       {
         "date": "2025-12-11",
-        "index": 194.2
+        "index": 194.23
       },
       {
         "date": "2025-12-18",
-        "index": 197.59
+        "index": 197.61
       },
       {
         "date": "2025-12-25",
-        "index": 197.22
+        "index": 197.25
       },
       {
         "date": "2026-01-01",
-        "index": 193.28
+        "index": 193.31
       },
       {
         "date": "2026-01-08",
-        "index": 193.95
+        "index": 193.97
       },
       {
         "date": "2026-01-15",
-        "index": 196.39
+        "index": 196.42
       },
       {
         "date": "2026-01-22",
-        "index": 208.14
+        "index": 208.18
       },
       {
         "date": "2026-01-29",
-        "index": 273.73
+        "index": 273.79
       },
       {
         "date": "2026-02-05",
-        "index": 275.56
+        "index": 275.62
       },
       {
         "date": "2026-02-12",
-        "index": 274.45
+        "index": 274.51
       },
       {
         "date": "2026-02-19",
-        "index": 279.52
+        "index": 279.59
       },
       {
         "date": "2026-02-26",
-        "index": 335.91
+        "index": 336.0
       },
       {
         "date": "2026-03-05",
-        "index": 278.18
+        "index": 278.24
       },
       {
         "date": "2026-03-12",
-        "index": 287.7
+        "index": 287.77
       },
       {
         "date": "2026-03-19",
-        "index": 275.09
+        "index": 275.15
       },
       {
         "date": "2026-03-26",
-        "index": 278.91
+        "index": 278.98
       },
       {
         "date": "2026-04-02",
-        "index": 288.05
+        "index": 288.12
       },
       {
         "date": "2026-04-09",
-        "index": 286.85
+        "index": 286.92
       },
       {
         "date": "2026-04-16",
-        "index": 250.08
+        "index": 250.12
       },
       {
         "date": "2026-04-23",
-        "index": 216.03
+        "index": 216.06
       },
       {
         "date": "2026-04-30",
-        "index": 212.56
+        "index": 212.59
       },
       {
         "date": "2026-05-07",
-        "index": 218.54
+        "index": 218.57
       },
       {
         "date": "2026-05-14",
-        "index": 217.26
+        "index": 217.28
       },
       {
         "date": "2026-05-21",
-        "index": 219.29
+        "index": 219.32
       },
       {
         "date": "2026-05-28",
-        "index": 224.23
+        "index": 224.26
       },
       {
         "date": "2026-06-04",
-        "index": 227.0
+        "index": 227.03
       },
       {
         "date": "2026-06-11",
-        "index": 222.54
+        "index": 222.56
       },
       {
         "date": "2026-06-18",
-        "index": 228.08
+        "index": 228.11
       },
       {
         "date": "2026-06-25",
-        "index": 226.28
+        "index": 226.31
       },
       {
         "date": "2026-07-02",
-        "index": 234.21
+        "index": 234.24
       },
       {
         "date": "2026-07-09",
-        "index": 236.35
+        "index": 236.39
       },
       {
         "date": "2026-07-16",
-        "index": 234.29
+        "index": 234.32
       },
       {
         "date": "2026-07-23",
-        "index": 237.18
+        "index": 237.21
       },
       {
         "date": "2026-07-30",
-        "index": 242.72
+        "index": 242.76
       },
       {
         "date": "2026-08-06",
-        "index": 242.01
+        "index": 242.05
       },
       {
         "date": "2026-08-13",
-        "index": 244.02
+        "index": 244.05
       },
       {
         "date": "2026-08-20",
-        "index": 253.03
+        "index": 253.07
       },
       {
         "date": "2026-08-27",
-        "index": 251.23
+        "index": 251.26
       },
       {
         "date": "2026-09-03",
-        "index": 248.02
+        "index": 248.05
       },
       {
         "date": "2026-09-09",
-        "index": 257.55
+        "index": 257.59
       },
       {
         "date": "2026-09-10",
-        "index": 257.61
+        "index": 257.65
       },
       {
         "date": "2026-10-29",
-        "index": 303.26
+        "index": 303.3
       },
       {
         "date": "2026-11-05",
-        "index": 320.41
+        "index": 320.47
       },
       {
         "date": "2026-11-08",
-        "index": 326.68
+        "index": 326.73
       },
       {
         "date": "2026-11-12",
-        "index": 332.97
+        "index": 333.02
       },
       {
         "date": "2026-11-19",
-        "index": 321.13
+        "index": 321.18
       },
       {
         "date": "2026-11-26",
-        "index": 330.87
+        "index": 330.92
       },
       {
         "date": "2026-12-01",
-        "index": 340.15
+        "index": 340.21
       },
       {
         "date": "2026-12-03",
-        "index": 337.23
+        "index": 337.29
       },
       {
         "date": "2026-12-08",
-        "index": 344.51
+        "index": 344.57
       }
     ]
   },
@@ -8673,7 +8673,7 @@
         },
         {
           "date": "2026-11-12",
-          "index": 125.25
+          "index": 125.26
         },
         {
           "date": "2026-11-19",
@@ -8693,7 +8693,7 @@
         },
         {
           "date": "2026-12-08",
-          "index": 128.91
+          "index": 128.92
         }
       ],
       "365d": [
@@ -8707,7 +8707,7 @@
         },
         {
           "date": "2025-12-18",
-          "index": 101.79
+          "index": 101.8
         },
         {
           "date": "2025-12-25",
@@ -8719,7 +8719,7 @@
         },
         {
           "date": "2026-01-08",
-          "index": 99.74
+          "index": 99.75
         },
         {
           "date": "2026-01-15",
@@ -8731,47 +8731,47 @@
         },
         {
           "date": "2026-01-29",
-          "index": 138.29
+          "index": 138.3
         },
         {
           "date": "2026-02-05",
-          "index": 139.25
+          "index": 139.27
         },
         {
           "date": "2026-02-12",
-          "index": 138.74
+          "index": 138.75
         },
         {
           "date": "2026-02-19",
-          "index": 141.24
+          "index": 141.26
         },
         {
           "date": "2026-02-26",
-          "index": 168.52
+          "index": 168.55
         },
         {
           "date": "2026-03-05",
-          "index": 140.78
+          "index": 140.8
         },
         {
           "date": "2026-03-12",
-          "index": 145.45
+          "index": 145.47
         },
         {
           "date": "2026-03-19",
-          "index": 139.57
+          "index": 139.58
         },
         {
           "date": "2026-03-26",
-          "index": 141.59
+          "index": 141.61
         },
         {
           "date": "2026-04-02",
-          "index": 146.18
+          "index": 146.2
         },
         {
           "date": "2026-04-09",
-          "index": 145.83
+          "index": 145.84
         },
         {
           "date": "2026-04-16",
@@ -8819,7 +8819,7 @@
         },
         {
           "date": "2026-07-02",
-          "index": 122.33
+          "index": 122.34
         },
         {
           "date": "2026-07-09",
@@ -8827,7 +8827,7 @@
         },
         {
           "date": "2026-07-16",
-          "index": 122.23
+          "index": 122.24
         },
         {
           "date": "2026-07-23",
@@ -8835,7 +8835,7 @@
         },
         {
           "date": "2026-07-30",
-          "index": 126.07
+          "index": 126.08
         },
         {
           "date": "2026-08-06",
@@ -8851,11 +8851,11 @@
         },
         {
           "date": "2026-08-27",
-          "index": 129.86
+          "index": 129.87
         },
         {
           "date": "2026-09-03",
-          "index": 128.22
+          "index": 128.23
         },
         {
           "date": "2026-09-09",
@@ -8867,19 +8867,19 @@
         },
         {
           "date": "2026-10-29",
-          "index": 153.52
+          "index": 153.53
         },
         {
           "date": "2026-11-05",
-          "index": 161.66
+          "index": 161.67
         },
         {
           "date": "2026-11-08",
-          "index": 164.64
+          "index": 164.65
         },
         {
           "date": "2026-11-12",
-          "index": 167.54
+          "index": 167.55
         },
         {
           "date": "2026-11-19",
@@ -8891,15 +8891,15 @@
         },
         {
           "date": "2026-12-01",
-          "index": 170.63
+          "index": 170.64
         },
         {
           "date": "2026-12-03",
-          "index": 169.23
+          "index": 169.24
         },
         {
           "date": "2026-12-08",
-          "index": 172.74
+          "index": 172.75
         }
       ],
       "all": [
@@ -8925,11 +8925,11 @@
         },
         {
           "date": "2024-03-14",
-          "index": 104.83
+          "index": 104.84
         },
         {
           "date": "2024-03-21",
-          "index": 104.44
+          "index": 104.45
         },
         {
           "date": "2024-03-28",
@@ -8941,7 +8941,7 @@
         },
         {
           "date": "2024-04-11",
-          "index": 107.37
+          "index": 107.38
         },
         {
           "date": "2024-04-18",
@@ -8957,15 +8957,15 @@
         },
         {
           "date": "2024-05-09",
-          "index": 109.91
+          "index": 109.92
         },
         {
           "date": "2024-05-16",
-          "index": 111.37
+          "index": 111.38
         },
         {
           "date": "2024-05-23",
-          "index": 111.78
+          "index": 111.79
         },
         {
           "date": "2024-05-30",
@@ -8973,19 +8973,19 @@
         },
         {
           "date": "2024-06-06",
-          "index": 111.4
+          "index": 111.41
         },
         {
           "date": "2024-06-13",
-          "index": 113.55
+          "index": 113.56
         },
         {
           "date": "2024-06-20",
-          "index": 111.28
+          "index": 111.29
         },
         {
           "date": "2024-06-27",
-          "index": 109.71
+          "index": 109.72
         },
         {
           "date": "2024-07-04",
@@ -8993,55 +8993,55 @@
         },
         {
           "date": "2024-07-11",
-          "index": 166.33
+          "index": 166.36
         },
         {
           "date": "2024-07-18",
-          "index": 164.69
+          "index": 164.72
         },
         {
           "date": "2024-07-25",
-          "index": 164.95
+          "index": 164.98
         },
         {
           "date": "2024-08-01",
-          "index": 164.57
+          "index": 164.6
         },
         {
           "date": "2024-08-08",
-          "index": 165.94
+          "index": 165.97
         },
         {
           "date": "2024-08-15",
-          "index": 166.07
+          "index": 166.11
         },
         {
           "date": "2024-08-22",
-          "index": 159.21
+          "index": 159.24
         },
         {
           "date": "2024-08-29",
-          "index": 163.28
+          "index": 163.31
         },
         {
           "date": "2024-09-05",
-          "index": 165.29
+          "index": 165.32
         },
         {
           "date": "2024-09-12",
-          "index": 164.4
+          "index": 164.43
         },
         {
           "date": "2024-09-19",
-          "index": 152.44
+          "index": 152.47
         },
         {
           "date": "2024-09-26",
-          "index": 200.74
+          "index": 200.79
         },
         {
           "date": "2024-10-03",
-          "index": 203.6
+          "index": 203.65
         },
         {
           "date": "2024-10-10",
@@ -9061,435 +9061,435 @@
         },
         {
           "date": "2024-11-07",
-          "index": 131.1
+          "index": 131.11
         },
         {
           "date": "2024-11-14",
-          "index": 131.61
+          "index": 131.63
         },
         {
           "date": "2024-11-21",
-          "index": 135.69
+          "index": 135.71
         },
         {
           "date": "2024-11-28",
-          "index": 129.95
+          "index": 129.96
         },
         {
           "date": "2024-12-05",
-          "index": 132.01
+          "index": 132.02
         },
         {
           "date": "2024-12-12",
-          "index": 132.54
+          "index": 132.55
         },
         {
           "date": "2024-12-19",
-          "index": 139.55
+          "index": 139.57
         },
         {
           "date": "2024-12-26",
-          "index": 145.64
+          "index": 145.66
         },
         {
           "date": "2025-01-02",
-          "index": 145.47
+          "index": 145.49
         },
         {
           "date": "2025-01-09",
-          "index": 126.8
+          "index": 126.81
         },
         {
           "date": "2025-01-16",
-          "index": 127.51
+          "index": 127.52
         },
         {
           "date": "2025-01-23",
-          "index": 147.64
+          "index": 147.67
         },
         {
           "date": "2025-01-30",
-          "index": 168.79
+          "index": 168.83
         },
         {
           "date": "2025-02-06",
-          "index": 173.34
+          "index": 173.38
         },
         {
           "date": "2025-02-13",
-          "index": 176.97
+          "index": 177.0
         },
         {
           "date": "2025-02-20",
-          "index": 196.24
+          "index": 196.29
         },
         {
           "date": "2025-02-27",
-          "index": 196.45
+          "index": 196.5
         },
         {
           "date": "2025-03-06",
-          "index": 161.63
+          "index": 161.65
         },
         {
           "date": "2025-03-13",
-          "index": 160.7
+          "index": 160.73
         },
         {
           "date": "2025-03-20",
-          "index": 162.16
+          "index": 162.19
         },
         {
           "date": "2025-03-27",
-          "index": 161.73
+          "index": 161.76
         },
         {
           "date": "2025-04-03",
-          "index": 163.36
+          "index": 163.39
         },
         {
           "date": "2025-04-10",
-          "index": 143.12
+          "index": 143.14
         },
         {
           "date": "2025-04-17",
-          "index": 144.48
+          "index": 144.5
         },
         {
           "date": "2025-04-24",
-          "index": 145.04
+          "index": 145.06
         },
         {
           "date": "2025-05-01",
-          "index": 138.9
+          "index": 138.92
         },
         {
           "date": "2025-05-08",
-          "index": 151.4
+          "index": 151.42
         },
         {
           "date": "2025-05-15",
-          "index": 148.82
+          "index": 148.84
         },
         {
           "date": "2025-05-22",
-          "index": 149.95
+          "index": 149.97
         },
         {
           "date": "2025-05-29",
-          "index": 147.51
+          "index": 147.53
         },
         {
           "date": "2025-06-05",
-          "index": 148.15
+          "index": 148.17
         },
         {
           "date": "2025-06-12",
-          "index": 144.43
+          "index": 144.45
         },
         {
           "date": "2025-06-19",
-          "index": 144.2
+          "index": 144.21
         },
         {
           "date": "2025-06-26",
-          "index": 134.64
+          "index": 134.65
         },
         {
           "date": "2025-07-03",
-          "index": 133.07
+          "index": 133.08
         },
         {
           "date": "2025-07-10",
-          "index": 139.49
+          "index": 139.5
         },
         {
           "date": "2025-07-17",
-          "index": 139.4
+          "index": 139.41
         },
         {
           "date": "2025-07-24",
-          "index": 146.76
+          "index": 146.78
         },
         {
           "date": "2025-07-31",
-          "index": 150.73
+          "index": 150.74
         },
         {
           "date": "2025-08-07",
-          "index": 154.84
+          "index": 154.86
         },
         {
           "date": "2025-08-14",
-          "index": 149.19
+          "index": 149.2
         },
         {
           "date": "2025-08-21",
-          "index": 150.76
+          "index": 150.78
         },
         {
           "date": "2025-08-28",
-          "index": 156.28
+          "index": 156.3
         },
         {
           "date": "2025-09-04",
-          "index": 156.04
+          "index": 156.06
         },
         {
           "date": "2025-09-11",
-          "index": 161.19
+          "index": 161.2
         },
         {
           "date": "2025-09-18",
-          "index": 161.44
+          "index": 161.46
         },
         {
           "date": "2025-09-25",
-          "index": 164.94
+          "index": 164.95
         },
         {
           "date": "2025-10-02",
-          "index": 211.78
+          "index": 211.82
         },
         {
           "date": "2025-10-09",
-          "index": 249.4
+          "index": 249.45
         },
         {
           "date": "2025-10-16",
-          "index": 268.07
+          "index": 268.13
         },
         {
           "date": "2025-10-23",
-          "index": 195.27
+          "index": 195.3
         },
         {
           "date": "2025-10-30",
-          "index": 189.34
+          "index": 189.37
         },
         {
           "date": "2025-11-06",
-          "index": 198.2
+          "index": 198.23
         },
         {
           "date": "2025-11-13",
-          "index": 202.71
+          "index": 202.74
         },
         {
           "date": "2025-11-20",
-          "index": 206.12
+          "index": 206.15
         },
         {
           "date": "2025-11-27",
-          "index": 208.65
+          "index": 208.68
         },
         {
           "date": "2025-12-04",
-          "index": 191.87
+          "index": 191.9
         },
         {
           "date": "2025-12-08",
-          "index": 193.24
+          "index": 193.26
         },
         {
           "date": "2025-12-11",
-          "index": 194.2
+          "index": 194.23
         },
         {
           "date": "2025-12-18",
-          "index": 197.59
+          "index": 197.61
         },
         {
           "date": "2025-12-25",
-          "index": 197.22
+          "index": 197.25
         },
         {
           "date": "2026-01-01",
-          "index": 193.28
+          "index": 193.31
         },
         {
           "date": "2026-01-08",
-          "index": 193.95
+          "index": 193.97
         },
         {
           "date": "2026-01-15",
-          "index": 196.39
+          "index": 196.42
         },
         {
           "date": "2026-01-22",
-          "index": 208.14
+          "index": 208.18
         },
         {
           "date": "2026-01-29",
-          "index": 273.73
+          "index": 273.79
         },
         {
           "date": "2026-02-05",
-          "index": 275.56
+          "index": 275.62
         },
         {
           "date": "2026-02-12",
-          "index": 274.45
+          "index": 274.51
         },
         {
           "date": "2026-02-19",
-          "index": 279.52
+          "index": 279.59
         },
         {
           "date": "2026-02-26",
-          "index": 335.91
+          "index": 336.0
         },
         {
           "date": "2026-03-05",
-          "index": 278.18
+          "index": 278.24
         },
         {
           "date": "2026-03-12",
-          "index": 287.7
+          "index": 287.77
         },
         {
           "date": "2026-03-19",
-          "index": 275.09
+          "index": 275.15
         },
         {
           "date": "2026-03-26",
-          "index": 278.91
+          "index": 278.98
         },
         {
           "date": "2026-04-02",
-          "index": 288.05
+          "index": 288.12
         },
         {
           "date": "2026-04-09",
-          "index": 286.85
+          "index": 286.92
         },
         {
           "date": "2026-04-16",
-          "index": 250.08
+          "index": 250.12
         },
         {
           "date": "2026-04-23",
-          "index": 216.03
+          "index": 216.06
         },
         {
           "date": "2026-04-30",
-          "index": 212.56
+          "index": 212.59
         },
         {
           "date": "2026-05-07",
-          "index": 218.54
+          "index": 218.57
         },
         {
           "date": "2026-05-14",
-          "index": 217.26
+          "index": 217.28
         },
         {
           "date": "2026-05-21",
-          "index": 219.29
+          "index": 219.32
         },
         {
           "date": "2026-05-28",
-          "index": 224.23
+          "index": 224.26
         },
         {
           "date": "2026-06-04",
-          "index": 227.0
+          "index": 227.03
         },
         {
           "date": "2026-06-11",
-          "index": 222.54
+          "index": 222.56
         },
         {
           "date": "2026-06-18",
-          "index": 228.08
+          "index": 228.11
         },
         {
           "date": "2026-06-25",
-          "index": 226.28
+          "index": 226.31
         },
         {
           "date": "2026-07-02",
-          "index": 234.21
+          "index": 234.24
         },
         {
           "date": "2026-07-09",
-          "index": 236.35
+          "index": 236.39
         },
         {
           "date": "2026-07-16",
-          "index": 234.29
+          "index": 234.32
         },
         {
           "date": "2026-07-23",
-          "index": 237.18
+          "index": 237.21
         },
         {
           "date": "2026-07-30",
-          "index": 242.72
+          "index": 242.76
         },
         {
           "date": "2026-08-06",
-          "index": 242.01
+          "index": 242.05
         },
         {
           "date": "2026-08-13",
-          "index": 244.02
+          "index": 244.05
         },
         {
           "date": "2026-08-20",
-          "index": 253.03
+          "index": 253.07
         },
         {
           "date": "2026-08-27",
-          "index": 251.23
+          "index": 251.26
         },
         {
           "date": "2026-09-03",
-          "index": 248.02
+          "index": 248.05
         },
         {
           "date": "2026-09-09",
-          "index": 257.55
+          "index": 257.59
         },
         {
           "date": "2026-09-10",
-          "index": 257.61
+          "index": 257.65
         },
         {
           "date": "2026-10-29",
-          "index": 303.26
+          "index": 303.3
         },
         {
           "date": "2026-11-05",
-          "index": 320.41
+          "index": 320.47
         },
         {
           "date": "2026-11-08",
-          "index": 326.68
+          "index": 326.73
         },
         {
           "date": "2026-11-12",
-          "index": 332.97
+          "index": 333.02
         },
         {
           "date": "2026-11-19",
-          "index": 321.13
+          "index": 321.18
         },
         {
           "date": "2026-11-26",
-          "index": 330.87
+          "index": 330.92
         },
         {
           "date": "2026-12-01",
-          "index": 340.15
+          "index": 340.21
         },
         {
           "date": "2026-12-03",
-          "index": 337.23
+          "index": 337.29
         },
         {
           "date": "2026-12-08",
-          "index": 344.51
+          "index": 344.57
         }
       ]
     },
@@ -9519,11 +9519,11 @@
         },
         {
           "date": "2026-11-19",
-          "index": 112.39
+          "index": 112.34
         },
         {
           "date": "2026-11-26",
-          "index": 114.82
+          "index": 114.77
         },
         {
           "date": "2026-12-01",
@@ -9545,43 +9545,43 @@
         },
         {
           "date": "2026-09-10",
-          "index": 128.69
+          "index": 128.57
         },
         {
           "date": "2026-10-29",
-          "index": 95.88
+          "index": 95.98
         },
         {
           "date": "2026-11-05",
-          "index": 97.78
+          "index": 97.86
         },
         {
           "date": "2026-11-08",
-          "index": 103.9
+          "index": 103.96
         },
         {
           "date": "2026-11-12",
-          "index": 103.71
+          "index": 103.78
         },
         {
           "date": "2026-11-19",
-          "index": 116.78
+          "index": 116.8
         },
         {
           "date": "2026-11-26",
-          "index": 119.3
+          "index": 119.32
         },
         {
           "date": "2026-12-01",
-          "index": 106.46
+          "index": 106.53
         },
         {
           "date": "2026-12-03",
-          "index": 106.68
+          "index": 106.75
         },
         {
           "date": "2026-12-08",
-          "index": 106.06
+          "index": 106.13
         }
       ],
       "365d": [
@@ -9591,203 +9591,203 @@
         },
         {
           "date": "2025-12-11",
-          "index": 99.91
+          "index": 99.9
         },
         {
           "date": "2025-12-18",
-          "index": 99.74
+          "index": 99.73
         },
         {
           "date": "2025-12-25",
-          "index": 99.78
+          "index": 99.77
         },
         {
           "date": "2026-01-01",
-          "index": 100.42
+          "index": 100.41
         },
         {
           "date": "2026-01-08",
-          "index": 100.91
+          "index": 100.9
         },
         {
           "date": "2026-01-15",
-          "index": 43.3
+          "index": 43.42
         },
         {
           "date": "2026-01-22",
-          "index": 44.11
+          "index": 44.23
         },
         {
           "date": "2026-01-29",
-          "index": 44.74
+          "index": 44.86
         },
         {
           "date": "2026-02-05",
-          "index": 45.21
+          "index": 45.33
         },
         {
           "date": "2026-02-12",
-          "index": 41.36
+          "index": 41.49
         },
         {
           "date": "2026-02-19",
-          "index": 40.56
+          "index": 40.69
         },
         {
           "date": "2026-02-26",
-          "index": 41.66
+          "index": 41.79
         },
         {
           "date": "2026-03-05",
-          "index": 41.37
+          "index": 41.5
         },
         {
           "date": "2026-03-12",
-          "index": 44.01
+          "index": 44.14
         },
         {
           "date": "2026-03-19",
-          "index": 45.39
+          "index": 45.52
         },
         {
           "date": "2026-03-26",
-          "index": 44.97
+          "index": 45.1
         },
         {
           "date": "2026-04-02",
-          "index": 46.38
+          "index": 46.52
         },
         {
           "date": "2026-04-09",
-          "index": 45.85
+          "index": 45.99
         },
         {
           "date": "2026-04-16",
-          "index": 48.32
+          "index": 48.45
         },
         {
           "date": "2026-04-23",
-          "index": 49.69
+          "index": 49.83
         },
         {
           "date": "2026-04-30",
-          "index": 51.07
+          "index": 51.2
         },
         {
           "date": "2026-05-07",
-          "index": 52.2
+          "index": 52.33
         },
         {
           "date": "2026-05-14",
-          "index": 51.62
+          "index": 51.75
         },
         {
           "date": "2026-05-21",
-          "index": 51.79
+          "index": 51.92
         },
         {
           "date": "2026-05-28",
-          "index": 52.96
+          "index": 53.1
         },
         {
           "date": "2026-06-04",
-          "index": 55.98
+          "index": 56.12
         },
         {
           "date": "2026-06-11",
-          "index": 57.41
+          "index": 57.55
         },
         {
           "date": "2026-06-18",
-          "index": 58.9
+          "index": 59.04
         },
         {
           "date": "2026-06-25",
-          "index": 58.68
+          "index": 58.82
         },
         {
           "date": "2026-07-02",
-          "index": 57.18
+          "index": 57.31
         },
         {
           "date": "2026-07-09",
-          "index": 57.65
+          "index": 57.78
         },
         {
           "date": "2026-07-16",
-          "index": 58.14
+          "index": 58.27
         },
         {
           "date": "2026-07-23",
-          "index": 58.24
+          "index": 58.37
         },
         {
           "date": "2026-07-30",
-          "index": 58.55
+          "index": 58.69
         },
         {
           "date": "2026-08-06",
-          "index": 58.46
+          "index": 58.6
         },
         {
           "date": "2026-08-13",
-          "index": 60.04
+          "index": 60.17
         },
         {
           "date": "2026-08-20",
-          "index": 60.32
+          "index": 60.46
         },
         {
           "date": "2026-08-27",
-          "index": 61.05
+          "index": 61.19
         },
         {
           "date": "2026-09-03",
-          "index": 61.42
+          "index": 61.56
         },
         {
           "date": "2026-09-09",
-          "index": 62.3
+          "index": 62.44
         },
         {
           "date": "2026-09-10",
-          "index": 62.31
+          "index": 62.45
         },
         {
           "date": "2026-10-29",
-          "index": 65.2
+          "index": 65.39
         },
         {
           "date": "2026-11-05",
-          "index": 66.73
+          "index": 66.92
         },
         {
           "date": "2026-11-08",
-          "index": 71.19
+          "index": 71.36
         },
         {
           "date": "2026-11-12",
-          "index": 71.13
+          "index": 71.3
         },
         {
           "date": "2026-11-19",
-          "index": 80.34
+          "index": 80.5
         },
         {
           "date": "2026-11-26",
-          "index": 82.1
+          "index": 82.27
         },
         {
           "date": "2026-12-01",
-          "index": 72.89
-        },
-        {
-          "date": "2026-12-03",
           "index": 73.07
         },
         {
+          "date": "2026-12-03",
+          "index": 73.26
+        },
+        {
           "date": "2026-12-08",
-          "index": 72.72
+          "index": 72.9
         }
       ],
       "all": [
@@ -9797,7 +9797,7 @@
         },
         {
           "date": "2024-02-15",
-          "index": 98.47
+          "index": 98.48
         },
         {
           "date": "2024-02-22",
@@ -9813,571 +9813,571 @@
         },
         {
           "date": "2024-03-14",
-          "index": 60.33
+          "index": 60.48
         },
         {
           "date": "2024-03-21",
-          "index": 47.35
+          "index": 47.54
         },
         {
           "date": "2024-03-28",
-          "index": 58.92
+          "index": 59.07
         },
         {
           "date": "2024-04-04",
-          "index": 58.78
+          "index": 58.93
         },
         {
           "date": "2024-04-11",
-          "index": 56.68
+          "index": 56.84
         },
         {
           "date": "2024-04-18",
-          "index": 56.67
+          "index": 56.83
         },
         {
           "date": "2024-04-25",
-          "index": 57.49
+          "index": 57.65
         },
         {
           "date": "2024-05-02",
-          "index": 59.82
+          "index": 59.97
         },
         {
           "date": "2024-05-09",
-          "index": 48.8
+          "index": 48.99
         },
         {
           "date": "2024-05-16",
-          "index": 61.31
+          "index": 61.45
         },
         {
           "date": "2024-05-23",
-          "index": 50.03
+          "index": 50.21
         },
         {
           "date": "2024-05-30",
-          "index": 72.19
+          "index": 72.29
         },
         {
           "date": "2024-06-06",
-          "index": 50.91
+          "index": 51.1
         },
         {
           "date": "2024-06-13",
-          "index": 50.92
+          "index": 51.11
         },
         {
           "date": "2024-06-20",
-          "index": 50.69
+          "index": 50.88
         },
         {
           "date": "2024-06-27",
-          "index": 50.26
+          "index": 50.46
         },
         {
           "date": "2024-07-04",
-          "index": 62.13
+          "index": 62.28
         },
         {
           "date": "2024-07-11",
-          "index": 61.97
+          "index": 62.13
         },
         {
           "date": "2024-07-18",
-          "index": 49.63
+          "index": 49.84
         },
         {
           "date": "2024-07-25",
-          "index": 49.23
+          "index": 49.42
         },
         {
           "date": "2024-08-01",
-          "index": 318.18
+          "index": 317.42
         },
         {
           "date": "2024-08-08",
-          "index": 318.6
+          "index": 317.84
         },
         {
           "date": "2024-08-15",
-          "index": 318.54
+          "index": 317.77
         },
         {
           "date": "2024-08-22",
-          "index": 318.71
-        },
-        {
-          "date": "2024-08-29",
-          "index": 318.87
-        },
-        {
-          "date": "2024-09-05",
-          "index": 191.36
-        },
-        {
-          "date": "2024-09-12",
-          "index": 190.97
-        },
-        {
-          "date": "2024-09-19",
-          "index": 318.0
-        },
-        {
-          "date": "2024-09-26",
-          "index": 317.9
-        },
-        {
-          "date": "2024-10-03",
           "index": 317.94
         },
         {
+          "date": "2024-08-29",
+          "index": 318.1
+        },
+        {
+          "date": "2024-09-05",
+          "index": 191.05
+        },
+        {
+          "date": "2024-09-12",
+          "index": 190.67
+        },
+        {
+          "date": "2024-09-19",
+          "index": 317.23
+        },
+        {
+          "date": "2024-09-26",
+          "index": 317.14
+        },
+        {
+          "date": "2024-10-03",
+          "index": 317.18
+        },
+        {
           "date": "2024-10-10",
-          "index": 452.26
+          "index": 451.02
         },
         {
           "date": "2024-10-17",
-          "index": 452.4
+          "index": 451.16
         },
         {
           "date": "2024-10-24",
-          "index": 452.77
+          "index": 451.52
         },
         {
           "date": "2024-10-31",
-          "index": 453.18
+          "index": 451.94
         },
         {
           "date": "2024-11-07",
-          "index": 453.51
+          "index": 452.26
         },
         {
           "date": "2024-11-14",
-          "index": 453.74
+          "index": 452.5
         },
         {
           "date": "2024-11-21",
-          "index": 454.04
+          "index": 452.8
         },
         {
           "date": "2024-11-28",
-          "index": 454.41
+          "index": 453.17
         },
         {
           "date": "2024-12-05",
-          "index": 321.15
+          "index": 320.39
         },
         {
           "date": "2024-12-12",
-          "index": 321.46
+          "index": 320.69
         },
         {
           "date": "2024-12-19",
-          "index": 322.56
+          "index": 321.79
         },
         {
           "date": "2024-12-26",
-          "index": 323.14
+          "index": 322.37
         },
         {
           "date": "2025-01-02",
-          "index": 323.95
+          "index": 323.17
         },
         {
           "date": "2025-01-09",
-          "index": 325.33
+          "index": 324.54
         },
         {
           "date": "2025-01-16",
-          "index": 327.46
+          "index": 326.67
         },
         {
           "date": "2025-01-23",
-          "index": 329.37
+          "index": 328.57
         },
         {
           "date": "2025-01-30",
-          "index": 331.02
+          "index": 330.22
         },
         {
           "date": "2025-02-06",
-          "index": 332.8
+          "index": 331.98
         },
         {
           "date": "2025-02-13",
-          "index": 333.05
+          "index": 332.24
         },
         {
           "date": "2025-02-20",
-          "index": 334.48
+          "index": 333.67
         },
         {
           "date": "2025-02-27",
-          "index": 335.71
+          "index": 334.89
         },
         {
           "date": "2025-03-06",
-          "index": 336.82
+          "index": 335.99
         },
         {
           "date": "2025-03-13",
-          "index": 337.98
+          "index": 337.15
         },
         {
           "date": "2025-03-20",
-          "index": 338.43
+          "index": 337.61
         },
         {
           "date": "2025-03-27",
-          "index": 339.04
+          "index": 338.21
         },
         {
           "date": "2025-04-03",
-          "index": 339.37
+          "index": 338.54
         },
         {
           "date": "2025-04-10",
-          "index": 339.78
+          "index": 338.95
         },
         {
           "date": "2025-04-17",
-          "index": 340.11
+          "index": 339.28
         },
         {
           "date": "2025-04-24",
-          "index": 340.02
+          "index": 339.19
         },
         {
           "date": "2025-05-01",
-          "index": 71.59
+          "index": 71.72
         },
         {
           "date": "2025-05-08",
-          "index": 340.56
+          "index": 339.73
         },
         {
           "date": "2025-05-15",
-          "index": 340.45
+          "index": 339.62
         },
         {
           "date": "2025-05-22",
-          "index": 341.1
+          "index": 340.27
         },
         {
           "date": "2025-05-29",
-          "index": 341.72
+          "index": 340.89
         },
         {
           "date": "2025-06-05",
-          "index": 342.2
+          "index": 341.37
         },
         {
           "date": "2025-06-12",
-          "index": 342.02
+          "index": 341.2
         },
         {
           "date": "2025-06-19",
-          "index": 342.03
+          "index": 341.21
         },
         {
           "date": "2025-06-26",
-          "index": 72.78
+          "index": 72.93
         },
         {
           "date": "2025-07-03",
-          "index": 369.88
+          "index": 368.97
         },
         {
           "date": "2025-07-10",
-          "index": 356.74
+          "index": 355.89
         },
         {
           "date": "2025-07-17",
-          "index": 358.2
+          "index": 357.34
         },
         {
           "date": "2025-07-24",
-          "index": 359.01
+          "index": 358.15
         },
         {
           "date": "2025-07-31",
-          "index": 358.61
+          "index": 357.77
         },
         {
           "date": "2025-08-07",
-          "index": 360.06
+          "index": 359.21
         },
         {
           "date": "2025-08-14",
-          "index": 348.07
+          "index": 347.28
         },
         {
           "date": "2025-08-21",
-          "index": 361.42
+          "index": 360.58
         },
         {
           "date": "2025-08-28",
-          "index": 364.6
+          "index": 363.75
         },
         {
           "date": "2025-09-04",
-          "index": 366.84
+          "index": 366.0
         },
         {
           "date": "2025-09-11",
-          "index": 367.39
+          "index": 366.56
         },
         {
           "date": "2025-09-18",
-          "index": 370.14
+          "index": 369.29
         },
         {
           "date": "2025-09-25",
-          "index": 372.46
+          "index": 371.62
         },
         {
           "date": "2025-10-02",
-          "index": 373.48
+          "index": 372.64
         },
         {
           "date": "2025-10-09",
-          "index": 378.51
+          "index": 377.66
         },
         {
           "date": "2025-10-16",
-          "index": 378.64
+          "index": 377.79
         },
         {
           "date": "2025-10-23",
-          "index": 376.11
+          "index": 375.28
         },
         {
           "date": "2025-10-30",
-          "index": 378.63
+          "index": 377.79
         },
         {
           "date": "2025-11-06",
-          "index": 376.81
+          "index": 375.98
         },
         {
           "date": "2025-11-13",
-          "index": 377.33
+          "index": 376.5
         },
         {
           "date": "2025-11-20",
-          "index": 377.18
+          "index": 376.34
         },
         {
           "date": "2025-11-27",
-          "index": 363.66
+          "index": 362.88
         },
         {
           "date": "2025-12-04",
-          "index": 250.81
+          "index": 250.43
         },
         {
           "date": "2025-12-08",
-          "index": 252.47
+          "index": 252.09
         },
         {
           "date": "2025-12-11",
-          "index": 252.23
+          "index": 251.85
         },
         {
           "date": "2025-12-18",
-          "index": 251.82
+          "index": 251.44
         },
         {
           "date": "2025-12-25",
-          "index": 251.92
+          "index": 251.54
         },
         {
           "date": "2026-01-01",
-          "index": 253.55
+          "index": 253.16
         },
         {
           "date": "2026-01-08",
-          "index": 254.79
+          "index": 254.39
         },
         {
           "date": "2026-01-15",
-          "index": 109.19
+          "index": 109.32
         },
         {
           "date": "2026-01-22",
-          "index": 111.21
+          "index": 111.34
         },
         {
           "date": "2026-01-29",
-          "index": 112.81
+          "index": 112.93
         },
         {
           "date": "2026-02-05",
-          "index": 114.02
+          "index": 114.14
         },
         {
           "date": "2026-02-12",
-          "index": 104.28
+          "index": 104.43
         },
         {
           "date": "2026-02-19",
-          "index": 102.27
+          "index": 102.43
         },
         {
           "date": "2026-02-26",
-          "index": 105.05
+          "index": 105.21
         },
         {
           "date": "2026-03-05",
-          "index": 104.3
+          "index": 104.47
         },
         {
           "date": "2026-03-12",
-          "index": 110.98
+          "index": 111.13
         },
         {
           "date": "2026-03-19",
-          "index": 114.47
+          "index": 114.61
         },
         {
           "date": "2026-03-26",
-          "index": 113.4
+          "index": 113.54
         },
         {
           "date": "2026-04-02",
-          "index": 116.97
+          "index": 117.11
         },
         {
           "date": "2026-04-09",
-          "index": 115.63
+          "index": 115.78
         },
         {
           "date": "2026-04-16",
-          "index": 121.85
+          "index": 121.99
         },
         {
           "date": "2026-04-23",
-          "index": 125.33
+          "index": 125.45
         },
         {
           "date": "2026-04-30",
-          "index": 128.8
+          "index": 128.91
         },
         {
           "date": "2026-05-07",
-          "index": 131.64
+          "index": 131.75
         },
         {
           "date": "2026-05-14",
-          "index": 130.18
+          "index": 130.29
         },
         {
           "date": "2026-05-21",
-          "index": 130.6
+          "index": 130.72
         },
         {
           "date": "2026-05-28",
-          "index": 133.56
+          "index": 133.67
         },
         {
           "date": "2026-06-04",
-          "index": 141.21
+          "index": 141.29
         },
         {
           "date": "2026-06-11",
-          "index": 144.81
+          "index": 144.9
         },
         {
           "date": "2026-06-18",
-          "index": 148.58
+          "index": 148.66
         },
         {
           "date": "2026-06-25",
-          "index": 148.03
+          "index": 148.11
         },
         {
           "date": "2026-07-02",
-          "index": 144.21
+          "index": 144.3
         },
         {
           "date": "2026-07-09",
-          "index": 145.4
+          "index": 145.49
         },
         {
           "date": "2026-07-16",
-          "index": 146.65
+          "index": 146.73
         },
         {
           "date": "2026-07-23",
-          "index": 146.91
+          "index": 147.0
         },
         {
           "date": "2026-07-30",
-          "index": 147.68
+          "index": 147.78
         },
         {
           "date": "2026-08-06",
-          "index": 147.45
+          "index": 147.56
         },
         {
           "date": "2026-08-13",
-          "index": 151.44
+          "index": 151.54
         },
         {
           "date": "2026-08-20",
-          "index": 152.16
+          "index": 152.26
         },
         {
           "date": "2026-08-27",
-          "index": 153.99
+          "index": 154.08
         },
         {
           "date": "2026-09-03",
-          "index": 154.93
+          "index": 155.02
         },
         {
           "date": "2026-09-09",
-          "index": 157.14
+          "index": 157.23
         },
         {
           "date": "2026-09-10",
-          "index": 157.15
+          "index": 157.25
         },
         {
           "date": "2026-10-29",
-          "index": 164.45
+          "index": 164.66
         },
         {
           "date": "2026-11-05",
-          "index": 168.33
+          "index": 168.52
         },
         {
           "date": "2026-11-08",
-          "index": 179.58
+          "index": 179.74
         },
         {
           "date": "2026-11-12",
-          "index": 179.44
+          "index": 179.59
         },
         {
           "date": "2026-11-19",
-          "index": 202.72
+          "index": 202.8
         },
         {
           "date": "2026-11-26",
-          "index": 207.17
+          "index": 207.26
         },
         {
           "date": "2026-12-01",
-          "index": 183.87
+          "index": 184.05
         },
         {
           "date": "2026-12-03",
-          "index": 184.34
+          "index": 184.51
         },
         {
           "date": "2026-12-08",
-          "index": 183.45
+          "index": 183.62
         }
       ]
     },
