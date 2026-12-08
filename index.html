@@ -162,6 +162,37 @@ tbody tr:hover{background:rgba(120,153,173,.12)}
   .performance-card .label{font-size:10px}
   .news-tag{font-size:8px;padding:2px 4px}
 }
+
+/* Readability / contrast pass: keep the watercolor palette, darken all supporting text */
+:root{
+  --muted:#5d554b;
+  --text:#35434b;
+  --green:#356644;
+  --red:#a64036;
+  --gold:#76591f;
+  --blue:#3f6278;
+}
+body{color:var(--text)}
+.muted,.hint,.label,.overview-note,.category-subtitle{color:var(--muted)}
+.eyebrow,.news-kicker{color:#914b3e}
+.pill,.tab{color:#5c5145}
+.tabs button{color:#554939}
+th{color:#5c5145}
+.set-table .set-sub,.set-date,#sets-count{color:#5f554b}
+.set-kind{color:#5d4c37}
+.foot{color:#5f554b}
+.news-link{color:#35434b}
+.news-meta{color:#62584d}
+.news-tag{color:#45634c}
+.news-tag.market{color:#873e34}
+.news-tag.releases{color:#70561f}
+.index-return,.value{color:#3f596b}
+.performance-card .value{color:#3f596b}
+.up{color:#356644}
+.down{color:#a64036}
+.detail-back,.card-reset{color:#59452e}
+.sort-mark{color:#914b3e}
+
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div class="logo">PTC</div><div><div class="eyebrow">PARTY TIME CARDS PRESENTS</div><h1>PTC Market Watch</h1><div class="muted">The English Pokémon TCG market, at a glance.</div></div></div><div class="pill" id="status">Waiting for first import</div></header>
 
