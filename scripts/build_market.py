@@ -62,6 +62,8 @@ SPECIAL_PATTERNS = (
     r"first partner collection", r"miscellaneous cards", r"e-reader sample",
 )
 def classify_group(name):
+    if "miscellaneous cards" in name.lower():
+        return None
     if any(re.search(p, name, re.I) for p in PROMO_PATTERNS):
         return "promos"
     if any(re.search(p, name, re.I) for p in SPECIAL_PATTERNS):
@@ -128,7 +130,8 @@ def main():
 
         candidates = [
             product for product in products
-            if not re.search(
+            if any(x.get("name") == "Number" and x.get("value") for x in product.get("extendedData", []))
+            and not re.search(
                 r"booster box|booster pack|elite trainer box|collection box|theme deck|starter deck|display|case|tin|playmat|sleeve|binder|figure",
                 str(product.get("name") or ""), re.I
             )
@@ -136,25 +139,27 @@ def main():
         regular_total = 0.0
         master_total = 0.0
         priced_count = 0
+        cards_out = []
 
         for product in candidates:
             product_id = product.get("productId")
             if product_id in seen_product_ids:
                 continue
             variants = price_map.get(product_id, {})
+            ext = {x.get("name"): x.get("value") for x in product.get("extendedData", [])}
+            regular = next((variants[key] for key in ("Normal", "Holofoil", "Reverse Holofoil") if key in variants), next(iter(variants.values()), None))
+            cards_out.append({"id": product_id, "name": product.get("name", "Unknown"), "number": ext.get("Number", ""), "rarity": ext.get("Rarity", ""), "image": product.get("imageUrl", ""), "regular_price": regular, "variants": variants})
             if not variants:
                 continue
             seen_product_ids.add(product_id)
             # Prefer the standard non-foil printing; fall back only if absent.
-            regular = next(
-                (variants[key] for key in ("Normal", "Holofoil", "Reverse Holofoil") if key in variants),
-                next(iter(variants.values()))
-            )
             regular_total += regular
             master_total += sum(variants.values())
             priced_count += 1
 
         if candidates:
+            (DATA / "cards").mkdir(parents=True, exist_ok=True)
+            (DATA / "cards" / f"{group_id}.json").write_text(json.dumps({"set_id": group_id, "set_name": name, "cards": cards_out}, indent=2) + "\\n")
             buckets[category].append({
                 "id": group_id,
                 "category": category,
@@ -194,7 +199,7 @@ def main():
     snapshots = [snapshots_by_date[key] for key in sorted(snapshots_by_date)]
 
     for current in sets:
-        for days, key in ((7, "change_7d"), (30, "change_30d"), (90, "change_90d")):
+        for days, key in ((7, "change_7d"), (30, "change_30d"), (90, "change_90d"), (365, "change_365d")):
             cutoff = datetime.fromisoformat(today).date() - timedelta(days=days)
             prior = [snap for snap in snapshots if date_of(snap) <= cutoff]
             if prior:
@@ -257,7 +262,7 @@ def main():
         "regular_market_value": main_summary["market_value"],
         "change_7d": summary_changes["change_7d"],
         "change_30d": summary_changes["change_30d"],
-        "change_90d": summary_changes["change_90d"],
+        "change_90d": summary_changes["change_90d"],\n        "change_365d": summary_changes.get("change_365d"),
         "set_count": main_summary["set_count"],
         "card_count": main_summary["card_count"],
         "priced_count": main_summary["priced_count"],
