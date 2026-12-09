@@ -21,3 +21,5 @@ jobs:
         env:
           REEF_API_KEY: ${{ secrets.REEF_API_KEY }}
         run: python scripts/test_alt_psa10_movers.py
+
+# Isolated diagnostic workflow; no website deployment.
