@@ -104,7 +104,7 @@ def main():
             # ALT often separates the Pokémon/card subject from its print treatment.
             identity = subject or alt_name
             combined = identity + variety
-            if local_name == identity or local_name == combined or local_name in alt_name:
+            if local_name == identity or local_name == combined:
                 exact.append(row)
         unique = {r.get("card_id"): r for r in exact if r.get("card_id")}
         if len(unique) == 1:
@@ -127,76 +127,65 @@ def main():
             print("ALT_CANDIDATES_FOR_NUMBER " + json.dumps([{k:r.get(k) for k in ("name","set","number","year","variety","subject","language","language_name","card_language")} for r in by_number.get(n, [])[:12]], ensure_ascii=False))
     if ambiguous:
         print("AMBIGUOUS_SAMPLE " + json.dumps(ambiguous[:12], ensure_ascii=False))
-    if not matches:
-        raise SystemExit("No exact matches; stopping before any sales requests.")
-    if len(matches) < 50:
-        print("MATCH_COVERAGE_TOO_LOW_FOR_BULK_TEST: stopping before additional sales requests until the catalog match is resolved.")
-        raise SystemExit(0)
+    # Search exact local checklist entries individually when broad set search missed them.
+    credit_response = SESSION.get("https://api.reefapi.com/account/v1/credits", timeout=30)
+    credit_response.raise_for_status()
+    credit_body = credit_response.json()
+    credit_data = credit_body.get("data") or credit_body
+    remaining = credit_data.get("remaining")
+    print(f"CREDITS_BEFORE_TARGETED_SEARCH remaining={remaining}")
 
-    ids = [m["alt"]["card_id"] for m in matches]
-    sales_total = 0
-    cards_with_sales = 0
-    batch_reports = []
-    for start in range(0, len(ids), 20):
-        batch = ids[start:start + 20]
-        result = call("card_sales_bulk", {
-            "card_ids": batch,
-            "grade": "PSA 10",
-            "skipped": "exclude",
-            "sort": "date_desc",
+    pending_cards = [x for x in local_cards if not any(m["local"].get("id") == x.get("id") for m in matches)]
+    max_targeted = len(pending_cards)
+    if remaining is not None:
+        max_targeted = min(max_targeted, max(0, (int(remaining) - 150) // 3))
+    targeted_matches, targeted_ambiguous = [], []
+    targeted_checked = pending_cards[:max_targeted]
+    for idx, card in enumerate(targeted_checked, 1):
+        number = card_number(card.get("number"))
+        query = f"{SET_NAME} {card.get('name', '')} {number}"
+        result = call("search", {
+            "query": query,
+            "category": "pokemon",
+            "year_min": YEAR,
+            "year_max": YEAR,
+            "enrich": False,
             "page": 1,
-            "limit": 1000
+            "limit": 50
         })
-        data = result.get("data") or {}
-        # Only inspect response structure and counts; never print or persist transaction values.
-        containers = []
-        if isinstance(data, dict):
-            for key in ("cards", "results", "rows", "sales"):
-                value = data.get(key)
-                if isinstance(value, (list, dict)):
-                    containers.append((key, value))
-        batch_sale_count = 0
-        batch_cards_with_sales = 0
-        card_shape_sample = []
-        shape = {}
-        for key, value in containers:
-            if isinstance(value, list):
-                shape[key] = {"type": "list", "items": len(value)}
-                for item in value:
-                    if isinstance(item, dict):
-                        if len(card_shape_sample) < 2:
-                            card_shape_sample.append({k: (type(v).__name__, len(v) if isinstance(v, (list, dict)) else None) for k, v in item.items()})
-                        sale_list = next((item.get(k) for k in ("sales", "rows", "results") if isinstance(item.get(k), list)), None)
-                        if sale_list is not None:
-                            batch_sale_count += len(sale_list)
-                            batch_cards_with_sales += bool(sale_list)
-                        elif key == "sales":
-                            batch_sale_count += 1
-            else:
-                shape[key] = {"type": "object", "keys": list(value.keys())[:12]}
-                for item in value.values():
-                    if isinstance(item, dict):
-                        sale_list = next((item.get(k) for k in ("sales", "rows", "results") if isinstance(item.get(k), list)), None)
-                        if sale_list is not None:
-                            batch_sale_count += len(sale_list)
-                            batch_cards_with_sales += bool(sale_list)
-        sales_total += batch_sale_count
-        cards_with_sales += batch_cards_with_sales
-        batch_reports.append({
-            "cards_requested": len(batch),
-            "top_level_data_keys": list(data.keys())[:20] if isinstance(data, dict) else [],
-            "response_shape": shape,
-            "card_item_shapes": card_shape_sample,
-            "sales_count_detected": batch_sale_count,
-            "cards_with_sales_detected": batch_cards_with_sales,
-            "api_record_count": (result.get("meta") or {}).get("record_count")
-        })
-        print("SALES_BATCH " + json.dumps(batch_reports[-1]))
-        time.sleep(0.2)
+        candidates = []
+        for row in get_rows(result.get("data")):
+            set_text = str(row.get("set") or "")
+            combined_text = set_text + " " + str(row.get("name") or "") + " " + str(row.get("variety") or "")
+            if "chilling reign" not in set_text.lower():
+                continue
+            if re.search(r"\\b(japanese|korean|spanish|french|german|italian|portuguese|chinese)\\b", combined_text, re.I):
+                continue
+            if card_number(row.get("number")) != number:
+                continue
+            local_base = re.sub(r"\\s*\\([^)]*\\)\\s*", "", str(card.get("name") or ""))
+            local_norm = norm(local_base)
+            subject_norm = norm(row.get("subject"))
+            if local_norm == subject_norm:
+                candidates.append(row)
+        unique = {r.get("card_id"): r for r in candidates if r.get("card_id")}
+        if len(unique) == 1:
+            targeted_matches.append({"local": card, "alt": next(iter(unique.values()))})
+        elif len(unique) > 1:
+            targeted_ambiguous.append({"number": card.get("number"), "name": card.get("name"), "candidates": len(unique)})
+        if idx % 20 == 0:
+            print(f"TARGETED_PROGRESS checked={idx}/{len(targeted_checked)} matched={len(targeted_matches)} ambiguous={len(targeted_ambiguous)}")
+        time.sleep(0.12)
 
-    print(f"PSA10_SALES_TEST_COMPLETE matched_cards={len(matches)} batches={len(batch_reports)} detected_sales={sales_total} cards_with_sales_detected={cards_with_sales}")
-    print("NOTE: No ALT sales records or prices were written to the public repository.")
-    print("NOTE: This validation is not publication approval; confirm source-data display/redistribution permissions first.")
+    all_matches = matches + targeted_matches
+    matched_local_ids = {m["local"].get("id") for m in all_matches}
+    final_unmatched = [c for c in local_cards if c.get("id") not in matched_local_ids and not any(a.get("number") == c.get("number") for a in targeted_ambiguous)]
+    print(f"TARGETED_SEARCH checked={len(targeted_checked)} newly_matched={len(targeted_matches)} ambiguous={len(targeted_ambiguous)}")
+    print(f"FINAL_MATCHING matched={len(all_matches)} of {len(local_cards)} unmatched={len(final_unmatched)} ambiguous={len(ambiguous) + len(targeted_ambiguous)}")
+    if targeted_ambiguous:
+        print("TARGETED_AMBIGUOUS_SAMPLE " + json.dumps(targeted_ambiguous[:10], ensure_ascii=False))
+    print("NOTE: This matching run does not write ALT sales data or prices to the public repository.")
+    print("NOTE: Do not publish transaction data until ReefAPI/source display permissions are confirmed.")
 
 if __name__ == "__main__":
     main()
