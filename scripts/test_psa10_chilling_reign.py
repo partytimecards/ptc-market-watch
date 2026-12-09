@@ -163,7 +163,7 @@ def main():
                 continue
             if card_number(row.get("number")) != number:
                 continue
-            local_base = re.sub(r"\\s*\\([^)]*\\)\\s*", "", str(card.get("name") or ""))
+            local_base = re.sub(r"\s*\([^)]*\)\s*", "", str(card.get("name") or ""))
             local_norm = norm(local_base)
             subject_norm = norm(row.get("subject"))
             if local_norm == subject_norm:
