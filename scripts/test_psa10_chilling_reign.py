@@ -60,9 +60,9 @@ def main():
     alt_rows = []
     page = 1
     page_meta = []
-    while page <= 100:
+    while page <= 30:
         result = call("search", {
-            "query": SET_NAME + " English",
+            "query": SET_NAME,
             "category": "pokemon",
             "year_min": YEAR,
             "year_max": YEAR,
@@ -128,6 +128,9 @@ def main():
         print("AMBIGUOUS_SAMPLE " + json.dumps(ambiguous[:12], ensure_ascii=False))
     if not matches:
         raise SystemExit("No exact matches; stopping before any sales requests.")
+    if len(matches) < 50:
+        print("MATCH_COVERAGE_TOO_LOW_FOR_BULK_TEST: stopping before additional sales requests until the catalog match is resolved.")
+        raise SystemExit(0)
 
     ids = [m["alt"]["card_id"] for m in matches]
     sales_total = 0
