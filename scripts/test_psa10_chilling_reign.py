@@ -94,7 +94,8 @@ def main():
     for card in local_cards:
         number = card_number(card.get("number"))
         candidates = by_number.get(number, []) if number else []
-        local_name = norm(card.get("name"))
+        local_base_name = re.sub(r"\\s*\\([^)]*\\)\\s*", "", str(card.get("name") or ""))
+        local_name = norm(local_base_name)
         exact = []
         for row in candidates:
             subject = norm(row.get("subject"))
