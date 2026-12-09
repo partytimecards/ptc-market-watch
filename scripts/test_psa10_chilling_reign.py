@@ -60,9 +60,9 @@ def main():
     alt_rows = []
     page = 1
     page_meta = []
-    while page <= 20:
+    while page <= 100:
         result = call("search", {
-            "query": SET_NAME,
+            "query": SET_NAME + " English",
             "category": "pokemon",
             "year_min": YEAR,
             "year_max": YEAR,
@@ -82,7 +82,7 @@ def main():
     for row in alt_rows:
         set_text = str(row.get("set") or "")
         row_year = row.get("year")
-        if "chilling reign" in set_text.lower() and (row_year is None or int(row_year) == YEAR):
+        if "chilling reign" in set_text.lower() and (row_year is None or int(row_year) == YEAR) and not re.search(r"\\b(japanese|korean|spanish|french|german|italian|portuguese|chinese)\\b", set_text + " " + str(row.get("name") or ""), re.I):
             scoped.append(row)
 
     # Match on set + collector number + card identity. Never choose among ambiguous candidates.
@@ -116,6 +116,8 @@ def main():
 
     print(f"ALT_SEARCH pages={len(page_meta)} rows={len(alt_rows)} chilling_reign_rows={len(scoped)}")
     print("ALT_SEARCH_PAGE_COUNTS " + json.dumps(page_meta))
+    for sample_number in ("1", "7", "160", "199"):
+        print("NUMBER_CANDIDATES " + sample_number + " " + json.dumps([{k:r.get(k) for k in ("name","set","number","year","variety","subject")} for r in by_number.get(sample_number, [])[:12]], ensure_ascii=False))
     print(f"MATCHING exact_matches={len(matches)} unmatched={len(unmatched)} ambiguous={len(ambiguous)}")
     if unmatched:
         print("UNMATCHED_SAMPLE " + json.dumps(unmatched[:12], ensure_ascii=False))
