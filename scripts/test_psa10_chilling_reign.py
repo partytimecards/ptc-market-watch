@@ -119,6 +119,9 @@ def main():
     print(f"MATCHING exact_matches={len(matches)} unmatched={len(unmatched)} ambiguous={len(ambiguous)}")
     if unmatched:
         print("UNMATCHED_SAMPLE " + json.dumps(unmatched[:12], ensure_ascii=False))
+        for local_sample in unmatched[:3]:
+            n = card_number(local_sample.get("number"))
+            print("ALT_CANDIDATES_FOR_NUMBER " + json.dumps([{k:r.get(k) for k in ("name","set","number","year","variety","subject","language","language_name","card_language")} for r in by_number.get(n, [])[:12]], ensure_ascii=False))
     if ambiguous:
         print("AMBIGUOUS_SAMPLE " + json.dumps(ambiguous[:12], ensure_ascii=False))
     if not matches:
@@ -148,12 +151,15 @@ def main():
                     containers.append((key, value))
         batch_sale_count = 0
         batch_cards_with_sales = 0
+        card_shape_sample = []
         shape = {}
         for key, value in containers:
             if isinstance(value, list):
                 shape[key] = {"type": "list", "items": len(value)}
                 for item in value:
                     if isinstance(item, dict):
+                        if len(card_shape_sample) < 2:
+                            card_shape_sample.append({k: (type(v).__name__, len(v) if isinstance(v, (list, dict)) else None) for k, v in item.items()})
                         sale_list = next((item.get(k) for k in ("sales", "rows", "results") if isinstance(item.get(k), list)), None)
                         if sale_list is not None:
                             batch_sale_count += len(sale_list)
@@ -174,6 +180,7 @@ def main():
             "cards_requested": len(batch),
             "top_level_data_keys": list(data.keys())[:20] if isinstance(data, dict) else [],
             "response_shape": shape,
+            "card_item_shapes": card_shape_sample,
             "sales_count_detected": batch_sale_count,
             "cards_with_sales_detected": batch_cards_with_sales,
             "api_record_count": (result.get("meta") or {}).get("record_count")
