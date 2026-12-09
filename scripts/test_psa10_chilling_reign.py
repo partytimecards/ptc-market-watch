@@ -82,7 +82,7 @@ def main():
     for row in alt_rows:
         set_text = str(row.get("set") or "")
         row_year = row.get("year")
-        if "chilling reign" in set_text.lower() and (row_year is None or int(row_year) == YEAR) and not re.search(r"\\b(japanese|korean|spanish|french|german|italian|portuguese|chinese)\\b", set_text + " " + str(row.get("name") or ""), re.I):
+        if "chilling reign" in set_text.lower() and (row_year is None or int(row_year) == YEAR) and not re.search(r"\b(japanese|korean|spanish|french|german|italian|portuguese|chinese)\b", set_text + " " + str(row.get("name") or ""), re.I):
             scoped.append(row)
 
     # Match on set + collector number + card identity. Never choose among ambiguous candidates.
@@ -94,7 +94,7 @@ def main():
     for card in local_cards:
         number = card_number(card.get("number"))
         candidates = by_number.get(number, []) if number else []
-        local_base_name = re.sub(r"\\s*\\([^)]*\\)\\s*", "", str(card.get("name") or ""))
+        local_base_name = re.sub(r"\s*\([^)]*\)\s*", "", str(card.get("name") or ""))
         local_name = norm(local_base_name)
         exact = []
         for row in candidates:
