@@ -19,10 +19,8 @@
       "number": "002/012",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/275058_200w.jpg",
-      "regular_price": 6.0,
-      "variants": {
-        "Holofoil": 6.0
-      }
+      "regular_price": null,
+      "variants": {}
     },
     {
       "id": 275059,
