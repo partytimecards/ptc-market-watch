@@ -19,9 +19,9 @@
       "number": "43/106",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/83713_200w.jpg",
-      "regular_price": 4.72,
+      "regular_price": 4.8,
       "variants": {
-        "Normal": 4.72,
+        "Normal": 4.8,
         "Reverse Holofoil": 17.9
       }
     },
@@ -487,9 +487,9 @@
       "number": "32/106",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86265_200w.jpg",
-      "regular_price": 2.37,
+      "regular_price": 2.39,
       "variants": {
-        "Normal": 2.37,
+        "Normal": 2.39,
         "Reverse Holofoil": 49.82
       }
     },
@@ -563,7 +563,7 @@
       "regular_price": 14.05,
       "variants": {
         "Normal": 14.05,
-        "Holofoil": 20.54
+        "Holofoil": 20.7
       }
     },
     {
@@ -572,9 +572,9 @@
       "number": "34/106",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86806_200w.jpg",
-      "regular_price": 20.87,
+      "regular_price": 20.78,
       "variants": {
-        "Normal": 20.87,
+        "Normal": 20.78,
         "Reverse Holofoil": 92.0
       }
     },
@@ -752,9 +752,9 @@
       "number": "56/106",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87610_200w.jpg",
-      "regular_price": 8.58,
+      "regular_price": 8.73,
       "variants": {
-        "Normal": 8.58,
+        "Normal": 8.73,
         "Reverse Holofoil": 110.45
       }
     },
@@ -767,7 +767,7 @@
       "regular_price": 1.95,
       "variants": {
         "Normal": 1.95,
-        "Reverse Holofoil": 26.27
+        "Reverse Holofoil": 23.49
       }
     },
     {
@@ -824,10 +824,10 @@
       "number": "80/106",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87889_200w.jpg",
-      "regular_price": 0.5,
+      "regular_price": 0.51,
       "variants": {
-        "Normal": 0.5,
-        "Reverse Holofoil": 25.69
+        "Normal": 0.51,
+        "Reverse Holofoil": 25.0
       }
     },
     {
@@ -884,9 +884,9 @@
       "number": "82/106",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/88382_200w.jpg",
-      "regular_price": 0.35,
+      "regular_price": 0.36,
       "variants": {
-        "Normal": 0.35,
+        "Normal": 0.36,
         "Reverse Holofoil": 10.56
       }
     },
@@ -968,8 +968,9 @@
       "number": "99/106",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/88675_200w.jpg",
-      "regular_price": 176.66,
+      "regular_price": 130.0,
       "variants": {
+        "Normal": 130.0,
         "Holofoil": 176.66
       }
     },
@@ -1051,9 +1052,9 @@
       "number": "63/106",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89184_200w.jpg",
-      "regular_price": 0.88,
+      "regular_price": 0.89,
       "variants": {
-        "Normal": 0.88,
+        "Normal": 0.89,
         "Reverse Holofoil": 44.52
       }
     },
@@ -1099,9 +1100,9 @@
       "number": "67/106",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89655_200w.jpg",
-      "regular_price": 2.08,
+      "regular_price": 2.06,
       "variants": {
-        "Normal": 2.08,
+        "Normal": 2.06,
         "Reverse Holofoil": 26.96
       }
     },
@@ -1159,10 +1160,10 @@
       "number": "70/106",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/90037_200w.jpg",
-      "regular_price": 1.07,
+      "regular_price": 1.08,
       "variants": {
-        "Normal": 1.07,
-        "Reverse Holofoil": 126.6
+        "Normal": 1.08,
+        "Reverse Holofoil": 133.25
       }
     },
     {
@@ -1183,9 +1184,9 @@
       "number": "71/106",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/90416_200w.jpg",
-      "regular_price": 0.64,
+      "regular_price": 0.62,
       "variants": {
-        "Normal": 0.64,
+        "Normal": 0.62,
         "Reverse Holofoil": 52.46
       }
     },
