@@ -44,10 +44,10 @@
       "number": "4/34",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/97050_200w.jpg",
-      "regular_price": 0.93,
+      "regular_price": 0.95,
       "variants": {
-        "Normal": 0.93,
-        "Reverse Holofoil": 8.48
+        "Normal": 0.95,
+        "Reverse Holofoil": 8.34
       }
     },
     {
@@ -139,9 +139,9 @@
       "number": "12/34",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/97058_200w.jpg",
-      "regular_price": 2.85,
+      "regular_price": 2.76,
       "variants": {
-        "Normal": 2.85,
+        "Normal": 2.76,
         "Reverse Holofoil": 12.23
       }
     },
@@ -163,9 +163,9 @@
       "number": "14/34",
       "rarity": "Holo Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/97060_200w.jpg",
-      "regular_price": 3.32,
+      "regular_price": 3.4,
       "variants": {
-        "Holofoil": 3.32,
+        "Holofoil": 3.4,
         "Reverse Holofoil": 11.5
       }
     },
@@ -198,9 +198,9 @@
       "number": "16/34",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/97063_200w.jpg",
-      "regular_price": 1.8,
+      "regular_price": 1.85,
       "variants": {
-        "Normal": 1.8,
+        "Normal": 1.85,
         "Reverse Holofoil": 10.99
       }
     },
@@ -225,7 +225,7 @@
       "regular_price": 3.0,
       "variants": {
         "Normal": 3.0,
-        "Reverse Holofoil": 10.2
+        "Reverse Holofoil": 10.0
       }
     },
     {
@@ -246,9 +246,9 @@
       "number": "21/34",
       "rarity": "Holo Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/97067_200w.jpg",
-      "regular_price": 5.6,
+      "regular_price": 5.64,
       "variants": {
-        "Holofoil": 5.6,
+        "Holofoil": 5.64,
         "Reverse Holofoil": 13.97
       }
     },
@@ -378,9 +378,9 @@
       "number": "32/34",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/97078_200w.jpg",
-      "regular_price": 2.47,
+      "regular_price": 2.5,
       "variants": {
-        "Normal": 2.47,
+        "Normal": 2.5,
         "Reverse Holofoil": 6.74
       }
     },
