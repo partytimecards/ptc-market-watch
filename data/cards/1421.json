@@ -41,9 +41,9 @@
       "number": "DP13",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/84019_200w.jpg",
-      "regular_price": 21.57,
+      "regular_price": 28.14,
       "variants": {
-        "Holofoil": 21.57
+        "Holofoil": 28.14
       }
     },
     {
@@ -217,9 +217,9 @@
       "number": "DP33",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/85039_200w.jpg",
-      "regular_price": 33.79,
+      "regular_price": 36.65,
       "variants": {
-        "Holofoil": 33.79
+        "Holofoil": 36.65
       }
     },
     {
@@ -316,9 +316,9 @@
       "number": "DP20",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87057_200w.jpg",
-      "regular_price": 20.11,
+      "regular_price": 20.45,
       "variants": {
-        "Holofoil": 20.11
+        "Holofoil": 20.45
       }
     },
     {
@@ -658,8 +658,10 @@
       "number": "53/127",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/187216_200w.jpg",
-      "regular_price": null,
-      "variants": {}
+      "regular_price": 985.0,
+      "variants": {
+        "Normal": 985.0
+      }
     },
     {
       "id": 232870,

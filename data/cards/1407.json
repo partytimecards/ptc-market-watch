@@ -294,9 +294,9 @@
       "number": "BW99",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/85663_200w.jpg",
-      "regular_price": 10.17,
+      "regular_price": 9.93,
       "variants": {
-        "Holofoil": 10.17
+        "Holofoil": 9.93
       }
     },
     {
@@ -459,9 +459,9 @@
       "number": "BW27",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86810_200w.jpg",
-      "regular_price": 23.78,
+      "regular_price": 24.9,
       "variants": {
-        "Holofoil": 23.78
+        "Holofoil": 24.9
       }
     },
     {
@@ -501,9 +501,9 @@
       "number": "BW68",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87300_200w.jpg",
-      "regular_price": 10.75,
+      "regular_price": 11.01,
       "variants": {
-        "Normal": 10.75
+        "Normal": 11.01
       }
     },
     {
@@ -754,9 +754,9 @@
       "number": "BW01",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89377_200w.jpg",
-      "regular_price": 3.65,
+      "regular_price": 3.61,
       "variants": {
-        "Holofoil": 3.65
+        "Holofoil": 3.61
       }
     },
     {
@@ -765,9 +765,9 @@
       "number": "BW06",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89379_200w.jpg",
-      "regular_price": 4.9,
+      "regular_price": 4.96,
       "variants": {
-        "Holofoil": 4.9
+        "Holofoil": 4.96
       }
     },
     {
@@ -933,9 +933,9 @@
       "number": "BW70",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/90389_200w.jpg",
-      "regular_price": 4.68,
+      "regular_price": 4.7,
       "variants": {
-        "Holofoil": 4.68
+        "Holofoil": 4.7
       }
     },
     {
@@ -1085,8 +1085,10 @@
       "number": "BW95",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/96568_200w.jpg",
-      "regular_price": null,
-      "variants": {}
+      "regular_price": 1495.0,
+      "variants": {
+        "Normal": 1495.0
+      }
     },
     {
       "id": 96569,

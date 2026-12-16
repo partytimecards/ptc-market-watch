@@ -88,9 +88,9 @@
       "number": "004/017",
       "rarity": "Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87401_200w.jpg",
-      "regular_price": 85.0,
+      "regular_price": 70.0,
       "variants": {
-        "Normal": 85.0,
+        "Normal": 70.0,
         "Holofoil": 80.0
       }
     },
@@ -188,9 +188,9 @@
       "number": "016/017",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/90618_200w.jpg",
-      "regular_price": 4.26,
+      "regular_price": 4.42,
       "variants": {
-        "Normal": 4.26,
+        "Normal": 4.42,
         "Holofoil": 17.36
       }
     }
