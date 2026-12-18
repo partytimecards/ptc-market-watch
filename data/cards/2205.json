@@ -41,9 +41,9 @@
       "number": "25",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/161749_200w.jpg",
-      "regular_price": 52.49,
+      "regular_price": 53.75,
       "variants": {
-        "Normal": 52.49
+        "Normal": 53.75
       }
     },
     {
@@ -107,10 +107,8 @@
       "number": "PW 1",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/215153_200w.jpg",
-      "regular_price": 249.99,
-      "variants": {
-        "Holofoil": 249.99
-      }
+      "regular_price": null,
+      "variants": {}
     },
     {
       "id": 215154,
