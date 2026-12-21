@@ -85,9 +85,9 @@
       "number": "HGSS14",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86621_200w.jpg",
-      "regular_price": 40.19,
+      "regular_price": 43.13,
       "variants": {
-        "Holofoil": 40.19
+        "Holofoil": 43.13
       }
     },
     {
@@ -317,10 +317,8 @@
       "number": "HGSS18",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/97703_200w.jpg",
-      "regular_price": 1387.5,
-      "variants": {
-        "Normal": 1387.5
-      }
+      "regular_price": null,
+      "variants": {}
     },
     {
       "id": 97704,
@@ -370,10 +368,8 @@
       "number": "13/95",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/211518_200w.jpg",
-      "regular_price": 950.0,
-      "variants": {
-        "Holofoil": 950.0
-      }
+      "regular_price": null,
+      "variants": {}
     },
     {
       "id": 221177,
