@@ -8,9 +8,9 @@
       "number": "001/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232348_200w.jpg",
-      "regular_price": 0.1,
+      "regular_price": 0.09,
       "variants": {
-        "Normal": 0.1,
+        "Normal": 0.09,
         "Reverse Holofoil": 0.19
       }
     },
@@ -32,10 +32,10 @@
       "number": "003/072",
       "rarity": "Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232352_200w.jpg",
-      "regular_price": 0.31,
+      "regular_price": 0.3,
       "variants": {
-        "Reverse Holofoil": 0.67,
-        "Normal": 0.31
+        "Reverse Holofoil": 0.54,
+        "Normal": 0.3
       }
     },
     {
@@ -70,7 +70,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232364_200w.jpg",
       "regular_price": 0.19,
       "variants": {
-        "Reverse Holofoil": 0.34,
+        "Reverse Holofoil": 0.32,
         "Normal": 0.19
       }
     },
@@ -95,7 +95,7 @@
       "regular_price": 0.31,
       "variants": {
         "Holofoil": 0.31,
-        "Reverse Holofoil": 0.3
+        "Reverse Holofoil": 0.31
       }
     },
     {
@@ -104,9 +104,9 @@
       "number": "009/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232376_200w.jpg",
-      "regular_price": 0.66,
+      "regular_price": 0.67,
       "variants": {
-        "Holofoil": 0.66
+        "Holofoil": 0.67
       }
     },
     {
@@ -115,9 +115,9 @@
       "number": "010/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232380_200w.jpg",
-      "regular_price": 1.24,
+      "regular_price": 1.23,
       "variants": {
-        "Holofoil": 1.24
+        "Holofoil": 1.23
       }
     },
     {
@@ -126,10 +126,10 @@
       "number": "011/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232381_200w.jpg",
-      "regular_price": 0.1,
+      "regular_price": 0.11,
       "variants": {
         "Reverse Holofoil": 0.26,
-        "Normal": 0.1
+        "Normal": 0.11
       }
     },
     {
@@ -152,7 +152,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232389_200w.jpg",
       "regular_price": 0.27,
       "variants": {
-        "Reverse Holofoil": 0.3,
+        "Reverse Holofoil": 0.28,
         "Holofoil": 0.27
       }
     },
@@ -165,7 +165,7 @@
       "regular_price": 0.1,
       "variants": {
         "Normal": 0.1,
-        "Reverse Holofoil": 0.2
+        "Reverse Holofoil": 0.21
       }
     },
     {
@@ -174,9 +174,9 @@
       "number": "015/072",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232394_200w.jpg",
-      "regular_price": 0.11,
+      "regular_price": 0.12,
       "variants": {
-        "Normal": 0.11,
+        "Normal": 0.12,
         "Reverse Holofoil": 0.21
       }
     },
@@ -198,9 +198,9 @@
       "number": "017/072",
       "rarity": "Amazing Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232402_200w.jpg",
-      "regular_price": 2.39,
+      "regular_price": 2.22,
       "variants": {
-        "Holofoil": 2.39
+        "Holofoil": 2.22
       }
     },
     {
@@ -220,9 +220,9 @@
       "number": "019/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232407_200w.jpg",
-      "regular_price": 1.66,
+      "regular_price": 1.53,
       "variants": {
-        "Holofoil": 1.66
+        "Holofoil": 1.53
       }
     },
     {
@@ -233,7 +233,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232409_200w.jpg",
       "regular_price": 0.14,
       "variants": {
-        "Reverse Holofoil": 0.3,
+        "Reverse Holofoil": 0.27,
         "Normal": 0.14
       }
     },
@@ -243,9 +243,9 @@
       "number": "021/072",
       "rarity": "Amazing Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232414_200w.jpg",
-      "regular_price": 3.64,
+      "regular_price": 3.73,
       "variants": {
-        "Holofoil": 3.64
+        "Holofoil": 3.73
       }
     },
     {
@@ -254,9 +254,9 @@
       "number": "022/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232418_200w.jpg",
-      "regular_price": 0.09,
+      "regular_price": 0.1,
       "variants": {
-        "Normal": 0.09,
+        "Normal": 0.1,
         "Reverse Holofoil": 0.3
       }
     },
@@ -266,9 +266,9 @@
       "number": "023/072",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232419_200w.jpg",
-      "regular_price": 0.08,
+      "regular_price": 0.09,
       "variants": {
-        "Normal": 0.08,
+        "Normal": 0.09,
         "Reverse Holofoil": 0.22
       }
     },
@@ -280,7 +280,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232424_200w.jpg",
       "regular_price": 0.19,
       "variants": {
-        "Reverse Holofoil": 0.35,
+        "Reverse Holofoil": 0.36,
         "Normal": 0.19
       }
     },
@@ -316,7 +316,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232433_200w.jpg",
       "regular_price": 0.15,
       "variants": {
-        "Reverse Holofoil": 0.26,
+        "Reverse Holofoil": 0.25,
         "Normal": 0.15
       }
     },
@@ -328,7 +328,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232438_200w.jpg",
       "regular_price": 0.12,
       "variants": {
-        "Reverse Holofoil": 0.22,
+        "Reverse Holofoil": 0.21,
         "Normal": 0.12
       }
     },
@@ -338,10 +338,10 @@
       "number": "029/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232446_200w.jpg",
-      "regular_price": 0.19,
+      "regular_price": 0.21,
       "variants": {
-        "Normal": 0.19,
-        "Reverse Holofoil": 0.27
+        "Normal": 0.21,
+        "Reverse Holofoil": 0.28
       }
     },
     {
@@ -410,9 +410,9 @@
       "number": "035/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232468_200w.jpg",
-      "regular_price": 0.26,
+      "regular_price": 0.24,
       "variants": {
-        "Normal": 0.26,
+        "Normal": 0.24,
         "Reverse Holofoil": 0.43
       }
     },
@@ -422,9 +422,9 @@
       "number": "036/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232470_200w.jpg",
-      "regular_price": 0.26,
+      "regular_price": 0.25,
       "variants": {
-        "Normal": 0.26,
+        "Normal": 0.25,
         "Reverse Holofoil": 0.38
       }
     },
@@ -434,9 +434,9 @@
       "number": "037/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232475_200w.jpg",
-      "regular_price": 1.02,
+      "regular_price": 1.04,
       "variants": {
-        "Holofoil": 1.02
+        "Holofoil": 1.04
       }
     },
     {
@@ -445,9 +445,9 @@
       "number": "038/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232478_200w.jpg",
-      "regular_price": 4.05,
+      "regular_price": 4.0,
       "variants": {
-        "Holofoil": 4.05
+        "Holofoil": 4.0
       }
     },
     {
@@ -467,10 +467,10 @@
       "number": "040/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232490_200w.jpg",
-      "regular_price": 0.13,
+      "regular_price": 0.14,
       "variants": {
-        "Reverse Holofoil": 0.26,
-        "Normal": 0.13
+        "Reverse Holofoil": 0.27,
+        "Normal": 0.14
       }
     },
     {
@@ -481,7 +481,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232497_200w.jpg",
       "regular_price": 0.16,
       "variants": {
-        "Reverse Holofoil": 0.27,
+        "Reverse Holofoil": 0.25,
         "Normal": 0.16
       }
     },
@@ -491,10 +491,10 @@
       "number": "042/072",
       "rarity": "Holo Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232505_200w.jpg",
-      "regular_price": 0.3,
+      "regular_price": 0.31,
       "variants": {
         "Reverse Holofoil": 0.38,
-        "Holofoil": 0.3
+        "Holofoil": 0.31
       }
     },
     {
@@ -503,10 +503,10 @@
       "number": "043/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232509_200w.jpg",
-      "regular_price": 0.13,
+      "regular_price": 0.14,
       "variants": {
         "Reverse Holofoil": 0.23,
-        "Normal": 0.13
+        "Normal": 0.14
       }
     },
     {
@@ -515,9 +515,9 @@
       "number": "044/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232512_200w.jpg",
-      "regular_price": 0.61,
+      "regular_price": 0.62,
       "variants": {
-        "Holofoil": 0.61
+        "Holofoil": 0.62
       }
     },
     {
@@ -526,9 +526,9 @@
       "number": "045/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232515_200w.jpg",
-      "regular_price": 1.49,
+      "regular_price": 1.46,
       "variants": {
-        "Holofoil": 1.49
+        "Holofoil": 1.46
       }
     },
     {
@@ -537,9 +537,9 @@
       "number": "046/072",
       "rarity": "Amazing Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232519_200w.jpg",
-      "regular_price": 1.76,
+      "regular_price": 1.79,
       "variants": {
-        "Holofoil": 1.76
+        "Holofoil": 1.79
       }
     },
     {
@@ -584,9 +584,9 @@
       "number": "050/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232524_200w.jpg",
-      "regular_price": 1.72,
+      "regular_price": 1.77,
       "variants": {
-        "Holofoil": 1.72
+        "Holofoil": 1.77
       }
     },
     {
@@ -595,9 +595,9 @@
       "number": "073/072",
       "rarity": "Secret Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232525_200w.jpg",
-      "regular_price": 3.79,
+      "regular_price": 3.77,
       "variants": {
-        "Holofoil": 3.79
+        "Holofoil": 3.77
       }
     },
     {
@@ -606,9 +606,9 @@
       "number": "051/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232526_200w.jpg",
-      "regular_price": 6.11,
+      "regular_price": 5.93,
       "variants": {
-        "Holofoil": 6.11
+        "Holofoil": 5.93
       }
     },
     {
@@ -617,9 +617,9 @@
       "number": "072/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232527_200w.jpg",
-      "regular_price": 7.14,
+      "regular_price": 7.08,
       "variants": {
-        "Holofoil": 7.14
+        "Holofoil": 7.08
       }
     },
     {
@@ -628,9 +628,9 @@
       "number": "052/072",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232528_200w.jpg",
-      "regular_price": 0.32,
+      "regular_price": 0.3,
       "variants": {
-        "Normal": 0.32,
+        "Normal": 0.3,
         "Reverse Holofoil": 0.75
       }
     },
@@ -640,9 +640,9 @@
       "number": "071/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232529_200w.jpg",
-      "regular_price": 0.97,
+      "regular_price": 0.94,
       "variants": {
-        "Holofoil": 0.97
+        "Holofoil": 0.94
       }
     },
     {
@@ -651,9 +651,9 @@
       "number": "053/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232530_200w.jpg",
-      "regular_price": 0.68,
+      "regular_price": 0.71,
       "variants": {
-        "Holofoil": 0.68
+        "Holofoil": 0.71
       }
     },
     {
@@ -662,9 +662,9 @@
       "number": "070/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232531_200w.jpg",
-      "regular_price": 8.22,
+      "regular_price": 8.19,
       "variants": {
-        "Holofoil": 8.22
+        "Holofoil": 8.19
       }
     },
     {
@@ -673,9 +673,9 @@
       "number": "054/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232532_200w.jpg",
-      "regular_price": 0.57,
+      "regular_price": 0.56,
       "variants": {
-        "Holofoil": 0.57
+        "Holofoil": 0.56
       }
     },
     {
@@ -695,9 +695,9 @@
       "number": "055/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232534_200w.jpg",
-      "regular_price": 1.06,
+      "regular_price": 1.08,
       "variants": {
-        "Holofoil": 1.06
+        "Holofoil": 1.08
       }
     },
     {
@@ -706,9 +706,9 @@
       "number": "068/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232535_200w.jpg",
-      "regular_price": 1.08,
+      "regular_price": 1.09,
       "variants": {
-        "Holofoil": 1.08
+        "Holofoil": 1.09
       }
     },
     {
@@ -720,7 +720,7 @@
       "regular_price": 0.08,
       "variants": {
         "Normal": 0.08,
-        "Reverse Holofoil": 0.26
+        "Reverse Holofoil": 0.27
       }
     },
     {
@@ -740,9 +740,9 @@
       "number": "066/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232538_200w.jpg",
-      "regular_price": 1.94,
+      "regular_price": 1.97,
       "variants": {
-        "Holofoil": 1.94
+        "Holofoil": 1.97
       }
     },
     {
@@ -751,9 +751,9 @@
       "number": "065/072",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232539_200w.jpg",
-      "regular_price": 3.72,
+      "regular_price": 3.74,
       "variants": {
-        "Holofoil": 3.72
+        "Holofoil": 3.74
       }
     },
     {
@@ -762,9 +762,9 @@
       "number": "057/072",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232540_200w.jpg",
-      "regular_price": 0.17,
+      "regular_price": 0.19,
       "variants": {
-        "Normal": 0.17,
+        "Normal": 0.19,
         "Reverse Holofoil": 0.25
       }
     },
@@ -788,7 +788,7 @@
       "regular_price": 0.11,
       "variants": {
         "Normal": 0.11,
-        "Reverse Holofoil": 0.21
+        "Reverse Holofoil": 0.22
       }
     },
     {
@@ -821,10 +821,10 @@
       "number": "060/072",
       "rarity": "Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232545_200w.jpg",
-      "regular_price": 0.19,
+      "regular_price": 0.18,
       "variants": {
         "Reverse Holofoil": 0.34,
-        "Normal": 0.19
+        "Normal": 0.18
       }
     },
     {
@@ -833,10 +833,10 @@
       "number": "058/072",
       "rarity": "Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232546_200w.jpg",
-      "regular_price": 0.2,
+      "regular_price": 0.21,
       "variants": {
-        "Reverse Holofoil": 0.36,
-        "Normal": 0.2
+        "Reverse Holofoil": 0.35,
+        "Normal": 0.21
       }
     },
     {
@@ -845,10 +845,10 @@
       "number": "056/072",
       "rarity": "Holo Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/232547_200w.jpg",
-      "regular_price": 0.32,
+      "regular_price": 0.33,
       "variants": {
-        "Reverse Holofoil": 0.34,
-        "Holofoil": 0.32
+        "Reverse Holofoil": 0.33,
+        "Holofoil": 0.33
       }
     }
   ]
