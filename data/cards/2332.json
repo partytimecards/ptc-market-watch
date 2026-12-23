@@ -173,10 +173,8 @@
       "number": "SWSH167",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/278685_200w.jpg",
-      "regular_price": 25.04,
-      "variants": {
-        "Reverse Holofoil": 25.04
-      }
+      "regular_price": null,
+      "variants": {}
     },
     {
       "id": 278686,
@@ -409,9 +407,9 @@
       "number": "011",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/604496_200w.jpg",
-      "regular_price": 12.47,
+      "regular_price": 12.76,
       "variants": {
-        "Holofoil": 12.47
+        "Holofoil": 12.76
       }
     },
     {
@@ -420,9 +418,9 @@
       "number": "013",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/604497_200w.jpg",
-      "regular_price": 12.12,
+      "regular_price": 12.14,
       "variants": {
-        "Holofoil": 12.12
+        "Holofoil": 12.14
       }
     },
     {
@@ -431,9 +429,9 @@
       "number": "012",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/604498_200w.jpg",
-      "regular_price": 6.46,
+      "regular_price": 6.48,
       "variants": {
-        "Normal": 6.46
+        "Normal": 6.48
       }
     },
     {
@@ -442,9 +440,9 @@
       "number": "009",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/604499_200w.jpg",
-      "regular_price": 10.66,
+      "regular_price": 11.06,
       "variants": {
-        "Holofoil": 10.66
+        "Holofoil": 11.06
       }
     },
     {
@@ -464,9 +462,9 @@
       "number": "014",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/604501_200w.jpg",
-      "regular_price": 6.76,
+      "regular_price": 6.67,
       "variants": {
-        "Holofoil": 6.76
+        "Holofoil": 6.67
       }
     },
     {
@@ -675,9 +673,9 @@
       "number": "146/167",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/718143_200w.jpg",
-      "regular_price": 200.0,
+      "regular_price": 199.5,
       "variants": {
-        "Reverse Holofoil": 200.0
+        "Reverse Holofoil": 199.5
       }
     },
     {

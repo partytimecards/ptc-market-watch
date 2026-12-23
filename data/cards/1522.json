@@ -33,7 +33,7 @@
       "regular_price": 0.42,
       "variants": {
         "Normal": 0.42,
-        "Holofoil": 1.14
+        "Holofoil": 1.18
       }
     },
     {
@@ -358,9 +358,9 @@
       "number": "28/39",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89272_200w.jpg",
-      "regular_price": 6.65,
+      "regular_price": 6.62,
       "variants": {
-        "Normal": 6.65
+        "Normal": 6.62
       }
     },
     {
