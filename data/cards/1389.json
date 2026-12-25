@@ -22,7 +22,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/83486_200w.jpg",
       "regular_price": 0.81,
       "variants": {
-        "1st Edition": 2.4,
+        "1st Edition": 2.37,
         "Unlimited": 0.81
       }
     },
@@ -82,7 +82,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/84142_200w.jpg",
       "regular_price": 18.99,
       "variants": {
-        "1st Edition": 49.44,
+        "1st Edition": 49.01,
         "Unlimited": 18.99
       }
     },
@@ -188,10 +188,10 @@
       "number": "29/64",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/85790_200w.jpg",
-      "regular_price": 1.49,
+      "regular_price": 1.44,
       "variants": {
         "1st Edition": 3.14,
-        "Unlimited": 1.49
+        "Unlimited": 1.44
       }
     },
     {
@@ -200,10 +200,10 @@
       "number": "45/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/85801_200w.jpg",
-      "regular_price": 3.54,
+      "regular_price": 3.5,
       "variants": {
         "1st Edition": 7.7,
-        "Unlimited": 3.54
+        "Unlimited": 3.5
       }
     },
     {
@@ -214,7 +214,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/85885_200w.jpg",
       "regular_price": 1.24,
       "variants": {
-        "1st Edition": 3.09,
+        "1st Edition": 3.17,
         "Unlimited": 1.24
       }
     },
@@ -284,10 +284,10 @@
       "number": "31/64",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86373_200w.jpg",
-      "regular_price": 7.82,
+      "regular_price": 7.84,
       "variants": {
         "1st Edition": 15.84,
-        "Unlimited": 7.82
+        "Unlimited": 7.84
       }
     },
     {
@@ -320,10 +320,10 @@
       "number": "20/64",
       "rarity": "Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86904_200w.jpg",
-      "regular_price": 85.55,
+      "regular_price": 87.67,
       "variants": {
         "1st Edition": 147.99,
-        "Unlimited": 85.55
+        "Unlimited": 87.67
       }
     },
     {
@@ -368,10 +368,10 @@
       "number": "46/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87647_200w.jpg",
-      "regular_price": 0.97,
+      "regular_price": 0.96,
       "variants": {
         "1st Edition": 5.24,
-        "Unlimited": 0.97
+        "Unlimited": 0.96
       }
     },
     {
@@ -394,7 +394,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87851_200w.jpg",
       "regular_price": 0.46,
       "variants": {
-        "1st Edition": 0.83,
+        "1st Edition": 0.84,
         "Unlimited": 0.46
       }
     },
@@ -464,10 +464,10 @@
       "number": "48/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/88469_200w.jpg",
-      "regular_price": 6.4,
+      "regular_price": 6.47,
       "variants": {
         "1st Edition": 14.66,
-        "Unlimited": 6.4
+        "Unlimited": 6.47
       }
     },
     {
@@ -476,10 +476,10 @@
       "number": "49/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/88492_200w.jpg",
-      "regular_price": 0.78,
+      "regular_price": 0.77,
       "variants": {
         "1st Edition": 3.63,
-        "Unlimited": 0.78
+        "Unlimited": 0.77
       }
     },
     {
@@ -488,10 +488,10 @@
       "number": "21/64",
       "rarity": "Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/88500_200w.jpg",
-      "regular_price": 16.45,
+      "regular_price": 16.5,
       "variants": {
         "1st Edition": 44.68,
-        "Unlimited": 16.45
+        "Unlimited": 16.5
       }
     },
     {
@@ -536,10 +536,10 @@
       "number": "63/64",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/88770_200w.jpg",
-      "regular_price": 11.65,
+      "regular_price": 11.56,
       "variants": {
         "1st Edition": 35.69,
-        "Unlimited": 11.65
+        "Unlimited": 11.56
       }
     },
     {
@@ -550,7 +550,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89022_200w.jpg",
       "regular_price": 1.82,
       "variants": {
-        "1st Edition": 3.35,
+        "1st Edition": 3.41,
         "Unlimited": 1.82
       }
     },
@@ -562,7 +562,6 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89164_200w.jpg",
       "regular_price": 771.83,
       "variants": {
-        "1st Edition Holofoil": 1400.0,
         "Unlimited Holofoil": 771.83
       }
     },
@@ -607,10 +606,10 @@
       "number": "52/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89253_200w.jpg",
-      "regular_price": 0.92,
+      "regular_price": 0.93,
       "variants": {
         "1st Edition": 2.45,
-        "Unlimited": 0.92
+        "Unlimited": 0.93
       }
     },
     {
@@ -631,10 +630,10 @@
       "number": "54/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89359_200w.jpg",
-      "regular_price": 1.31,
+      "regular_price": 1.29,
       "variants": {
         "1st Edition": 5.67,
-        "Unlimited": 1.31
+        "Unlimited": 1.29
       }
     },
     {
@@ -667,10 +666,10 @@
       "number": "38/64",
       "rarity": "Uncommon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89500_200w.jpg",
-      "regular_price": 1.28,
+      "regular_price": 1.27,
       "variants": {
         "1st Edition": 4.37,
-        "Unlimited": 1.28
+        "Unlimited": 1.27
       }
     },
     {
@@ -691,10 +690,10 @@
       "number": "56/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89542_200w.jpg",
-      "regular_price": 0.62,
+      "regular_price": 0.63,
       "variants": {
         "1st Edition": 2.62,
-        "Unlimited": 0.62
+        "Unlimited": 0.63
       }
     },
     {
@@ -705,7 +704,7 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89590_200w.jpg",
       "regular_price": 9.9,
       "variants": {
-        "1st Edition": 23.81,
+        "1st Edition": 22.95,
         "Unlimited": 9.9
       }
     },
@@ -739,10 +738,10 @@
       "number": "57/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89697_200w.jpg",
-      "regular_price": 0.49,
+      "regular_price": 0.48,
       "variants": {
         "1st Edition": 2.28,
-        "Unlimited": 0.49
+        "Unlimited": 0.48
       }
     },
     {
@@ -763,10 +762,10 @@
       "number": "58/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/90217_200w.jpg",
-      "regular_price": 1.25,
+      "regular_price": 1.23,
       "variants": {
         "1st Edition": 3.04,
-        "Unlimited": 1.25
+        "Unlimited": 1.23
       }
     },
     {
@@ -787,10 +786,10 @@
       "number": "59/64",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/90766_200w.jpg",
-      "regular_price": 0.65,
+      "regular_price": 0.64,
       "variants": {
         "1st Edition": 2.64,
-        "Unlimited": 0.65
+        "Unlimited": 0.64
       }
     }
   ]
