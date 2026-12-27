@@ -162,9 +162,9 @@
       "number": "020",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86896_200w.jpg",
-      "regular_price": 21.74,
+      "regular_price": 21.59,
       "variants": {
-        "Holofoil": 21.74
+        "Holofoil": 21.59
       }
     },
     {
@@ -729,9 +729,9 @@
       "number": "025",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/228158_200w.jpg",
-      "regular_price": 649.57,
+      "regular_price": 899.14,
       "variants": {
-        "Normal": 649.57
+        "Normal": 899.14
       }
     },
     {
@@ -791,10 +791,8 @@
       "number": "98/130",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/233307_200w.jpg",
-      "regular_price": 285.0,
-      "variants": {
-        "Normal": 285.0
-      }
+      "regular_price": null,
+      "variants": {}
     },
     {
       "id": 236461,
@@ -802,9 +800,9 @@
       "number": "61/113",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/236461_200w.jpg",
-      "regular_price": 416.66,
+      "regular_price": 430.0,
       "variants": {
-        "Normal": 416.66
+        "Normal": 430.0
       }
     },
     {
