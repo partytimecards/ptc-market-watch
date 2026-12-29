@@ -122,7 +122,7 @@
       "regular_price": 65.0,
       "variants": {
         "Normal": 65.0,
-        "Holofoil": 44.2
+        "Holofoil": 44.62
       }
     },
     {
@@ -179,7 +179,7 @@
       "regular_price": 34.99,
       "variants": {
         "Normal": 34.99,
-        "Holofoil": 52.82
+        "Holofoil": 53.38
       }
     },
     {
@@ -188,10 +188,10 @@
       "number": "006/017",
       "rarity": "Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/90283_200w.jpg",
-      "regular_price": 38.02,
+      "regular_price": 39.92,
       "variants": {
-        "Normal": 38.02,
-        "Holofoil": 40.54
+        "Normal": 39.92,
+        "Holofoil": 41.49
       }
     },
     {
