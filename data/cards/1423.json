@@ -19,9 +19,9 @@
       "number": "022",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/83784_200w.jpg",
-      "regular_price": 7.43,
+      "regular_price": 7.51,
       "variants": {
-        "Normal": 7.43
+        "Normal": 7.51
       }
     },
     {
@@ -140,9 +140,9 @@
       "number": "014",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86649_200w.jpg",
-      "regular_price": 31.08,
+      "regular_price": 31.02,
       "variants": {
-        "Normal": 31.08
+        "Normal": 31.02
       }
     },
     {
@@ -151,9 +151,9 @@
       "number": "015",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/86663_200w.jpg",
-      "regular_price": 32.42,
+      "regular_price": 32.74,
       "variants": {
-        "Normal": 32.42
+        "Normal": 32.74
       }
     },
     {
@@ -173,10 +173,8 @@
       "number": "011",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/87231_200w.jpg",
-      "regular_price": 314.15,
-      "variants": {
-        "Normal": 314.15
-      }
+      "regular_price": null,
+      "variants": {}
     },
     {
       "id": 87374,
