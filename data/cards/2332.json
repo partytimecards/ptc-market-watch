@@ -8,9 +8,9 @@
       "number": "105/109",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/176625_200w.jpg",
-      "regular_price": 14.31,
+      "regular_price": 14.17,
       "variants": {
-        "Normal": 14.31
+        "Normal": 14.17
       }
     },
     {
@@ -19,9 +19,9 @@
       "number": "108/109",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/176626_200w.jpg",
-      "regular_price": 14.55,
+      "regular_price": 14.47,
       "variants": {
-        "Normal": 14.55
+        "Normal": 14.47
       }
     },
     {
@@ -85,9 +85,9 @@
       "number": "98/108",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/176632_200w.jpg",
-      "regular_price": 24.28,
+      "regular_price": 24.21,
       "variants": {
-        "Reverse Holofoil": 24.28
+        "Reverse Holofoil": 24.21
       }
     },
     {
@@ -191,9 +191,9 @@
       "number": "147/172",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/278687_200w.jpg",
-      "regular_price": 12.09,
+      "regular_price": 12.11,
       "variants": {
-        "Reverse Holofoil": 12.09
+        "Reverse Holofoil": 12.11
       }
     },
     {
@@ -372,9 +372,9 @@
       "number": "007",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/599460_200w.jpg",
-      "regular_price": 31.3,
+      "regular_price": 31.15,
       "variants": {
-        "Holofoil": 31.3
+        "Holofoil": 31.15
       }
     },
     {
@@ -416,9 +416,9 @@
       "number": "013",
       "rarity": "Promo",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/604497_200w.jpg",
-      "regular_price": 12.14,
+      "regular_price": 12.13,
       "variants": {
-        "Holofoil": 12.14
+        "Holofoil": 12.13
       }
     },
     {
@@ -471,8 +471,10 @@
       "number": "100/165",
       "rarity": "Common",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/617018_200w.jpg",
-      "regular_price": null,
-      "variants": {}
+      "regular_price": 0.45,
+      "variants": {
+        "Reverse Holofoil": 0.45
+      }
     },
     {
       "id": 651981,
